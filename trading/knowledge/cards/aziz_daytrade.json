@@ -1,0 +1,2334 @@
+{
+ "book": {
+  "id": "aziz_daytrade",
+  "title": "How to Day Trade for a Living",
+  "author": "Andrew Aziz"
+ },
+ "cards": [
+  {
+   "id": "aziz_daytrade-001",
+   "title": "Day trading is a business, not a get-rich scheme",
+   "type": "psychology",
+   "summary": "Aziz frames day trading as a demanding profession comparable to medicine or engineering, with a steep learning curve that most newcomers do not survive. He cites brokerage records showing that only about 16% of day traders were profitable after six months, and estimates six to eight months of work before consistency is typical. Treating it as gambling or a hobby is given as the most common cause of failure.",
+   "rules": [
+    "Rule 1: do not expect quick riches; assume roughly 84% of participants lose in their first six months",
+    "Rule 2: run trading as a serious business with daily preparation before the open",
+    "Expect 6-8 months (sometimes 12+) of practice before consistent profitability",
+    "A lucky early win is not evidence of skill; judge yourself on process over many trades"
+   ],
+   "tags": [
+    "psychology",
+    "expectations",
+    "business-mindset",
+    "discipline"
+   ],
+   "related": [
+    "Business plan, capital and tools",
+    "Seven fundamentals for day trading",
+    "Emotional control and trading for skill"
+   ],
+   "chapter": "Chapter 1: Introduction",
+   "pages": "8-14",
+   "launch_relevance": "Launch sniping has the same survivorship illusion: a single early 10x says nothing about edge, so score the process and sample size, not the lucky hit."
+  },
+  {
+   "id": "aziz_daytrade-002",
+   "title": "Business plan, capital and tools",
+   "type": "concept",
+   "summary": "A trading operation needs the same foundations as any startup: a written plan of strategies and budget, education, enough capital, and proper infrastructure. Undercapitalised traders tend to skimp on essentials and then take oversized risks to hit income goals, which usually ends the account. Recurring costs such as data, platform, scanner and community fees must be budgeted like overhead.",
+   "rules": [
+    "Budget at least about $1,500 for education in year one",
+    "Practise at least three months in a simulator before using real money",
+    "Required toolkit: fast internet, good broker, hotkey-capable execution platform, scanner, trading community",
+    "Set income goals in proportion to capital; if capital cannot support the goal, lower the goal rather than raise risk"
+   ],
+   "tags": [
+    "business-mindset",
+    "capital",
+    "tools",
+    "planning"
+   ],
+   "related": [
+    "Simulator training",
+    "Position sizing: three-step method",
+    "Hotkeys and execution speed"
+   ],
+   "chapter": "Chapter 1: Introduction",
+   "pages": "15-16",
+   "launch_relevance": "A launch-trading bot or desk needs budgeted infrastructure (fast RPC, data feeds, scanners) and realistic profit targets sized to bankroll rather than forcing risk upward."
+  },
+  {
+   "id": "aziz_daytrade-003",
+   "title": "Day trading vs swing trading vs investing",
+   "type": "definition",
+   "summary": "Day trading means opening and closing every position within the same session; holding overnight turns it into swing trading, which is a different business with different stock selection and tools. Day traders can trade fundamentally weak companies because they do not care what happens after the close. Investing is longer-term still, and a day trader has no opinion about where a stock will be in months.",
+   "rules": [
+    "Rule 3: never hold a day trade overnight; exit at the close even at a loss",
+    "Never convert a losing day trade into a swing trade out of hope",
+    "Use separate selection criteria and strategies for swing trades and day trades"
+   ],
+   "tags": [
+    "definition",
+    "holding-period",
+    "discipline",
+    "overnight-risk"
+   ],
+   "related": [
+    "Accepting small losses",
+    "Stocks in Play"
+   ],
+   "chapter": "Chapter 2: How Day Trading Works",
+   "pages": "18-20",
+   "launch_relevance": "Define the intended holding window for a launch trade in advance and do not let a failed scalp become a long-term bag."
+  },
+  {
+   "id": "aziz_daytrade-004",
+   "title": "Long and short positions and short-selling risk",
+   "type": "definition",
+   "summary": "Going long means buying to sell higher; going short means borrowing shares, selling them, and buying back later, profiting if price falls. Prices tend to fall faster than they rise because fear outweighs greed, which makes shorts lucrative but dangerous: a long can lose only what was paid, while a short has theoretically unlimited loss. Some of the book's setups are long-only, one is short-only, and the rest work both ways.",
+   "rules": [
+    "Maximum loss on a long is the purchase price; a short has no cap on loss",
+    "Bull Flag and Bottom Reversal are long-only; Top Reversal is short-only",
+    "Intraday shorts usually incur no borrow interest; multi-day shorts do",
+    "Be more cautious with size and stops when short"
+   ],
+   "tags": [
+    "short-selling",
+    "long",
+    "risk",
+    "definition"
+   ],
+   "related": [
+    "Short interest and short squeezes",
+    "Short Selling Restriction (SSR)",
+    "Low-float stocks under $10"
+   ],
+   "chapter": "Chapter 2: How Day Trading Works",
+   "pages": "21-23",
+   "launch_relevance": "Most fresh tokens cannot be shorted safely; treat downside setups as avoid signals rather than short entries, and remember dumps are faster than pumps."
+  },
+  {
+   "id": "aziz_daytrade-005",
+   "title": "Retail edge: freedom not to trade (guerrilla trading)",
+   "type": "concept",
+   "summary": "Institutions are forced to transact large volume continuously, whereas an individual can stay flat until an excellent opportunity appears and can exit a small position instantly. Aziz compares this to guerrilla tactics: wait hidden, strike briefly, take the profit, and withdraw. The edge is thrown away by overtrading and poor self-control.",
+   "rules": [
+    "Trade only when a defined setup appears; staying out is a valid position",
+    "Beginners start with one standard lot of 100 shares so exits are always possible",
+    "Rule 8: enter at the right moment, take profit, and leave; aim for roughly two or three quality trades a day",
+    "Exit immediately when price violates your planned exit level"
+   ],
+   "tags": [
+    "patience",
+    "overtrading",
+    "retail-edge",
+    "discipline",
+    "liquidity"
+   ],
+   "related": [
+    "Overtrading",
+    "High-frequency trading and algorithms",
+    "Stocks in Play"
+   ],
+   "chapter": "Chapter 2: How Day Trading Works; Chapter 4",
+   "pages": "24-25, 66-67",
+   "launch_relevance": "A launch scorer should default to no-trade and fire only on high-scoring launches, keeping size small enough to exit in thin liquidity pools."
+  },
+  {
+   "id": "aziz_daytrade-006",
+   "title": "Trade where other retail traders are",
+   "type": "concept",
+   "summary": "Retail patterns work because many retail participants watch the same obvious levels and act together, which makes the move self-reinforcing. Slow large-cap names dominated by institutions and algorithms seldom follow these patterns. Scanners, gap lists and trader communities or social feeds reveal where the crowd's attention is on a given day.",
+   "rules": [
+    "Prefer stocks that are heavily watched and discussed by day traders that day",
+    "Avoid quiet names where volume is ordinary and algorithms dominate",
+    "Use scanners and community chatter to locate attention, but make your own decision"
+   ],
+   "tags": [
+    "attention",
+    "retail-flow",
+    "stocks-in-play",
+    "crowd"
+   ],
+   "related": [
+    "Stocks in Play",
+    "Independent thinking in a chatroom",
+    "Relative volume"
+   ],
+   "chapter": "Chapter 2: How Day Trading Works",
+   "pages": "26, 32-33",
+   "launch_relevance": "Social attention and crowd visibility are legitimate scoring inputs for a new token, since retail-driven patterns only work where retail is actually watching."
+  },
+  {
+   "id": "aziz_daytrade-007",
+   "title": "High-frequency trading and algorithms",
+   "type": "concept",
+   "summary": "Algorithmic programs add noise and are sometimes built to shake out retail traders, but they also trade against each other and fail when a genuine large seller or buyer is present. An example is a program that buys every new intraday low to squeeze shorts, which collapsed in 2008 on fundamentally broken stocks. The practical response is selectivity: trade catalyst-driven names where human flow overwhelms the machines and ride squeezes instead of fighting them.",
+   "rules": [
+    "Do not trade names moving on normal volume; these are algorithm-dominated",
+    "When a squeeze starts, trade with it rather than against it",
+    "Do not blame algorithms for losses; adapt selection and timing instead"
+   ],
+   "tags": [
+    "algorithms",
+    "hft",
+    "market-structure",
+    "stocks-in-play"
+   ],
+   "related": [
+    "Stocks in Play",
+    "Relative volume",
+    "Short interest and short squeezes"
+   ],
+   "chapter": "Chapter 2: How Day Trading Works",
+   "pages": "27-30",
+   "launch_relevance": "Bots and MEV dominate ordinary on-chain flow, so favour launches where organic volume clearly exceeds bot noise and never assume a dip-buying bot will hold a broken token."
+  },
+  {
+   "id": "aziz_daytrade-008",
+   "title": "Catalyst vs market-driven movement",
+   "type": "rule",
+   "summary": "Most stocks drift with the overall market and their sector; only a handful each day move for their own reason. Rule 4 asks the trader to check whether a move comes from a specific news catalyst or just from the market tide. Reversal trades in particular fail when a stock is merely following a weak sector, because small bounces get sold again.",
+   "rules": [
+    "Before trading, identify the specific catalyst: earnings, guidance, FDA decision, M&A, partnership or product, contract, restructuring or management change, split, buyback or offering",
+    "If several stocks from one sector show up together, treat the move as sector-driven and not in play",
+    "Avoid reversal trades in names falling with a weak sector or market",
+    "Compare the stock with an index proxy such as SPY to judge independence"
+   ],
+   "tags": [
+    "catalyst",
+    "news",
+    "stocks-in-play",
+    "sector",
+    "market-context"
+   ],
+   "related": [
+    "Stocks in Play",
+    "Relative volume",
+    "Bottom Reversal"
+   ],
+   "chapter": "Chapter 2 and Chapter 4",
+   "pages": "31-34, 55, 63",
+   "launch_relevance": "Separate tokens pumping on their own catalyst (listing, narrative, notable backer) from ones lifted by a market-wide or sector-wide wave, and discount the latter."
+  },
+  {
+   "id": "aziz_daytrade-009",
+   "title": "Time-of-day focus and avoiding pre-market",
+   "type": "rule",
+   "summary": "Volume and volatility concentrate in the first two hours after the open, giving both opportunity and the liquidity to enter and exit easily. Midday often shows patterns without the volume to trade them in size. Aziz does his preparation before the bell, trades mainly the first one to two hours, eases off once the daily goal is hit, and avoids pre-market trading because thin liquidity produces erratic one-dollar swings.",
+   "rules": [
+    "Build the watchlist before the open; have plans ready at the bell",
+    "Concentrate trading between the open and about two hours later",
+    "Reduce or stop trading once the daily profit goal is reached",
+    "Avoid pre-market trading, or use very small size, because liquidity is thin"
+   ],
+   "tags": [
+    "time-of-day",
+    "liquidity",
+    "volume",
+    "routine"
+   ],
+   "related": [
+    "Trading based on the time of day",
+    "Daily profit goal and stopping",
+    "Pre-market gappers scan"
+   ],
+   "chapter": "Chapter 2: How Day Trading Works",
+   "pages": "34-35",
+   "launch_relevance": "The first minutes to hours after a launch carry most of the volume; edge decays as liquidity thins, so weight setups by how fresh and liquid the launch window still is."
+  },
+  {
+   "id": "aziz_daytrade-010",
+   "title": "Three pillars: psychology, strategy, risk management",
+   "type": "concept",
+   "summary": "Consistent profitability rests on sound psychology, a set of logical strategies with positive expectancy, and a risk plan; removing any one collapses the whole. Beginners over-focus on strategy and keep hunting for new indicators when their real problem is discipline and money management. Even a positive-expectancy method produces losing trades and losing streaks, so risk control must be built into every setup.",
+   "rules": [
+    "Evaluate failures first for discipline and risk errors before changing strategy",
+    "Every strategy must specify entry, target and stop in advance",
+    "Assume any single trade can lose regardless of setup quality"
+   ],
+   "tags": [
+    "risk-management",
+    "psychology",
+    "expectancy",
+    "strategy"
+   ],
+   "related": [
+    "2% maximum risk rule",
+    "Minimum 2:1 reward-to-risk",
+    "Good trading day defined by process"
+   ],
+   "chapter": "Chapter 3: Risk and Account Management",
+   "pages": "36",
+   "launch_relevance": "A token scoring model is only one leg; without sizing limits and rule adherence a good scorer still loses money."
+  },
+  {
+   "id": "aziz_daytrade-011",
+   "title": "Accepting small losses",
+   "type": "psychology",
+   "summary": "The top reason new traders fail is refusing to take losses: people naturally bank gains quickly and wait for losers to return to breakeven. Aziz insists the job is to make money, not to be proven right, and that a quick small loss is far easier to recover from than a large one. Once the level that justified the trade breaks, there is no remaining reason to hold; re-entry is always possible later.",
+   "rules": [
+    "Exit immediately when the stop level is violated; do not wait for a bounce",
+    "Never justify holding a loser with the company's quality or reputation",
+    "If you cannot say where the stop is, do not take the trade",
+    "Re-enter only if the setup re-forms; commissions are cheaper than hope",
+    "Most winning trades should go your way almost immediately"
+   ],
+   "tags": [
+    "stop-loss",
+    "psychology",
+    "discipline",
+    "loss-aversion"
+   ],
+   "related": [
+    "2% maximum risk rule",
+    "Stops at technical levels, not arbitrary distances",
+    "Day trading vs swing trading vs investing"
+   ],
+   "chapter": "Chapter 3: Risk and Account Management",
+   "pages": "36-37, 48-49",
+   "launch_relevance": "On launches, the invalidation level must be automatic; holding a broken token and hoping is how a small loss becomes a total one."
+  },
+  {
+   "id": "aziz_daytrade-012",
+   "title": "Minimum 2:1 reward-to-risk",
+   "type": "rule",
+   "summary": "Rule 5 defines success as finding low-risk entries with large potential reward, with 2:1 as the floor. Reward is measured from entry to the next logical target and risk from entry to the technical stop. With a 2:1 payoff a trader can be wrong about 40% of the time and still be profitable; Aziz reports losing on roughly 30% of his trades.",
+   "rules": [
+    "Skip any trade where target distance divided by stop distance is below 2",
+    "Example: risk $0.40 to make $1.20 is 3:1 and acceptable; risk $0.60 to make $0.80 is 1.3:1 and rejected",
+    "If a late entry spoils the ratio, accept the trade was missed instead of chasing",
+    "Expectancy check: at 2:1 payoff a 60% win rate nets +0.8R per trade on average"
+   ],
+   "tags": [
+    "risk-reward",
+    "r-multiple",
+    "expectancy",
+    "entry"
+   ],
+   "related": [
+    "Stops at technical levels, not arbitrary distances",
+    "Position sizing: three-step method",
+    "Stocks in Play"
+   ],
+   "chapter": "Chapter 3: Risk and Account Management",
+   "pages": "38-40, 48",
+   "launch_relevance": "Compute distance to the next resistance or target versus distance to invalidation before buying a launch; reject entries where chasing has cut the ratio under 2:1."
+  },
+  {
+   "id": "aziz_daytrade-013",
+   "title": "Stops at technical levels, not arbitrary distances",
+   "type": "rule",
+   "summary": "A stop must sit at a level that actually invalidates the idea, such as the other side of VWAP, a moving average, or a support/resistance line. Tightening the stop merely to improve the reward-to-risk arithmetic puts it inside normal noise where ordinary pullbacks will trigger it. If the logical stop makes the ratio or the dollar risk unacceptable, the answer is to pass or cut size.",
+   "rules": [
+    "Place stops beyond the technical level the trade depends on (for example across VWAP)",
+    "Never shrink a stop to manufacture a better ratio",
+    "If the logical stop implies too much dollar risk, reduce shares or skip"
+   ],
+   "tags": [
+    "stop-loss",
+    "technical-levels",
+    "vwap",
+    "risk-reward"
+   ],
+   "related": [
+    "Minimum 2:1 reward-to-risk",
+    "VWAP",
+    "Position sizing: three-step method"
+   ],
+   "chapter": "Chapter 3: Risk and Account Management",
+   "pages": "39-40, 43",
+   "launch_relevance": "Set launch-trade invalidation at structural levels (launch VWAP, prior consolidation low), and size down rather than using a tight stop inside normal volatility."
+  },
+  {
+   "id": "aziz_daytrade-014",
+   "title": "2% maximum risk rule",
+   "type": "risk",
+   "summary": "The absolute ceiling on loss for any single trade is 2% of account equity, and risking less (for example 1%) is encouraged. This turns account size into a hard dollar budget per trade. If a setup's logical stop would put more than that at risk, it is skipped or sized down.",
+   "rules": [
+    "Max risk per trade = 2% of equity: $600 on $30,000, $200 on $10,000",
+    "Conservative setting: 1% of equity ($400 on $40,000)",
+    "You may risk less but never more",
+    "Calculate the dollar limit before the session begins"
+   ],
+   "tags": [
+    "risk-management",
+    "position-sizing",
+    "risk-per-trade",
+    "account"
+   ],
+   "related": [
+    "Position sizing: three-step method",
+    "Accepting small losses",
+    "Three pillars: psychology, strategy, risk management"
+   ],
+   "chapter": "Chapter 3: Risk and Account Management",
+   "pages": "41-42, 48",
+   "launch_relevance": "Cap loss per token trade at 1-2% of bankroll; given rug risk, the full position value may be the true risk and should be sized accordingly."
+  },
+  {
+   "id": "aziz_daytrade-015",
+   "title": "Position sizing: three-step method",
+   "type": "risk",
+   "summary": "Share size is derived from risk, not chosen first. Step one fixes the maximum dollar loss, step two measures the per-share distance from entry to the strategy's stop, and step three divides the first by the second. Buying power or cash may further limit the result, and the trader can always round down.",
+   "rules": [
+    "Shares = max dollar risk / (entry price - stop price)",
+    "Example: $40,000 account at 1% = $400; short at $50.00 with stop $50.40 gives $0.40 risk, so 1,000 shares maximum",
+    "If buying power cannot fund the size, take fewer shares",
+    "If the stop distance implies a loss above the limit, cut shares or pass",
+    "Practise the calculation in a simulator until it is automatic"
+   ],
+   "tags": [
+    "position-sizing",
+    "risk-management",
+    "stop-loss",
+    "risk-per-trade"
+   ],
+   "related": [
+    "2% maximum risk rule",
+    "Stops at technical levels, not arbitrary distances",
+    "Margin and buying power"
+   ],
+   "chapter": "Chapter 3: Risk and Account Management",
+   "pages": "41-43",
+   "launch_relevance": "Token position = bankroll risk budget / percentage distance to invalidation, then capped further by pool liquidity and slippage."
+  },
+  {
+   "id": "aziz_daytrade-016",
+   "title": "Three risk questions before any trade",
+   "type": "rule",
+   "summary": "Risk control starts before entry with three checks: is this the right instrument, what size is appropriate, and where is the stop. Wrong instruments include those dominated by institutions, with low relative volume, penny stocks prone to manipulation, and anything without a catalyst. Size is tied to account size and a realistic daily goal.",
+   "rules": [
+    "Reject stocks that are algorithm-dominated, low in relative volume, penny-priced, or lacking a catalyst",
+    "Choose size from account size and daily goal, not from excitement",
+    "Define the stop before entering"
+   ],
+   "tags": [
+    "risk-management",
+    "stock-selection",
+    "checklist",
+    "position-sizing"
+   ],
+   "related": [
+    "Stocks in Play",
+    "2% maximum risk rule",
+    "Trade plan questions"
+   ],
+   "chapter": "Chapter 3: Risk and Account Management",
+   "pages": "40-41",
+   "launch_relevance": "A pre-trade gate for launches: is the token genuinely in play, what size fits the bankroll, and where is invalidation."
+  },
+  {
+   "id": "aziz_daytrade-017",
+   "title": "Emotional control and trading for skill",
+   "type": "psychology",
+   "summary": "Identical losing trades lead to different outcomes depending on the reaction: quitting, revenge trading, or pausing and returning with a clear head. Traders fail when their confidence is tied to each result. Professionals concentrate on executing the plan, often hiding the unrealised profit and loss figure, and treat each result as feedback.",
+   "rules": [
+    "After a loss, step away briefly before the next trade; never increase aggression to win it back",
+    "Hide or ignore unrealised P&L while in a trade; manage to levels",
+    "Do not trade when stressed, tired or unwell; resume in a simulator after a bad loss",
+    "Track physical condition alongside results to see the link"
+   ],
+   "tags": [
+    "psychology",
+    "emotions",
+    "revenge-trading",
+    "discipline"
+   ],
+   "related": [
+    "Accepting small losses",
+    "Good trading day defined by process",
+    "Trade plan questions"
+   ],
+   "chapter": "Chapter 3: Risk and Account Management",
+   "pages": "44-47",
+   "launch_relevance": "Automated or rule-based exits remove the temptation to revenge-trade the next launch after a rug or stop-out."
+  },
+  {
+   "id": "aziz_daytrade-018",
+   "title": "Trade plan questions",
+   "type": "rule",
+   "summary": "Before each trade Aziz asks four things: does it suit my personality and risk tolerance, which named strategy is it, where is the stop if wrong, and how much is at risk versus potential reward. Knowing in advance what you will do matters more than predicting the market. These decisions must be made quickly under stress, which is why they are rehearsed.",
+   "rules": [
+    "Name the strategy the trade belongs to; if none, no trade",
+    "State the stop and dollar risk before entry",
+    "State the target and confirm reward-to-risk",
+    "Review streaks: after several consecutive losses, check whether judgment is impaired"
+   ],
+   "tags": [
+    "planning",
+    "checklist",
+    "discipline",
+    "risk-reward"
+   ],
+   "related": [
+    "Three risk questions before any trade",
+    "If-then trade planning",
+    "Minimum 2:1 reward-to-risk"
+   ],
+   "chapter": "Chapter 3: Risk and Account Management",
+   "pages": "45-46",
+   "launch_relevance": "Every launch entry should map to a named setup with predefined invalidation and target, or be skipped."
+  },
+  {
+   "id": "aziz_daytrade-019",
+   "title": "Good trading day defined by process",
+   "type": "psychology",
+   "summary": "Rule 6 states that the broker handles buying and selling while the trader's only job is managing risk. A good day is one where rules were followed and sound setups were taken, whether or not it ended green. Trading is a probability business with many small losses, so results are judged over months or quarters.",
+   "rules": [
+    "Grade each day on rule adherence, not P&L",
+    "Expect frequent small losses of a few cents per share; large losses should be rare",
+    "Review performance monthly or quarterly before changing strategy"
+   ],
+   "tags": [
+    "psychology",
+    "process",
+    "discipline",
+    "review"
+   ],
+   "related": [
+    "Emotional control and trading for skill",
+    "Journaling and review",
+    "2% maximum risk rule"
+   ],
+   "chapter": "Chapter 3: Risk and Account Management",
+   "pages": "47-49",
+   "launch_relevance": "Evaluate a launch strategy on adherence and expectancy across many trades, not on any single day's outcome."
+  },
+  {
+   "id": "aziz_daytrade-020",
+   "title": "Stocks in Play",
+   "type": "concept",
+   "summary": "A Stock in Play is one offering repeated, readable, high reward-to-risk intraday opportunities because it has fresh news, a pre-market gap, unusual activity, or clear intraday levels. Such names move independently of their sector and the market, which Aziz calls 'Alpha' behaviour. Rule 7 says retail traders should trade only these, since the choice of stock matters more than skill with setups.",
+   "rules": [
+    "Candidate signals: fresh news, pre-market move over 2%, unusual pre-market volume, clean intraday levels",
+    "Require high relative volume and a fundamental catalyst",
+    "Good candidates offer setups around 1:5 risk to reward (for example 5 cents risk for 25 cents)",
+    "Names in play one day often stay in play for a few days",
+    "If strategies stop working, first suspect the stock selection"
+   ],
+   "tags": [
+    "stocks-in-play",
+    "stock-selection",
+    "catalyst",
+    "relative-volume"
+   ],
+   "related": [
+    "Relative volume",
+    "Catalyst vs market-driven movement",
+    "Pre-market gappers scan"
+   ],
+   "chapter": "Chapter 4: How to Find Stocks for Trades",
+   "pages": "50-55",
+   "launch_relevance": "Fresh launches are the crypto analogue of Stocks in Play: score them on catalyst, abnormal volume and independence from the broader market before applying any setup."
+  },
+  {
+   "id": "aziz_daytrade-021",
+   "title": "Relative volume",
+   "type": "metric",
+   "summary": "What matters is volume compared with that stock's own norm, not absolute volume. A mega-cap trading its usual tens of millions of shares is just algorithmic business as usual, while the same stock on a multiple of normal volume, usually alongside a gap, becomes tradable. High relative volume is what frees a stock from moving with its sector and the index.",
+   "rules": [
+    "Trade a name only when its volume is clearly above its own average",
+    "Intraday scanner threshold: relative volume of at least 1.5x",
+    "Normal relative volume implies institutional and algorithm dominance: stay away",
+    "High relative volume days frequently coincide with gaps"
+   ],
+   "tags": [
+    "relative-volume",
+    "volume",
+    "stocks-in-play",
+    "metric"
+   ],
+   "related": [
+    "Stocks in Play",
+    "Real-time volume radar scan",
+    "Liquidity floor: average daily volume"
+   ],
+   "chapter": "Chapter 4: How to Find Stocks for Trades",
+   "pages": "52-54, 62",
+   "launch_relevance": "For tokens, compare current volume with the token's own baseline or with typical launches of that age; abnormal relative volume is the core in-play signal."
+  },
+  {
+   "id": "aziz_daytrade-022",
+   "title": "Liquidity floor: average daily volume",
+   "type": "rule",
+   "summary": "A minimum level of liquidity is needed so that a planned exit price can actually be achieved. Aziz avoids stocks averaging under 500,000 shares a day because thin names force exits far from the intended price. A stock in play must have enough depth to avoid unexpected slippage.",
+   "rules": [
+    "Skip stocks with average daily volume below 500,000 shares",
+    "Check that your size can exit near the planned stop without large slippage",
+    "If the realistic exit is far worse than the planned exit, the stock is not tradable intraday"
+   ],
+   "tags": [
+    "liquidity",
+    "volume",
+    "slippage",
+    "stock-selection"
+   ],
+   "related": [
+    "Relative volume",
+    "Bid-ask spread and Level 2",
+    "Pre-market gappers scan"
+   ],
+   "chapter": "Chapter 4: How to Find Stocks for Trades",
+   "pages": "54, 59",
+   "launch_relevance": "Require a minimum pool depth and trading volume so the planned stop can be executed without ruinous slippage."
+  },
+  {
+   "id": "aziz_daytrade-023",
+   "title": "Float and market cap",
+   "type": "definition",
+   "summary": "Float is the number of shares available to trade. With a small float, supply is scarce and a burst of demand moves price violently; a huge float needs enormous money flow to move and typically changes only a dollar or two per day. Low-float companies are usually early-stage and priced under $10.",
+   "rules": [
+    "Low float: under about 5 million shares; medium: about 5-500 million; large: above 500 million",
+    "Smaller float implies larger and faster percentage moves for the same demand",
+    "Check float alongside gap percentage on the watchlist"
+   ],
+   "tags": [
+    "float",
+    "market-cap",
+    "volatility",
+    "supply"
+   ],
+   "related": [
+    "Three stock categories by float and price",
+    "Low-float stocks under $10",
+    "Bull Flag Momentum"
+   ],
+   "chapter": "Chapter 4: How to Find Stocks for Trades",
+   "pages": "56",
+   "launch_relevance": "Float maps to circulating or unlocked supply: a thin circulating supply amplifies moves in both directions and should raise both the opportunity score and the risk score."
+  },
+  {
+   "id": "aziz_daytrade-024",
+   "title": "Three stock categories by float and price",
+   "type": "concept",
+   "summary": "Aziz sorts tradable stocks into three groups and matches strategies to each. Low-float names under $10 suit only long momentum trades; medium-float names priced $10-$100 suit most strategies, especially VWAP and support/resistance; large-float names suit moving-average and reversal trades but only when a catalyst is present. Medium-float stocks above $100 are avoided because few shares can be bought.",
+   "rules": [
+    "Low float under $10: long Bull Flag momentum only",
+    "Medium float, $10-$100: all strategies, mainly VWAP and support/resistance",
+    "Large float, usually above $20: mainly moving-average trend and reversals, catalyst required",
+    "Avoid medium-float stocks priced above $100"
+   ],
+   "tags": [
+    "float",
+    "stock-selection",
+    "strategy-selection",
+    "price-range"
+   ],
+   "related": [
+    "Float and market cap",
+    "Low-float stocks under $10",
+    "VWAP trading",
+    "Moving Average Trend trading"
+   ],
+   "chapter": "Chapter 4: How to Find Stocks for Trades",
+   "pages": "56-58",
+   "launch_relevance": "Match the setup to the token's supply profile: tiny-float fresh launches get momentum-only long logic, while larger established tokens suit VWAP and level-based trades."
+  },
+  {
+   "id": "aziz_daytrade-025",
+   "title": "Low-float stocks under $10",
+   "type": "risk",
+   "summary": "These are the most explosive instruments, capable of moving tens or hundreds of percent in a day, and are often manipulated and hard to read. The same volatility that multiplies an account can erase it, so Aziz discourages beginners and rarely trades them himself. They should not be shorted because brokers seldom lend them and a surge can destroy the account.",
+   "rules": [
+    "Beginners avoid low-float sub-$10 names entirely",
+    "Use only the long Bull Flag momentum setup on them",
+    "Never short them",
+    "Expect a single wrong trade to cancel many wins; size down"
+   ],
+   "tags": [
+    "float",
+    "low-float",
+    "volatility",
+    "manipulation",
+    "risk"
+   ],
+   "related": [
+    "Float and market cap",
+    "Bull Flag Momentum",
+    "Long and short positions and short-selling risk"
+   ],
+   "chapter": "Chapter 4: How to Find Stocks for Trades",
+   "pages": "56-57",
+   "launch_relevance": "New micro-cap tokens behave like low-float penny stocks: momentum-long only, small size, and an assumption that manipulation is present."
+  },
+  {
+   "id": "aziz_daytrade-026",
+   "title": "Pre-market gappers scan",
+   "type": "setup",
+   "summary": "Each morning a scanner narrows thousands of stocks to a handful using fixed filters, then news is checked for each to confirm a catalyst. From roughly eight results, the best two or three are chosen for close monitoring and pre-planned trades. This list is the first-choice source of trade candidates.",
+   "rules": [
+    "Gap up or down of at least 2% pre-market",
+    "At least 50,000 shares traded pre-market",
+    "Average daily volume above 500,000 shares",
+    "Average True Range of at least $0.50",
+    "A fundamental catalyst is present",
+    "Short interest not above 30%",
+    "Watch only the best two or three names"
+   ],
+   "tags": [
+    "scanner",
+    "gap",
+    "pre-market",
+    "watchlist",
+    "atr",
+    "relative-volume"
+   ],
+   "related": [
+    "Stocks in Play",
+    "Average True Range (ATR)",
+    "Short interest and short squeezes",
+    "Trading process and routine"
+   ],
+   "chapter": "Chapter 4: How to Find Stocks for Trades",
+   "pages": "59-61",
+   "launch_relevance": "A launch screener can mirror this: minimum early price move, minimum early volume, minimum liquidity and volatility, an identifiable catalyst, and a cap on the number of tokens tracked at once."
+  },
+  {
+   "id": "aziz_daytrade-027",
+   "title": "Average True Range (ATR)",
+   "type": "metric",
+   "summary": "ATR is the average size of a stock's daily range and indicates how much room there is to profit intraday. A stock with an ATR near $1 can plausibly yield about that much movement, while one moving ten cents is not worth the effort. Aziz filters for a minimum ATR in both pre-market and intraday scans.",
+   "rules": [
+    "Require ATR of at least $0.50",
+    "Expected daily move is roughly one ATR; compare targets against it",
+    "Reject names whose typical range is only a few cents"
+   ],
+   "tags": [
+    "atr",
+    "volatility",
+    "metric",
+    "scanner"
+   ],
+   "related": [
+    "Pre-market gappers scan",
+    "Real-time volume radar scan",
+    "Minimum 2:1 reward-to-risk"
+   ],
+   "chapter": "Chapter 4: How to Find Stocks for Trades",
+   "pages": "59, 62",
+   "launch_relevance": "Use a percentage-range volatility measure to confirm a token moves enough to cover fees and slippage and to keep targets realistic."
+  },
+  {
+   "id": "aziz_daytrade-028",
+   "title": "Short interest and short squeezes",
+   "type": "risk",
+   "summary": "Short interest is the amount of stock sold short and not yet covered. Very high short interest means many participants expect a fall, but it also sets up a squeeze where panicked covering drives price up fast. Aziz avoids names with extreme short interest so as not to be trapped short.",
+   "rules": [
+    "Do not trade stocks with short interest above 30%",
+    "Never stay short into a squeeze; cover at the stop",
+    "If a squeeze is underway, trade it from the long side only"
+   ],
+   "tags": [
+    "short-interest",
+    "short-squeeze",
+    "risk",
+    "short-selling"
+   ],
+   "related": [
+    "Long and short positions and short-selling risk",
+    "High-frequency trading and algorithms",
+    "Pre-market gappers scan"
+   ],
+   "chapter": "Chapter 4: How to Find Stocks for Trades",
+   "pages": "59-61",
+   "launch_relevance": "Where perps exist on a new token, crowded short positioning or extreme funding signals squeeze risk and argues against fading the move."
+  },
+  {
+   "id": "aziz_daytrade-029",
+   "title": "Real-time volume radar scan",
+   "type": "setup",
+   "summary": "Some names become in play only after the open, so an intraday scanner looks for unusual activity in real time. Results are checked for sector clustering, since several names from the same sector suggest institutional sector flow instead of individual catalysts. This scan is the fallback when the morning gap list offers nothing.",
+   "rules": [
+    "Gap up or down of at least $1",
+    "ATR above $0.50",
+    "Relative volume at least 1.5x normal",
+    "Average daily volume at least 500,000 shares",
+    "Discount results if several names share a sector"
+   ],
+   "tags": [
+    "scanner",
+    "relative-volume",
+    "intraday",
+    "atr",
+    "stocks-in-play"
+   ],
+   "related": [
+    "Relative volume",
+    "Catalyst vs market-driven movement",
+    "Momentum and reversal scanners"
+   ],
+   "chapter": "Chapter 4: How to Find Stocks for Trades",
+   "pages": "61-63",
+   "launch_relevance": "Run a live radar for tokens crossing relative-volume and volatility thresholds, and down-weight hits when a whole narrative sector is moving together."
+  },
+  {
+   "id": "aziz_daytrade-030",
+   "title": "Momentum and reversal scanners",
+   "type": "setup",
+   "summary": "Momentum and reversal setups arise during the session and cannot be found pre-market, so dedicated real-time scanners are used. The momentum scan surfaces low-float names with high relative volume and activity; the reversal scan surfaces names that are surging or selling off hard. Scanner settings are personal and should be adjusted as a trader develops a style.",
+   "rules": [
+    "Momentum scan: low float, high relative volume, high intraday activity",
+    "Reversal scan: extended runs of consecutive candles up or down",
+    "Confirm every alert on the chart against the strategy rules before trading"
+   ],
+   "tags": [
+    "scanner",
+    "momentum",
+    "reversal",
+    "float",
+    "relative-volume"
+   ],
+   "related": [
+    "Bull Flag Momentum",
+    "Bottom Reversal",
+    "Top Reversal",
+    "Real-time volume radar scan"
+   ],
+   "chapter": "Chapter 4: How to Find Stocks for Trades",
+   "pages": "62-65",
+   "launch_relevance": "Separate detectors for fresh momentum (low supply plus volume surge) and for exhaustion extremes, each feeding a different setup."
+  },
+  {
+   "id": "aziz_daytrade-031",
+   "title": "Overtrading",
+   "type": "psychology",
+   "summary": "Waiting is most of the job; if day trading never feels dull, the trader is probably taking too many trades. Every extra trade adds commission cost and time exposed to risk without a proven setup. Aziz stresses quality over quantity and notes that profitable traders typically make only a few trades a day.",
+   "rules": [
+    "Take only A-grade setups; sit out otherwise",
+    "Dozens of trades a day (20-60) is overtrading",
+    "At $4.95 per order, 40 trades cost about $200 a day in commissions",
+    "Target roughly two or three trades per day"
+   ],
+   "tags": [
+    "overtrading",
+    "patience",
+    "commissions",
+    "discipline",
+    "psychology"
+   ],
+   "related": [
+    "Retail edge: freedom not to trade (guerrilla trading)",
+    "Emotional control and trading for skill"
+   ],
+   "chapter": "Chapter 4: How to Find Stocks for Trades",
+   "pages": "66-67",
+   "launch_relevance": "Gas, priority fees and slippage make launch overtrading even more expensive; limit the number of entries per day to the highest-scoring launches."
+  },
+  {
+   "id": "aziz_daytrade-032",
+   "title": "Broker choice, commissions and Pattern Day Trader rule",
+   "type": "concept",
+   "summary": "Execution quality and cost depend on the broker, so a direct-access, low-commission broker matters. Aziz used Interactive Brokers for low per-trade fees and mentions an offshore broker for US residents below the $25,000 pattern-day-trader minimum, at higher per-trade cost. Higher commissions make overtrading more damaging.",
+   "rules": [
+    "US accounts need $25,000 minimum to day trade freely under the PDT rule",
+    "A round trip at $4.95 per order costs $9.90; include it in expectancy",
+    "Avoid starting with less than about $5,000"
+   ],
+   "tags": [
+    "broker",
+    "commissions",
+    "regulation",
+    "costs"
+   ],
+   "related": [
+    "Overtrading",
+    "Margin and buying power",
+    "Hotkeys and execution speed"
+   ],
+   "chapter": "Chapter 5: Tools and Platforms",
+   "pages": "69-70",
+   "launch_relevance": "Venue and routing choice (DEX, aggregator, fee tier) directly affects expectancy on small launch trades; include all fees in the scoring."
+  },
+  {
+   "id": "aziz_daytrade-033",
+   "title": "Margin and buying power",
+   "type": "risk",
+   "summary": "Brokers extend intraday leverage of roughly three to six times, so buying power equals capital times leverage. Leverage magnifies losses as well as gains, and losses come out of the trader's own capital first. A margin call signals losses approaching the account's own equity and must be avoided.",
+   "rules": [
+    "Buying power = equity x leverage (for example $30,000 x 4 = $120,000)",
+    "Size by risk per trade, not by available buying power",
+    "Never let leveraged losses approach a margin call"
+   ],
+   "tags": [
+    "margin",
+    "leverage",
+    "buying-power",
+    "risk"
+   ],
+   "related": [
+    "Position sizing: three-step method",
+    "2% maximum risk rule"
+   ],
+   "chapter": "Chapter 5: Tools and Platforms",
+   "pages": "70-71",
+   "launch_relevance": "Leverage on new tokens compounds already extreme volatility; size from the risk budget, never from available leverage."
+  },
+  {
+   "id": "aziz_daytrade-034",
+   "title": "Bid-ask spread and Level 2",
+   "type": "definition",
+   "summary": "Level 2 is the order book, showing ranked bids and asks from each market participant, and is a leading indicator while chart indicators lag. The key information is the spread between the best bid and ask: it is tight in active names on calm days and widens in thin stocks and during violent moves. Wide spreads raise the cost and uncertainty of entry and exit.",
+   "rules": [
+    "Check the spread before entry; avoid names with persistently wide spreads",
+    "Expect spreads to widen sharply during fast rallies or drops",
+    "Displayed size is in lots of 100 shares"
+   ],
+   "tags": [
+    "level-2",
+    "bid-ask-spread",
+    "liquidity",
+    "order-book"
+   ],
+   "related": [
+    "Order types: market, limit, marketable limit",
+    "Liquidity floor: average daily volume"
+   ],
+   "chapter": "Chapter 5: Tools and Platforms",
+   "pages": "74-75",
+   "launch_relevance": "Pool depth and price impact are the on-chain equivalent of spread; check them before entry and expect them to worsen during spikes."
+  },
+  {
+   "id": "aziz_daytrade-035",
+   "title": "Chart indicator set",
+   "type": "concept",
+   "summary": "Aziz keeps charts minimal so decisions can be made quickly: candles, volume, four moving averages, VWAP and the prior close, plus manually drawn daily support and resistance. VWAP is treated as the most important intraday indicator and is coloured distinctly. He will not trade without knowing the nearby significant levels.",
+   "rules": [
+    "Plot 9 EMA, 20 EMA, 50 SMA, 200 SMA and VWAP on intraday charts",
+    "Mark the previous day's close",
+    "Draw daily support/resistance levels manually before trading a name",
+    "Keep charts uncluttered; no additional oscillators are required for entries"
+   ],
+   "tags": [
+    "indicators",
+    "moving-average",
+    "vwap",
+    "support-resistance",
+    "charting"
+   ],
+   "related": [
+    "VWAP",
+    "Moving Average Trend trading",
+    "Support or Resistance trading"
+   ],
+   "chapter": "Chapter 5: Tools and Platforms",
+   "pages": "76-77",
+   "launch_relevance": "A compact feature set (volume, short and long moving averages, launch-anchored VWAP, key prior levels) is enough for token setup detection."
+  },
+  {
+   "id": "aziz_daytrade-036",
+   "title": "Order types: market, limit, marketable limit",
+   "type": "definition",
+   "summary": "A market order fills at whatever price is available and can slip badly in a fast market, so Aziz advises against it. A limit order fixes the price but may not fill. A marketable limit order asks for an immediate fill while capping how far through the quote it may go, combining speed with a slippage ceiling; this is what he uses for all day trades.",
+   "rules": [
+    "Avoid plain market orders",
+    "Buy with a limit at ask + $0.05; sell or short with a limit at bid - $0.05",
+    "Accept partial fills over uncontrolled slippage"
+   ],
+   "tags": [
+    "order-types",
+    "slippage",
+    "execution",
+    "limit-order"
+   ],
+   "related": [
+    "Bid-ask spread and Level 2",
+    "Hotkeys and execution speed",
+    "Short Selling Restriction (SSR)"
+   ],
+   "chapter": "Chapter 5: Tools and Platforms",
+   "pages": "78-80",
+   "launch_relevance": "Always set a maximum slippage tolerance on swaps: the equivalent of a marketable limit order versus an unbounded market buy."
+  },
+  {
+   "id": "aziz_daytrade-037",
+   "title": "Hotkeys and execution speed",
+   "type": "concept",
+   "summary": "Keyboard shortcuts that send pre-configured orders remove the delay of manual entry, which matters most in the fast opening minutes. Aziz's keys buy fixed share blocks and sell half or all of a position at marketable limits. They must be practised in a simulator because mistakes are costly, and reliable wired hardware with a backup is recommended.",
+   "rules": [
+    "Pre-program entries in fixed blocks (for example 100, 200, 400 shares)",
+    "Pre-program exits for half and full position",
+    "Practise new hotkeys only in a simulator",
+    "Use a wired keyboard and keep spare hardware"
+   ],
+   "tags": [
+    "execution",
+    "hotkeys",
+    "speed",
+    "tools"
+   ],
+   "related": [
+    "Order types: market, limit, marketable limit",
+    "Scaling out of winners",
+    "Simulator training"
+   ],
+   "chapter": "Chapter 5: Tools and Platforms",
+   "pages": "72, 81-84",
+   "launch_relevance": "Pre-built buy and partial-sell actions (preset sizes, sell 50%, sell all) are essential for launch trading where seconds matter."
+  },
+  {
+   "id": "aziz_daytrade-038",
+   "title": "Short Selling Restriction (SSR)",
+   "type": "definition",
+   "summary": "When a stock falls 10% or more from the prior close, short selling is restricted: shorts may only be placed on the ask and must wait for buyers, giving holders priority to sell. Marketable limit orders cannot be used to short in this state, so entries are slower and less certain.",
+   "rules": [
+    "SSR triggers at a 10% or greater drop from the previous close",
+    "Under SSR, short only by offering on the ask",
+    "Expect slower fills and plan short entries accordingly"
+   ],
+   "tags": [
+    "short-selling",
+    "regulation",
+    "ssr",
+    "execution"
+   ],
+   "related": [
+    "Long and short positions and short-selling risk",
+    "Order types: market, limit, marketable limit"
+   ],
+   "chapter": "Chapter 5: Tools and Platforms",
+   "pages": "83",
+   "launch_relevance": "none"
+  },
+  {
+   "id": "aziz_daytrade-039",
+   "title": "Independent thinking in a chatroom",
+   "type": "psychology",
+   "summary": "A trading community speeds learning, provides alerts and honest feedback, and shows that even experienced traders lose regularly. The danger is herd behaviour: people in crowds become impulsive and copy a leader, profiting together on trends and getting hurt together on reversals. Aziz advises using the community for information while making every decision independently.",
+   "rules": [
+    "Use group alerts as ideas, then apply your own setup criteria",
+    "Never mirror another trader's entry without your own plan and stop",
+    "Seek mentors who will point out your mistakes"
+   ],
+   "tags": [
+    "community",
+    "psychology",
+    "herd-behavior",
+    "mentorship"
+   ],
+   "related": [
+    "Trade where other retail traders are",
+    "Seven fundamentals for day trading"
+   ],
+   "chapter": "Chapter 5: Tools and Platforms",
+   "pages": "86-87",
+   "launch_relevance": "Telegram or X calls are inputs to a scorer, never a trigger by themselves; crowds exit together when a launch turns."
+  },
+  {
+   "id": "aziz_daytrade-040",
+   "title": "Price action as buyer-seller balance",
+   "type": "concept",
+   "summary": "At any moment the market consists of buyers, sellers and the undecided; the presence of the undecided creates urgency that makes buyers pay up or sellers accept less. Each candle is a record of that contest, neutral at its start and resolved only at its close. The day trader's task is to judge which side holds control and trade with it, standing aside when the two are evenly matched.",
+   "rules": [
+    "Trade long only when buyers are clearly in control; short only when sellers are",
+    "Stand aside when neither side dominates",
+    "Judge a candle only after it closes",
+    "Rule 9: a close above the open signals buying pressure; a close below signals selling pressure"
+   ],
+   "tags": [
+    "price-action",
+    "candlesticks",
+    "mass-psychology",
+    "trend"
+   ],
+   "related": [
+    "Bullish and bearish candles",
+    "Indecision candles: spinning tops and dojis",
+    "VWAP"
+   ],
+   "chapter": "Chapter 6: Introduction to Candlesticks",
+   "pages": "88-96",
+   "launch_relevance": "Read a launch chart as a contest between buyers and sellers and only enter when one side visibly dominates on closed candles."
+  },
+  {
+   "id": "aziz_daytrade-041",
+   "title": "Bullish and bearish candles",
+   "type": "definition",
+   "summary": "A candle shows open, high, low and close for its period. A large body closing near its high shows buyers bidding over one another and suggests continuation upward; a large body closing near its low shows sellers accepting ever-lower prices and argues against being long. A run of same-direction large bodies shows sustained control by one side.",
+   "rules": [
+    "Large up-body: bias long, avoid shorting",
+    "Large down-body: bias short or flat, avoid buying",
+    "A series of same-colour large bodies confirms who controls the trend"
+   ],
+   "tags": [
+    "candlesticks",
+    "price-action",
+    "definition",
+    "trend"
+   ],
+   "related": [
+    "Price action as buyer-seller balance",
+    "Indecision candles: spinning tops and dojis"
+   ],
+   "chapter": "Chapter 6: Introduction to Candlesticks",
+   "pages": "88-96",
+   "launch_relevance": "Consecutive strong green candles with volume on a new token indicate buyer control; a large red body after a run warns that control has flipped."
+  },
+  {
+   "id": "aziz_daytrade-042",
+   "title": "Indecision candles: spinning tops and dojis",
+   "type": "definition",
+   "summary": "Spinning tops have small bodies with wicks of similar length on both sides; dojis have almost no body. Both show buyers and sellers in balance, usually on lighter volume, and can precede a change of trend. A long upper wick (shooting star) shows a failed push up and hints sellers may take over; a long lower wick (hammer) shows a failed push down and hints buyers may take over.",
+   "rules": [
+    "Treat a doji or spinning top after a strong trend as a warning, not a signal",
+    "Shooting star after an up-run: possible bearish turn; hammer after a down-run: possible bullish turn",
+    "Require a confirmation candle and a nearby support/resistance level before acting",
+    "Trading every doji in a trend produces large losses"
+   ],
+   "tags": [
+    "candlesticks",
+    "doji",
+    "indecision",
+    "reversal",
+    "price-action"
+   ],
+   "related": [
+    "Bottom Reversal",
+    "Top Reversal",
+    "Support or Resistance trading"
+   ],
+   "chapter": "Chapter 6: Introduction to Candlesticks",
+   "pages": "97-101",
+   "launch_relevance": "Long upper wicks at a launch high signal buyer exhaustion; use them as an alert to tighten stops or take profit, confirmed by the next candle."
+  },
+  {
+   "id": "aziz_daytrade-043",
+   "title": "Scepticism about complex chart patterns and trend lines",
+   "type": "concept",
+   "summary": "Aziz regards the many named candlestick and chart formations, and diagonal trend lines, as subjective and vulnerable to wishful thinking: a trader in the mood to buy will find a bullish pattern. He holds that markets remember horizontal price levels, not slopes. He therefore restricts himself to simple, objective structures such as the ABCD pattern and horizontal levels.",
+   "rules": [
+    "Do not base entries on subjectively drawn diagonal trend lines",
+    "Prefer horizontal support/resistance levels that are obvious without forcing",
+    "If a pattern is only visible when you want a trade, skip it"
+   ],
+   "tags": [
+    "chart-patterns",
+    "bias",
+    "support-resistance",
+    "objectivity"
+   ],
+   "related": [
+    "Support or Resistance trading",
+    "ABCD Pattern",
+    "Indicators indicate, they do not dictate"
+   ],
+   "chapter": "Chapter 6 and Chapter 7",
+   "pages": "102, 143",
+   "launch_relevance": "Prefer objective, programmatically definable levels (prior highs and lows, round numbers) over discretionary pattern labels when scoring tokens."
+  },
+  {
+   "id": "aziz_daytrade-044",
+   "title": "Master a few simple setups",
+   "type": "rule",
+   "summary": "Aziz argues that consistent profit comes from mastering a small number of well-known setups, not from an ever-growing toolkit. He trades from 5-minute charts while also watching 1-minute charts, and ignores company fundamentals when executing. A simple method frees attention for self-control, which he sees as the real differentiator.",
+   "rules": [
+    "Begin by mastering one strategy before adding others",
+    "Use 5-minute candles as the primary frame with 1-minute for timing",
+    "Ignore fundamentals at the moment of trade; act on price action, indicators and pattern",
+    "Trade only names with heavy retail volume, where patterns are reliable"
+   ],
+   "tags": [
+    "strategy",
+    "simplicity",
+    "timeframe",
+    "discipline"
+   ],
+   "related": [
+    "Develop and prove your own strategy",
+    "Stocks in Play",
+    "Indicators indicate, they do not dictate"
+   ],
+   "chapter": "Chapter 7: Most Important Day Trading Strategies",
+   "pages": "103-104, 161, 169",
+   "launch_relevance": "A launch system is better served by two or three well-specified setups than by dozens of loosely defined signals."
+  },
+  {
+   "id": "aziz_daytrade-045",
+   "title": "Active trade management",
+   "type": "concept",
+   "summary": "Management is what the trader does between entry and exit, and Aziz considers it as important as the original plan. After entry, new price action either supports or undermines the idea, so the position should be adjusted instead of passively waiting for target or stop. A common approach is to start small at a level break, then add if the broken level holds on the retest.",
+   "rules": [
+    "Start with a small starter position on a level break (for example 100 shares)",
+    "Add only if the retest holds the broken level as new resistance or support",
+    "If the retest fails, exit the small position for a small loss",
+    "Stay engaged with the position; do not walk away hoping the target fills"
+   ],
+   "tags": [
+    "trade-management",
+    "scaling",
+    "retest",
+    "breakout"
+   ],
+   "related": [
+    "Scaling out of winners",
+    "Add to winners, never average down",
+    "Support or Resistance trading"
+   ],
+   "chapter": "Chapter 7: Most Important Day Trading Strategies",
+   "pages": "105-106",
+   "launch_relevance": "Enter a launch breakout with partial size and add only after the breakout level is retested and holds."
+  },
+  {
+   "id": "aziz_daytrade-046",
+   "title": "Conviction-based sizing with a hard cap",
+   "type": "risk",
+   "summary": "Size should reflect setup quality: a small 'taste' for uncertain ideas, larger for obvious ones, but never beyond the 2% risk ceiling. Big size is not required to make money in active names, and oversized positions in fast movers are a common way to lose heavily. For low-float stocks that can move 10-20% in seconds, Aziz deliberately stays small despite the low share price.",
+   "rules": [
+    "Scale size with setup quality but never exceed 2% account risk",
+    "Stay small in low-float names regardless of buying power",
+    "Increase size gradually as skill and account grow",
+    "Typical size: 800 shares for $10-$50 stocks, 400 shares for $50-$100"
+   ],
+   "tags": [
+    "position-sizing",
+    "risk-management",
+    "conviction",
+    "low-float"
+   ],
+   "related": [
+    "2% maximum risk rule",
+    "Position sizing: three-step method",
+    "Low-float stocks under $10"
+   ],
+   "chapter": "Chapter 7: Most Important Day Trading Strategies",
+   "pages": "106-108",
+   "launch_relevance": "Tie token position size to setup score but cap it hard, and size down further for thin-supply launches that can move 20% in seconds."
+  },
+  {
+   "id": "aziz_daytrade-047",
+   "title": "Scaling out of winners",
+   "type": "rule",
+   "summary": "Aziz builds and exits positions in pieces. He enters with half, adds the second half only if price moves his way, sells half at the first target while moving the stop to breakeven, sells a further quarter at the next target, and lets the final quarter run until stopped. This locks in gains while keeping exposure to an extended move.",
+   "rules": [
+    "Enter 50% of intended size; add the other 50% only once in profit",
+    "Sell 50% at target one and move the stop to the entry price",
+    "Sell 25% at target two",
+    "Hold the last 25% until stopped out"
+   ],
+   "tags": [
+    "scaling",
+    "exits",
+    "profit-taking",
+    "break-even-stop",
+    "trade-management"
+   ],
+   "related": [
+    "Active trade management",
+    "Add to winners, never average down",
+    "Hotkeys and execution speed"
+   ],
+   "chapter": "Chapter 7: Most Important Day Trading Strategies",
+   "pages": "107",
+   "launch_relevance": "A tiered exit (half at first target, stop to breakeven, runner for the tail) fits launches where most fade but a few multiply."
+  },
+  {
+   "id": "aziz_daytrade-048",
+   "title": "Add to winners, never average down",
+   "type": "risk",
+   "summary": "Scaling in means adding as price confirms the idea; averaging down means buying more after the level that justified the trade has failed. Aziz estimates averaging down rescues the trade most of the time, but the minority of failures are large enough to wipe out the account. He illustrates with his own leveraged-ETF disaster and with a hedge fund that collapsed doing the same with billions.",
+   "rules": [
+    "Never add to a position that is below its invalidation level",
+    "Add only when price action validates the original idea",
+    "Aziz's estimate: averaging down wins about 85% of the time, but the 15% of losses exceed all the gains",
+    "A bigger account does not make averaging down safe",
+    "Beginners should avoid multi-step scaling until disciplined"
+   ],
+   "tags": [
+    "averaging-down",
+    "scaling",
+    "risk-management",
+    "psychology",
+    "blow-up"
+   ],
+   "related": [
+    "Accepting small losses",
+    "Scaling out of winners",
+    "Price action over prediction"
+   ],
+   "chapter": "Chapter 7: Most Important Day Trading Strategies",
+   "pages": "108-110",
+   "launch_relevance": "Buying more of a dumping token to lower the average is the fastest route to a wiped bankroll; add only on confirmed strength."
+  },
+  {
+   "id": "aziz_daytrade-049",
+   "title": "Price action over prediction",
+   "type": "psychology",
+   "summary": "Opinions and forecasts must be confirmed by what price is doing before any trade is taken. Stubbornly holding a view against the tape puts being right above making money, and the market can stay irrational longer than an account can survive. The job is to identify a trend already in progress and ride it.",
+   "rules": [
+    "Do not enter on a thesis alone; require confirming price action",
+    "If price contradicts the thesis, exit early",
+    "Do not argue with the crowd's direction, even if it seems unjustified",
+    "Never short merely because price looks too high"
+   ],
+   "tags": [
+    "psychology",
+    "price-action",
+    "bias",
+    "trend-following"
+   ],
+   "related": [
+    "Add to winners, never average down",
+    "Accepting small losses",
+    "Top Reversal"
+   ],
+   "chapter": "Chapter 7: Most Important Day Trading Strategies",
+   "pages": "110, 127",
+   "launch_relevance": "A strong narrative about a token is not an entry signal by itself; on-chain price and volume confirmation must come first."
+  },
+  {
+   "id": "aziz_daytrade-050",
+   "title": "ABCD Pattern",
+   "type": "setup",
+   "summary": "A stock surges from A to a new high of day at B, then pulls back as early buyers take profit. If the pullback stops at a higher low C and holds, the trader buys near C with the stop just under C, anticipating a second leg to D at or above B. It works largely because so many traders watch it, and volume typically expands at B and D.",
+   "rules": [
+    "Do not buy the initial run into B: it is extended and has no defined stop",
+    "Wait for a pullback that holds a support C above A",
+    "Enter as close to C as possible once C is clearly holding; stop is a break below C",
+    "Sell half at D (around or above the B high) and move the stop to breakeven",
+    "Exit the remainder at target or when a 5-minute candle makes a new low",
+    "Expect high volume at B and D; later patterns in the day are smaller"
+   ],
+   "tags": [
+    "abcd",
+    "breakout",
+    "pullback",
+    "momentum",
+    "stop-loss",
+    "setup"
+   ],
+   "related": [
+    "Bull Flag Momentum",
+    "Scaling out of winners",
+    "Do not chase extended moves"
+   ],
+   "chapter": "Chapter 7: Strategy 1",
+   "pages": "112-115",
+   "launch_relevance": "For a launch that has already spiked, wait for a higher-low consolidation and buy near it with the stop under that low, targeting a retest and break of the first high."
+  },
+  {
+   "id": "aziz_daytrade-051",
+   "title": "Do not chase extended moves",
+   "type": "rule",
+   "summary": "Buying while price is surging leaves the trader without a logical stop and at the worst price. Professionals enter during quiet consolidation and take profits into the excitement, the reverse of amateur behaviour. Aziz calls chasing an account killer for beginners.",
+   "rules": [
+    "No entry while a stock is vertical; wait for a pause or pullback",
+    "No entry without a defined stop level",
+    "Buy during quiet periods; sell into the surge"
+   ],
+   "tags": [
+    "chasing",
+    "entry",
+    "discipline",
+    "momentum",
+    "fomo"
+   ],
+   "related": [
+    "ABCD Pattern",
+    "Bull Flag Momentum",
+    "Minimum 2:1 reward-to-risk"
+   ],
+   "chapter": "Chapter 7: Strategies 1-2",
+   "pages": "112, 116-117",
+   "launch_relevance": "Never market-buy a token mid-spike; require a consolidation that defines a stop, or skip it."
+  },
+  {
+   "id": "aziz_daytrade-052",
+   "title": "Bull Flag Momentum",
+   "type": "setup",
+   "summary": "Several large up candles (the pole) are followed by small sideways candles (the flag) as early buyers take profit without price falling much. The long entry comes when price breaks above the top of the consolidation on rising volume, with the stop below the consolidation low. It suits low-float stocks under $10, is long-only, risky, and needs fast execution; only the first and second flags are traded.",
+   "rules": [
+    "Find low-float, high-relative-volume stocks surging on a scanner",
+    "Wait for the consolidation; choose size, stop and exit during it",
+    "Buy as price breaks the high of the consolidation candles, confirmed by a volume increase",
+    "Stop: break below the consolidation low",
+    "Sell half on the way up and move the stop to breakeven",
+    "Exit the rest at target or when momentum fades",
+    "Trade only the first or second consolidation; skip the third and later",
+    "Never short a bull flag; use small size"
+   ],
+   "tags": [
+    "bull-flag",
+    "momentum",
+    "breakout",
+    "low-float",
+    "relative-volume",
+    "setup",
+    "scalping"
+   ],
+   "related": [
+    "ABCD Pattern",
+    "Low-float stocks under $10",
+    "Momentum scalping philosophy",
+    "Momentum and reversal scanners"
+   ],
+   "chapter": "Chapter 7: Strategy 2",
+   "pages": "116-121",
+   "launch_relevance": "The closest template for new-token trading: thin supply, volume surge, first or second consolidation breakout, stop under the flag, fast partial exits."
+  },
+  {
+   "id": "aziz_daytrade-053",
+   "title": "Momentum scalping philosophy",
+   "type": "concept",
+   "summary": "On fast low-float names, scalpers buy the breakout itself instead of the consolidation, because moves appear and vanish quickly and reverse brutally. Waiting for confirmation of the breakout reduces the time spent exposed. The approach is to enter at the break, take profit quickly, and step aside.",
+   "rules": [
+    "Enter at the confirmed breakout, not during the wait",
+    "Take profit quickly; do not hold for a large target",
+    "Exit and stay out once momentum stalls",
+    "Minimise time in the position on volatile low-float names"
+   ],
+   "tags": [
+    "scalping",
+    "momentum",
+    "breakout",
+    "exposure-time",
+    "low-float"
+   ],
+   "related": [
+    "Bull Flag Momentum",
+    "Retail edge: freedom not to trade (guerrilla trading)"
+   ],
+   "chapter": "Chapter 7: Strategy 2",
+   "pages": "120-121",
+   "launch_relevance": "On fresh launches, short holding time is itself risk control: enter on confirmed breakout, bank quickly, get out."
+  },
+  {
+   "id": "aziz_daytrade-054",
+   "title": "Reversal setup: four required elements",
+   "type": "setup",
+   "summary": "A reversal candidate must be stretched far and fast, not drifting. Aziz looks for a run of consecutive 5-minute candles in one direction, an extreme RSI reading, proximity to a significant daily support or resistance level, and an indecision or strong opposite candle marking exhaustion, ideally with volume peaking at the turn. All conditions must coincide.",
+   "rules": [
+    "Five or more consecutive 5-minute candles in one direction (scanner flags at four or more)",
+    "5-minute RSI above 90 or below 10 (scanner highlights above 80 or below 20)",
+    "Price at or near an important daily support or resistance level",
+    "An indecision candle (doji, spinning top) or a strong opposite-colour candle",
+    "Volume rising into the move and peaking at the reversal point",
+    "Skip slow all-day drifts; they suit trend trades instead"
+   ],
+   "tags": [
+    "reversal",
+    "rsi",
+    "overextended",
+    "support-resistance",
+    "volume",
+    "doji"
+   ],
+   "related": [
+    "Bottom Reversal",
+    "Top Reversal",
+    "Indecision candles: spinning tops and dojis",
+    "Never catch a falling knife"
+   ],
+   "chapter": "Chapter 7: Strategies 3 and 4",
+   "pages": "122-127",
+   "launch_relevance": "Quantifies an exhaustion extreme for tokens: consecutive directional candles, extreme RSI, a known level and climax volume must align before fading."
+  },
+  {
+   "id": "aziz_daytrade-055",
+   "title": "Never catch a falling knife",
+   "type": "rule",
+   "summary": "Buying a collapsing stock on the assumption it must bounce is the classic reversal error. Entry requires evidence that the turn has begun: an indecision candle followed by the first candle to make a new high near support. If the position then goes sideways instead of bouncing, it is closed because flat action after a drop often precedes another leg down.",
+   "rules": [
+    "No reversal entry without a confirmation candle making a new 1- or 5-minute high",
+    "Prefer the 5-minute confirmation as the cleaner signal",
+    "If the trade stalls sideways for a few minutes after entry, exit",
+    "Stop out immediately if price pops then falls back"
+   ],
+   "tags": [
+    "reversal",
+    "confirmation",
+    "falling-knife",
+    "discipline",
+    "entry"
+   ],
+   "related": [
+    "Bottom Reversal",
+    "Reversal setup: four required elements"
+   ],
+   "chapter": "Chapter 7: Strategies 3 and 4",
+   "pages": "123-124",
+   "launch_relevance": "Do not bid a dumping token until a confirmed higher high prints at a known level; a flat stall after entry is an exit signal."
+  },
+  {
+   "id": "aziz_daytrade-056",
+   "title": "Bottom Reversal",
+   "type": "setup",
+   "summary": "A long trade taken after an extreme, fast sell-off when the four reversal conditions line up at a support level. The rationale is that short sellers must eventually cover, producing a sharp squeeze. Entry is the first candle to make a new high after the exhaustion candle; the stop is tight below the prior candle or the day's low, giving an attractive payoff ratio.",
+   "rules": [
+    "Scanner: four or more consecutive down candles in an extreme move; check volume and nearby daily levels",
+    "Confirm: bullish doji or indecision candle (or a very strong bullish candle), price at significant support, RSI below 10",
+    "Entry: buy when price makes a new 1-minute or 5-minute high",
+    "Stop: low of the previous red candle or low of the day",
+    "Target: next level, or VWAP / 9 EMA / 20 EMA (whichever is nearer), or exit on a new 5-minute low",
+    "Once in profit, move the stop to breakeven, then trail under the low of the last 5-minute candle"
+   ],
+   "tags": [
+    "reversal",
+    "bottom-reversal",
+    "rsi",
+    "support-resistance",
+    "short-squeeze",
+    "setup",
+    "stop-loss"
+   ],
+   "related": [
+    "Reversal setup: four required elements",
+    "Never catch a falling knife",
+    "Top Reversal",
+    "VWAP"
+   ],
+   "chapter": "Chapter 7: Strategy 3",
+   "pages": "122-127",
+   "launch_relevance": "A capitulation-bounce template for tokens with real liquidity: climactic flush into a known level, confirmed higher high, tight stop under the flush low, target the launch VWAP."
+  },
+  {
+   "id": "aziz_daytrade-057",
+   "title": "Top Reversal",
+   "type": "setup",
+   "summary": "The mirror image on the short side: after an extreme, rapid run into resistance with climax volume and an overbought RSI, the trader shorts when a 5-minute candle makes a new low. The stop is the high of the prior candle or the high of day, and targets are moving averages or the next level. Aziz warns against shorting merely because price seems too high.",
+   "rules": [
+    "Scanner: four or more consecutive up candles; check volume and nearby daily resistance",
+    "Confirm: bearish doji or indecision candle (or a very bearish candle), price at significant resistance on high volume, RSI above 90",
+    "Entry: short when price makes a new 5-minute low",
+    "Stop: high of the previous candle or high of the day",
+    "Target: next support, or VWAP / 9 EMA / 20 EMA (whichever is nearer), or cover on a new 5-minute high",
+    "Example: short at $44.10 near $44.40 resistance, covered at VWAP $43.10"
+   ],
+   "tags": [
+    "reversal",
+    "top-reversal",
+    "rsi",
+    "short-selling",
+    "support-resistance",
+    "setup"
+   ],
+   "related": [
+    "Bottom Reversal",
+    "Reversal setup: four required elements",
+    "Price action over prediction"
+   ],
+   "chapter": "Chapter 7: Strategy 4",
+   "pages": "127-129",
+   "launch_relevance": "Mainly useful as an exit or avoid signal on launches: overbought RSI plus exhaustion wick at resistance and a new 5-minute low means take profit, since shorting is rarely feasible."
+  },
+  {
+   "id": "aziz_daytrade-058",
+   "title": "Moving Average Trend trading",
+   "type": "setup",
+   "summary": "After the morning session many stocks settle into a steady trend in which a moving average, usually the 9 EMA on 1- or 5-minute charts, acts as dynamic support or resistance. The trader enters close to the average once it has demonstrably held and rides until price closes through it. It is slow, has clear entry and exit, needs only two orders and no hotkeys, but keeps capital exposed for long periods.",
+   "rules": [
+    "Check recent intraday history to see which average the stock respects (usually 9 EMA)",
+    "Buy as close to the average as possible after it confirms as support (short below it for downtrends)",
+    "Stop: 5-10 cents beyond the average, or a candle close through it",
+    "Hold until a 5-minute candle closes through the average; ignore brief low-volume pokes",
+    "Optionally take half off when price is far extended from the average and re-add on a pullback to it",
+    "Works best midday into the close; hard to identify at the open",
+    "Monitor manually instead of using automatic trailing stops"
+   ],
+   "tags": [
+    "moving-average",
+    "trend-following",
+    "ema",
+    "setup",
+    "stop-loss"
+   ],
+   "related": [
+    "Chart indicator set",
+    "VWAP trading",
+    "Trading based on the time of day"
+   ],
+   "chapter": "Chapter 7: Strategy 5",
+   "pages": "130-137",
+   "launch_relevance": "For a token in a sustained post-launch trend, a short EMA on a low timeframe can serve as the trailing exit: hold while candles close above it, exit on a close below."
+  },
+  {
+   "id": "aziz_daytrade-059",
+   "title": "False breaks need a candle close",
+   "type": "rule",
+   "summary": "Price often pierces a moving average or level briefly on low volume without the trend ending. Aziz waits for a full 5-minute candle to close beyond the line before treating it as broken. This filter applies to stops on VWAP, moving averages and support/resistance alike.",
+   "rules": [
+    "Define the stop as a 5-minute close beyond the level, not a momentary touch",
+    "Treat low-volume pierces as probable false breaks",
+    "High-volume closes through the level are genuine exits"
+   ],
+   "tags": [
+    "stop-loss",
+    "false-breakout",
+    "confirmation",
+    "volume"
+   ],
+   "related": [
+    "Moving Average Trend trading",
+    "VWAP trading",
+    "Support or Resistance trading"
+   ],
+   "chapter": "Chapter 7: Strategy 5",
+   "pages": "134-135",
+   "launch_relevance": "Wick-throughs are common on thin token charts; candle-close confirmation avoids being shaken out, at the cost of a larger worst-case loss that must be sized for."
+  },
+  {
+   "id": "aziz_daytrade-060",
+   "title": "VWAP",
+   "type": "definition",
+   "summary": "Volume Weighted Average Price is an intraday average that weights each price by the volume traded there. Aziz treats it as the key day-trading indicator because it shows which side has overall control: price above VWAP implies buyers dominate, below implies sellers. Institutions benchmark their fills against it, so large orders cluster around it and many traders react to it.",
+   "rules": [
+    "Price above VWAP: favour longs; below VWAP: favour shorts or stay out",
+    "Institutions aim to buy at or below VWAP and sell at or above it",
+    "Sideways chop around VWAP means no institutional interest: avoid"
+   ],
+   "tags": [
+    "vwap",
+    "indicator",
+    "institutional",
+    "trend",
+    "definition"
+   ],
+   "related": [
+    "VWAP trading",
+    "Opening Range Breakout (ORB)",
+    "Chart indicator set"
+   ],
+   "chapter": "Chapter 7: Strategy 6",
+   "pages": "138-139",
+   "launch_relevance": "A VWAP anchored at launch is a simple control line for a token: above it buyers are in profit and in control, below it most holders are underwater."
+  },
+  {
+   "id": "aziz_daytrade-061",
+   "title": "VWAP trading",
+   "type": "setup",
+   "summary": "After the first ten to fifteen minutes of opening volatility, a stock in play tests VWAP. If it holds above and pushes away, large buyers are probably present and the trader goes long near VWAP; if it fails to reclaim VWAP, the trader shorts the rejection. The entry is taken as near VWAP as possible so that the stop, a 5-minute close on the wrong side, is small.",
+   "rules": [
+    "Let the first 10-15 minutes settle and watch how price behaves at VWAP",
+    "Long: buy near VWAP once it is confirmed as support; stop is a 5-minute close below VWAP",
+    "Short: sell near VWAP after a failed attempt to break above; stop is a 5-minute close above VWAP",
+    "Target the next support/resistance level; sell half there and move the stop to breakeven",
+    "Whole- and half-dollar prices often act as interim targets",
+    "Skip stocks drifting sideways around VWAP"
+   ],
+   "tags": [
+    "vwap",
+    "setup",
+    "stop-loss",
+    "institutional",
+    "pullback",
+    "entry"
+   ],
+   "related": [
+    "VWAP",
+    "Support or Resistance trading",
+    "Scaling out of winners",
+    "Step-by-step trade example"
+   ],
+   "chapter": "Chapter 7: Strategy 6",
+   "pages": "138-142",
+   "launch_relevance": "Buy a token's first clean hold of launch VWAP after the initial frenzy, with invalidation on a candle close below it; treat a failed reclaim as a no-buy."
+  },
+  {
+   "id": "aziz_daytrade-062",
+   "title": "Support or Resistance trading",
+   "type": "setup",
+   "summary": "Aziz's preferred style uses horizontal levels drawn from the daily chart before the open. Support is where buying has repeatedly halted declines and resistance where selling has halted advances; because many traders act at them they become self-fulfilling. He buys at a confirmed support with the stop a 5-minute close below it and takes profit at the next level, or does the reverse at resistance.",
+   "rules": [
+    "Mark daily support/resistance levels on each watchlist stock before the open",
+    "Watch price at the level on a 5-minute chart; an indecision candle there confirms it",
+    "Enter as close to the level as possible; stop is a 5-minute close beyond it",
+    "Take profit at the next level; sell half and move the stop to breakeven",
+    "If no next level exists, exit near a half- or whole-dollar price",
+    "Higher volume at a level confirms its significance"
+   ],
+   "tags": [
+    "support-resistance",
+    "setup",
+    "levels",
+    "stop-loss",
+    "risk-reward"
+   ],
+   "related": [
+    "Drawing support and resistance levels",
+    "VWAP trading",
+    "Round-number levels"
+   ],
+   "chapter": "Chapter 7: Strategy 7",
+   "pages": "143-150",
+   "launch_relevance": "Once a token has some history, prior swing highs and lows give level-to-level trades with built-in targets and stops."
+  },
+  {
+   "id": "aziz_daytrade-063",
+   "title": "Drawing support and resistance levels",
+   "type": "concept",
+   "summary": "Levels are found manually on daily charts using a set of practical guidelines. Useful levels are obvious, recent, within the current price range, and touched repeatedly at price extremes; they are zones a few cents wide, not exact prices. For day trading the wicks matter more than the closes, the opposite of swing trading, and if nothing clear is visible, nothing should be drawn.",
+   "rules": [
+    "Look for clusters of indecision candles and clear bounces",
+    "Use recent data only, and only levels near the current price",
+    "More touches at extremes means a stronger level",
+    "Treat each level as a zone of roughly 5-10 cents",
+    "Draw across wicks and extreme prices for day trading",
+    "If no clear level exists, use VWAP or moving averages instead"
+   ],
+   "tags": [
+    "support-resistance",
+    "levels",
+    "charting",
+    "daily-chart"
+   ],
+   "related": [
+    "Support or Resistance trading",
+    "Round-number levels",
+    "Scepticism about complex chart patterns and trend lines"
+   ],
+   "chapter": "Chapter 7: Strategy 7",
+   "pages": "145-146",
+   "launch_relevance": "Derive token levels algorithmically from repeated wick extremes within the current range and treat them as bands, not exact prices."
+  },
+  {
+   "id": "aziz_daytrade-064",
+   "title": "Round-number levels",
+   "type": "concept",
+   "summary": "Whole-dollar and half-dollar prices frequently behave as support or resistance, particularly in stocks under $10, even when no historical level appears there. Aziz uses them as profit targets when no charted level is available.",
+   "rules": [
+    "Expect reactions at .00 and .50 prices",
+    "Use the nearest round or half number as a target when no other level exists",
+    "Effect is strongest in sub-$10 stocks"
+   ],
+   "tags": [
+    "round-numbers",
+    "support-resistance",
+    "targets",
+    "psychological-levels"
+   ],
+   "related": [
+    "Support or Resistance trading",
+    "VWAP trading"
+   ],
+   "chapter": "Chapter 7: Strategies 6-7",
+   "pages": "140, 145, 150",
+   "launch_relevance": "Round market-cap and price milestones act as psychological take-profit zones on tokens."
+  },
+  {
+   "id": "aziz_daytrade-065",
+   "title": "Red-to-Green trading",
+   "type": "setup",
+   "summary": "The previous day's close is a strong reference level. When a stock in play moves toward that level on rising volume, the trader takes a position in that direction with the prior close as the profit target; the mirror case is Green-to-Red. The stop is whichever technical level is nearest the entry, and the move is expected to work quickly.",
+   "rules": [
+    "Watch price action relative to the previous day's close on watchlist stocks",
+    "Enter toward the prior close when volume is rising, for example from VWAP",
+    "Target: the previous day's close; usually exit the whole position there",
+    "Stop: break of the nearest technical level (VWAP, moving average or support)",
+    "Move the stop to breakeven once in profit; the trade should work immediately",
+    "Example: short from VWAP at about $47.80 to the prior close at $46.52"
+   ],
+   "tags": [
+    "red-to-green",
+    "previous-close",
+    "setup",
+    "levels",
+    "vwap"
+   ],
+   "related": [
+    "VWAP trading",
+    "Support or Resistance trading",
+    "Opening Range Breakout (ORB)"
+   ],
+   "chapter": "Chapter 7: Strategy 8",
+   "pages": "151-153",
+   "launch_relevance": "A key reference price such as the launch or listing price or a prior session close can act as a magnet target when price heads toward it on rising volume."
+  },
+  {
+   "id": "aziz_daytrade-066",
+   "title": "Opening Range Breakout (ORB)",
+   "type": "setup",
+   "summary": "The first minutes after the open are a violent contest between overnight holders taking profit or cutting losses and new participants. The trader waits for the opening range (5, 15 or 30 minutes) to form, then trades in the direction price breaks from it. ORB is only an entry trigger; stop and target come from VWAP and other levels. It suits mid- and large-cap names, not low-float gappers.",
+   "rules": [
+    "Watch the first 5 minutes (or 15/30) without trading and mark the range high and low",
+    "Require the opening range to be clearly smaller than the stock's ATR",
+    "Prefer high volume made of many orders, not a few large blocks",
+    "Enter long on a break above the range, short on a break below",
+    "Stop: close on the wrong side of VWAP",
+    "Target: next daily level, a daily-chart moving average, or the previous close",
+    "If no level exists, exit on a new 5-minute low (longs) or new 5-minute high (shorts)",
+    "Avoid on low-float stocks"
+   ],
+   "tags": [
+    "opening-range-breakout",
+    "breakout",
+    "orb",
+    "vwap",
+    "atr",
+    "setup"
+   ],
+   "related": [
+    "VWAP trading",
+    "Average True Range (ATR)",
+    "Red-to-Green trading",
+    "Liquidity: number of orders, not just volume"
+   ],
+   "chapter": "Chapter 7: Strategy 9",
+   "pages": "154-158",
+   "launch_relevance": "Let a token's first minutes define an initial range and trade the break, but only when that range is modest relative to expected volatility; frenzied launches that already moved a full range are poor candidates."
+  },
+  {
+   "id": "aziz_daytrade-067",
+   "title": "Liquidity: number of orders, not just volume",
+   "type": "metric",
+   "summary": "Aggregate volume can mislead: a million shares traded in ten huge blocks is not a liquid market. Aziz prefers high volume composed of many separate orders, which indicates broad participation and reliable fills. A stock that whips up and down without direction on heavy volume is likely computer-driven and should be avoided.",
+   "rules": [
+    "Check trade count alongside volume",
+    "Avoid names where volume comes from a few large prints",
+    "Avoid non-directional high-volume chop"
+   ],
+   "tags": [
+    "liquidity",
+    "volume",
+    "trade-count",
+    "market-quality"
+   ],
+   "related": [
+    "Opening Range Breakout (ORB)",
+    "Relative volume",
+    "High-frequency trading and algorithms"
+   ],
+   "chapter": "Chapter 7: Strategy 9",
+   "pages": "156-158",
+   "launch_relevance": "Count unique buyers and transactions, not just dollar volume; a few large wallets or wash trades inflating volume is not real liquidity."
+  },
+  {
+   "id": "aziz_daytrade-068",
+   "title": "New 5-minute low or high as exit signal",
+   "type": "rule",
+   "summary": "Across his setups Aziz uses one generic discretionary exit: for a long, the first 5-minute candle to trade below the prior candle's low shows buyers tiring; for a short, the first to exceed the prior high shows sellers tiring. It is used when no predefined level is available or to close out the final portion of a position.",
+   "rules": [
+    "Long: exit the remainder when a 5-minute candle makes a new low",
+    "Short: cover when a 5-minute candle makes a new high",
+    "Use as the fallback when no technical target exists"
+   ],
+   "tags": [
+    "exits",
+    "trailing",
+    "price-action",
+    "profit-taking"
+   ],
+   "related": [
+    "ABCD Pattern",
+    "Opening Range Breakout (ORB)",
+    "Scaling out of winners"
+   ],
+   "chapter": "Chapter 7",
+   "pages": "113-115, 127-129, 157-158",
+   "launch_relevance": "A simple mechanical trail for token runners: exit when a candle breaks the prior candle's low on the trading timeframe."
+  },
+  {
+   "id": "aziz_daytrade-069",
+   "title": "Indicators indicate, they do not dictate",
+   "type": "rule",
+   "summary": "Rule 10: indicators inform judgment but must not make the decision. Aziz distrusts crowded charts because signals conflict and slow reaction, and he argues that fully mechanical retail systems lose to better-funded algorithms. RSI is used to locate extremes for reversal candidates, not as a buy or sell trigger.",
+   "rules": [
+    "Keep intraday indicators to VWAP and a few moving averages",
+    "Use RSI only as a filter for stretched conditions",
+    "Require price action confirmation for every entry"
+   ],
+   "tags": [
+    "indicators",
+    "discretion",
+    "rsi",
+    "simplicity"
+   ],
+   "related": [
+    "Chart indicator set",
+    "Reversal setup: four required elements",
+    "Scepticism about complex chart patterns and trend lines"
+   ],
+   "chapter": "Chapter 7: Other Trading Strategies",
+   "pages": "159-160",
+   "launch_relevance": "A token score should rank candidates; the actual entry still needs a price-action trigger."
+  },
+  {
+   "id": "aziz_daytrade-070",
+   "title": "Develop and prove your own strategy",
+   "type": "rule",
+   "summary": "Strategies must fit the trader's account, personality and risk tolerance, so copying another trader does not work. Aziz insists on trading a written strategy with evidence behind it, practising it in a simulator, then going live small, and returning to the simulator whenever needed. The plan must not be altered once a position is open.",
+   "rules": [
+    "Trade only a written strategy with historical evidence",
+    "Suggested cycle: three months simulator, one month small live size, then back to simulator to fix errors",
+    "Never change the plan after entry",
+    "Do not mirror another trader's positions"
+   ],
+   "tags": [
+    "strategy",
+    "backtesting",
+    "simulator",
+    "planning",
+    "discipline"
+   ],
+   "related": [
+    "Master a few simple setups",
+    "Simulator training",
+    "If-then trade planning"
+   ],
+   "chapter": "Chapter 7: Develop Your Own Strategy",
+   "pages": "159-162",
+   "launch_relevance": "Backtest and paper-trade a launch setup, then go live at minimal size before scaling."
+  },
+  {
+   "id": "aziz_daytrade-071",
+   "title": "Trading based on the time of day",
+   "type": "rule",
+   "summary": "Aziz splits the session into the open, midday and the close, each needing different strategies and size. The open has the most volume and is his most profitable period; midday is thin and erratic and is where he does worst; the last hour is directional and dominated by professionals. He caps how much of the morning's gain he may give back later.",
+   "rules": [
+    "Open (first 90 minutes): largest size; Bull Flag and VWAP trades",
+    "Midday: smaller size, tight stops, best setups only; reversal, VWAP, moving-average and support/resistance trades",
+    "Close (last hour): moderate size; trade with the prevailing trend using VWAP, levels and moving averages",
+    "Never trade Bull Flag momentum at midday or the close",
+    "Give back no more than 30% of the open's profit later in the day; otherwise stop or switch to simulator",
+    "Track which time of day your profitable trades occur"
+   ],
+   "tags": [
+    "time-of-day",
+    "session",
+    "position-sizing",
+    "drawdown-limit"
+   ],
+   "related": [
+    "Time-of-day focus and avoiding pre-market",
+    "Bull Flag Momentum",
+    "Moving Average Trend trading"
+   ],
+   "chapter": "Chapter 7: Trading Based on the Time of Day",
+   "pages": "163-164",
+   "launch_relevance": "Token setups should be conditioned on launch age and current liquidity regime, with a rule limiting how much of early profit may be given back in thin periods."
+  },
+  {
+   "id": "aziz_daytrade-072",
+   "title": "Step-by-step trade example",
+   "type": "concept",
+   "summary": "Aziz walks through a single trade: a stock gapping down 14.5% with a 36-million float and a $1.86 ATR appeared on the morning scan. With no nearby daily levels, he watched VWAP for two 5-minute candles, saw buyers fail to hold above it, shorted at about $18.20 with the stop above VWAP, and covered near $17.40 when a 5-minute candle made a new high.",
+   "rules": [
+    "Scan: large gap, moderate float, high ATR",
+    "Observe the first 10 minutes before acting",
+    "Entry: after a 5-minute close below VWAP; stop just above VWAP",
+    "Exit: first 5-minute candle to make a new high"
+   ],
+   "tags": [
+    "example",
+    "vwap",
+    "gap",
+    "trade-plan",
+    "execution"
+   ],
+   "related": [
+    "VWAP trading",
+    "Pre-market gappers scan",
+    "New 5-minute low or high as exit signal"
+   ],
+   "chapter": "Chapter 8: Step-by-Step to a Successful Trade",
+   "pages": "166-168, 174",
+   "launch_relevance": "Shows the full pipeline to replicate for tokens: screen, observe, wait for the trigger at a control line, predefine the stop, exit on the first sign of reversal."
+  },
+  {
+   "id": "aziz_daytrade-073",
+   "title": "Trading process and routine",
+   "type": "concept",
+   "summary": "Aziz attributes his results to a fixed process: morning routine, watchlist, trade plan, initiation, execution, then journaling. A profitable trade needs every step done correctly, since a good setup on the wrong stock or with a bad exit still loses. He closes the watchlist fifteen minutes before the open and writes plans on cards so that the open only requires waiting for a trigger.",
+   "rules": [
+    "Follow the same sequence daily: routine, watchlist, plan, entry, management, review",
+    "Finalise the watchlist about 15 minutes before the open and add nothing afterwards",
+    "Write for each name: long plan, short plan, desired setup, targets, stop, and whether the profit window is large enough",
+    "Record the reasons for every entry and exit"
+   ],
+   "tags": [
+    "process",
+    "routine",
+    "planning",
+    "watchlist",
+    "discipline"
+   ],
+   "related": [
+    "If-then trade planning",
+    "Journaling and review",
+    "Pre-market gappers scan"
+   ],
+   "chapter": "Chapter 8: Step-by-Step to a Successful Trade",
+   "pages": "169-175",
+   "launch_relevance": "A fixed pipeline (screen, plan, trigger, manage, log) keeps launch trading consistent and auditable."
+  },
+  {
+   "id": "aziz_daytrade-074",
+   "title": "Emotion-free execution and physical condition",
+   "type": "psychology",
+   "summary": "Rule 11 says profitable trading contains no emotion. Aziz links decision quality to physical state and routine, exercising before the session and cutting habits he found harmful, and suggests testing one's self-discipline on a personal habit as a proxy for discipline under a losing trade. A pre-written plan removes much of the anxiety at the open and makes it easier to let winners run and cut losers.",
+   "rules": [
+    "Rule 11: emotional traders lose money",
+    "Enter without hesitation when the planned trigger appears; otherwise do nothing",
+    "Establish a consistent pre-session routine including exercise and adequate preparation time",
+    "Log physical state with trading results to find correlations"
+   ],
+   "tags": [
+    "psychology",
+    "discipline",
+    "routine",
+    "emotions",
+    "health"
+   ],
+   "related": [
+    "Emotional control and trading for skill",
+    "Trading process and routine"
+   ],
+   "chapter": "Chapter 8: Step-by-Step to a Successful Trade",
+   "pages": "170-174",
+   "launch_relevance": "Rule-based execution matters most for a 24/7 market where fatigue and FOMO degrade judgment."
+  },
+  {
+   "id": "aziz_daytrade-075",
+   "title": "Seven fundamentals for day trading",
+   "type": "concept",
+   "summary": "Aziz lists seven requirements for becoming consistently profitable: education with simulated trading, preparation, hard work, patience, discipline, mentorship within a community, and reflection through review. He adds that three skills underlie it all: reading the balance between buyers and sellers, managing money and trades well, and having the self-discipline to follow the plan. Several of the seven are to be practised around every individual trade.",
+   "rules": [
+    "Complete simulator education before live trading",
+    "Prepare before each session and before each trade",
+    "Wait for high-quality setups; follow the plan and stop every time",
+    "Use a mentor or community for feedback",
+    "Journal and review every trade"
+   ],
+   "tags": [
+    "process",
+    "discipline",
+    "education",
+    "patience",
+    "review"
+   ],
+   "related": [
+    "Simulator training",
+    "If-then trade planning",
+    "Journaling and review",
+    "Discipline: internal vs external"
+   ],
+   "chapter": "Chapter 9: Next Steps for Beginner Traders",
+   "pages": "176-177",
+   "launch_relevance": "The same seven habits apply to building and operating a launch-trading system: test, prepare, wait, obey rules, get outside review, and log everything."
+  },
+  {
+   "id": "aziz_daytrade-076",
+   "title": "Simulator training",
+   "type": "rule",
+   "summary": "New traders should never begin with real money. Aziz prescribes several months on a paid simulator with real-time data, trading the same size intended for live use so the emotional load is realistic, followed by a period of small live size. He estimates no one becomes consistent in under three to four months and that six to twelve is typical.",
+   "rules": [
+    "At least three months in a real-time simulator before live trading",
+    "Simulate with the exact position size and capital you will use live",
+    "Then at least three months live in small size",
+    "Do not use delayed-data simulators",
+    "Return to the simulator after bad losses or when testing a new strategy",
+    "Even in simulation, take only sound setups with good reward-to-risk"
+   ],
+   "tags": [
+    "simulator",
+    "paper-trading",
+    "education",
+    "practice"
+   ],
+   "related": [
+    "Develop and prove your own strategy",
+    "Hotkeys and execution speed",
+    "Staged learning path for setups"
+   ],
+   "chapter": "Chapter 9: Next Steps for Beginner Traders",
+   "pages": "178-180, 188",
+   "launch_relevance": "Paper-trade or replay launches with realistic size, slippage and fees before committing capital, and go back to paper after drawdowns."
+  },
+  {
+   "id": "aziz_daytrade-077",
+   "title": "Process goals, not income goals",
+   "type": "psychology",
+   "summary": "For at least the first two years Aziz advises against setting an income target; the goal should be to trade well, since only the decision process is controllable. Money is described as the by-product of executing sound trades with good reward-to-risk. Early results are treated as unimportant compared with building habits.",
+   "rules": [
+    "Set daily goals in terms of execution quality, not dollars",
+    "Do not set an absolute income target in the first two years",
+    "Treat the first six months of results as tuition",
+    "Benchmark: day traders aim for roughly 0.5-1% of account per day; top swing traders about 20% a year"
+   ],
+   "tags": [
+    "psychology",
+    "goals",
+    "process",
+    "expectations"
+   ],
+   "related": [
+    "Good trading day defined by process",
+    "Hide the P&L",
+    "Day trading is a business, not a get-rich scheme"
+   ],
+   "chapter": "Chapter 9: Next Steps for Beginner Traders",
+   "pages": "180-182, 203",
+   "launch_relevance": "Judge a launch strategy during its build-out by rule adherence and expectancy metrics, not by short-term profit."
+  },
+  {
+   "id": "aziz_daytrade-078",
+   "title": "Hide the P&L",
+   "type": "psychology",
+   "summary": "Watching the live profit-and-loss figure caused Aziz to exit valid trades when it turned negative and to grab profits early when it turned positive. His fix was to hide the column and manage solely by the technical levels in the plan. He recommends the same to beginners, even by taping over the screen.",
+   "rules": [
+    "Hide real-time P&L while a trade is open",
+    "Exit only at the planned stop or target levels",
+    "Do not let a dollar figure override a still-valid plan"
+   ],
+   "tags": [
+    "psychology",
+    "pnl",
+    "discipline",
+    "execution"
+   ],
+   "related": [
+    "Emotional control and trading for skill",
+    "Process goals, not income goals"
+   ],
+   "chapter": "Chapter 9: Next Steps for Beginner Traders",
+   "pages": "182",
+   "launch_relevance": "Manage open token positions by invalidation and target levels, not by the fluctuating dollar value of the bag."
+  },
+  {
+   "id": "aziz_daytrade-079",
+   "title": "Pre-trade information checklist",
+   "type": "rule",
+   "summary": "Preparation has two parts: pre-market work and the specific facts required before any trade. Aziz will not trade a name without knowing its average volume, ATR, key technical levels, short interest and the news behind the move. During the session he keeps asking a set of questions about control, levels, relative strength, where volume is trading, spread and smoothness of movement.",
+   "rules": [
+    "Know before trading: average volume, ATR, daily support/resistance, short interest, fresh news",
+    "Narrow the watchlist to two or three names",
+    "Ask: who controls price, which levels matter, is it stronger or weaker than the market",
+    "Ask: where is volume concentrated (VWAP, first five minutes, moving averages)",
+    "Ask: is the spread tradable; is the movement smooth or choppy",
+    "Check both 1-minute and 5-minute behaviour"
+   ],
+   "tags": [
+    "preparation",
+    "checklist",
+    "watchlist",
+    "atr",
+    "liquidity"
+   ],
+   "related": [
+    "Pre-market gappers scan",
+    "Trading process and routine",
+    "Bid-ask spread and Level 2"
+   ],
+   "chapter": "Chapter 9: Next Steps for Beginner Traders",
+   "pages": "182-184, 187-188",
+   "launch_relevance": "Maps to a token pre-trade checklist: liquidity, volatility, key levels, positioning, catalyst, who controls price, spread or price impact, and smoothness of the tape."
+  },
+  {
+   "id": "aziz_daytrade-080",
+   "title": "If-then trade planning",
+   "type": "rule",
+   "summary": "Because every trade is a new puzzle, Aziz prepares conditional plans for each watchlist name before the open: if price does X at level Y, then take action Z toward target T. Scenarios cover both directions and several levels, so that at the open the trader is only waiting for a trigger. Simulator practice makes forming these statements fast and mental.",
+   "rules": [
+    "Write an if-then statement for each plausible scenario on each watchlist name",
+    "Example: if price cannot get above VWAP in the first 15 minutes, short to the previous close",
+    "Example: if price breaks above VWAP on high volume, go long to the next resistance",
+    "Example: if price reaches resistance and is rejected, short back to VWAP",
+    "Include entry trigger, target and stop in every statement"
+   ],
+   "tags": [
+    "planning",
+    "if-then",
+    "trade-plan",
+    "vwap",
+    "levels"
+   ],
+   "related": [
+    "Trading process and routine",
+    "Trade plan questions",
+    "VWAP trading",
+    "Red-to-Green trading"
+   ],
+   "chapter": "Chapter 9: Next Steps for Beginner Traders",
+   "pages": "184-186",
+   "launch_relevance": "If-then scenarios translate directly into rule-based triggers for launch trading: condition, level, action, target and invalidation."
+  },
+  {
+   "id": "aziz_daytrade-081",
+   "title": "Patience and entry price",
+   "type": "rule",
+   "summary": "Good trades look obvious afterwards but require long stretches of watching to find. Entry price determines the reward-to-risk, so a strong stock that has already left a good entry is no longer a good trade. Missing a move costs nothing, whereas chasing it out of frustration turns one mistake into a costly second one.",
+   "rules": [
+    "If a watched name offers no good reward-to-risk entry, move on",
+    "Do not enter after price has moved well past the planned level",
+    "A missed trade is only an opportunity cost; never compensate by chasing",
+    "Accept that you will not participate in every move"
+   ],
+   "tags": [
+    "patience",
+    "entry",
+    "chasing",
+    "risk-reward",
+    "discipline"
+   ],
+   "related": [
+    "Do not chase extended moves",
+    "Minimum 2:1 reward-to-risk",
+    "Overtrading"
+   ],
+   "chapter": "Chapter 9: Next Steps for Beginner Traders",
+   "pages": "188-189",
+   "launch_relevance": "If the launch entry is missed, let it go; a late entry far above the trigger has a different and usually unacceptable risk profile."
+  },
+  {
+   "id": "aziz_daytrade-082",
+   "title": "Discipline: internal vs external",
+   "type": "psychology",
+   "summary": "Aziz argues institutional traders outperform retail mainly because firms enforce risk limits, and that many who leave to trade alone fail because their discipline was imposed from outside. A retail trader can break any rule unseen, so the control must be internal. Discipline means executing the plan and honouring the stop exactly as set, and not judging the strategy by any single stopped-out trade.",
+   "rules": [
+    "Honour the stop as planned; never alter it mid-trade",
+    "Do not judge a strategy on one trade; unexpected events will stop out good plans",
+    "After a stop, re-plan with a new if-then scenario; multiple small attempts are acceptable",
+    "Do not be stubborn; adapt to what the market is doing"
+   ],
+   "tags": [
+    "discipline",
+    "psychology",
+    "stop-loss",
+    "risk-limits"
+   ],
+   "related": [
+    "Accepting small losses",
+    "If-then trade planning",
+    "Add to winners, never average down"
+   ],
+   "chapter": "Chapter 9: Next Steps for Beginner Traders",
+   "pages": "189-192",
+   "launch_relevance": "Hard-coded risk limits in a bot or checklist supply the external discipline a solo trader lacks."
+  },
+  {
+   "id": "aziz_daytrade-083",
+   "title": "Mentorship and choosing a teacher",
+   "type": "concept",
+   "summary": "Trading alone is hard, so Aziz recommends a community and a mentor whose style suits the trader's personality. He distinguishes the best trader from the best teacher: coaching ability and clear communication matter more than rank. Membership must not replace independent judgment.",
+   "rules": [
+    "Choose a mentor for teaching ability and style fit, not just performance",
+    "Stay an independent thinker; do not follow the room or moderator",
+    "Keep learning and keep healthy scepticism about any source"
+   ],
+   "tags": [
+    "mentorship",
+    "community",
+    "education",
+    "independence"
+   ],
+   "related": [
+    "Independent thinking in a chatroom",
+    "Seven fundamentals for day trading"
+   ],
+   "chapter": "Chapter 9: Next Steps for Beginner Traders",
+   "pages": "178, 181, 192-193",
+   "launch_relevance": "none"
+  },
+  {
+   "id": "aziz_daytrade-084",
+   "title": "Journaling and review",
+   "type": "rule",
+   "summary": "Record-keeping is presented as the element that ties psychology, strategy and risk management together and as the main route to improvement. Each trade is logged with context, and screenshots or video are reviewed afterwards; watching replays shows how slow and readable the market is without emotion. Reviews should pinpoint the specific weak area.",
+   "rules": [
+    "Log for every trade: physical state, time of day, intended strategy, how it was found, entry quality (reward-to-risk), sizing and management, exit execution",
+    "Capture a chart screenshot at the end of each trade",
+    "Review recordings for missed size, premature exits, overly aggressive entries and poor reward-to-risk trades",
+    "When struggling, diagnose specifically: stock selection, entries, discipline, platform, or general market conditions",
+    "Adjust the system continuously based on reviews"
+   ],
+   "tags": [
+    "journal",
+    "review",
+    "process",
+    "improvement"
+   ],
+   "related": [
+    "Trading process and routine",
+    "Good trading day defined by process",
+    "Trading based on the time of day"
+   ],
+   "chapter": "Chapter 9: Next Steps for Beginner Traders",
+   "pages": "193-201",
+   "launch_relevance": "Log every launch trade with setup tag, entry quality, sizing and exit adherence so the scoring model and rules can be refined from evidence."
+  },
+  {
+   "id": "aziz_daytrade-085",
+   "title": "Staged learning path for setups",
+   "type": "rule",
+   "summary": "Aziz proposes introducing setups one at a time in order of difficulty when going live. Support/resistance and VWAP trades come first, then reversals, then moving-average trend trades, and finally Bull Flag momentum, which he considers hardest to execute and to control risk in. Raising size or gambling in response to slow early results is identified as the typical self-destructive reaction.",
+   "rules": [
+    "Month one live: only support/resistance or VWAP trades",
+    "Next: reversal trades only",
+    "Next: moving-average trend trades",
+    "Last: Bull Flag momentum",
+    "Do not increase size to force results",
+    "Allow eight to twelve months to reach consistency"
+   ],
+   "tags": [
+    "learning",
+    "strategy-selection",
+    "progression",
+    "discipline"
+   ],
+   "related": [
+    "Simulator training",
+    "Master a few simple setups",
+    "Bull Flag Momentum"
+   ],
+   "chapter": "Chapter 9: Final Words",
+   "pages": "202-203",
+   "launch_relevance": "Momentum on thin-supply launches is the hardest category; build competence on level and VWAP-based trades in liquid tokens first."
+  },
+  {
+   "id": "aziz_daytrade-086",
+   "title": "Daily profit goal and stopping",
+   "type": "rule",
+   "summary": "Aziz sets a daily profit target tied to account size and stops or eases off once it is reached, on the view that money already made is easy to give back. He combines this with a limit on how much of the morning's gain may be lost later in the day. The glossary restates that a trader should not get greedy after hitting the target.",
+   "rules": [
+    "Define a daily profit target proportional to the account",
+    "After reaching it, stop or take only exceptional setups",
+    "Do not give back more than 30% of the open's profit later in the session"
+   ],
+   "tags": [
+    "daily-goal",
+    "discipline",
+    "profit-protection",
+    "drawdown-limit"
+   ],
+   "related": [
+    "Trading based on the time of day",
+    "Time-of-day focus and avoiding pre-market",
+    "Overtrading"
+   ],
+   "chapter": "Chapter 2; Chapter 7; Glossary",
+   "pages": "34-35, 164, 217",
+   "launch_relevance": "A daily profit lock and give-back limit prevent a good launch session from being eroded by low-quality later trades."
+  },
+  {
+   "id": "aziz_daytrade-087",
+   "title": "Andrew's 11 rules of day trading",
+   "type": "rule",
+   "summary": "The book closes with a one-page summary of its eleven rules, which Aziz keeps beside his desk. They cover expectations, treating trading as a business, no overnight holds, catalyst checking, risk management with a 2:1 minimum, risk as the trader's only job, trading only stocks in play, guerrilla-style selectivity, reading candles, indicators as aids, and removing emotion.",
+   "rules": [
+    "1-2: not a quick-riches method; treat it as a serious business",
+    "3: no overnight positions, even if it means a loss",
+    "4: check whether the move is market-driven or catalyst-driven",
+    "5-6: risk management decides success; minimum 2:1 reward-to-risk",
+    "7: trade only high-relative-volume names with catalysts",
+    "8: strike selectively, take profit, get out",
+    "9: close above open means buying pressure; below means selling pressure",
+    "10: indicators inform but do not decide",
+    "11: no emotional trading"
+   ],
+   "tags": [
+    "rules",
+    "summary",
+    "risk-management",
+    "discipline",
+    "stocks-in-play"
+   ],
+   "related": [
+    "Minimum 2:1 reward-to-risk",
+    "Stocks in Play",
+    "Indicators indicate, they do not dictate",
+    "Emotion-free execution and physical condition"
+   ],
+   "chapter": "Andrew's 11 Rules of Day Trading",
+   "pages": "205",
+   "launch_relevance": "A compact rule set to adapt as hard constraints for launch trading: catalyst check, relative volume, 2:1 minimum, strict invalidation, no emotional overrides."
+  }
+ ]
+}

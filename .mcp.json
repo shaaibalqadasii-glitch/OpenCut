@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "launchguard": {
+      "command": "python3",
+      "args": ["-m", "launchguard.mcp_server"],
+      "env": { "PYTHONPATH": "trading" }
+    }
+  }
+}

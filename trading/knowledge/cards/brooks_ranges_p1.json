@@ -1,0 +1,2468 @@
+{
+ "book": {
+  "id": "brooks_ranges",
+  "title": "Trading Price Action: Trading Ranges",
+  "author": "Al Brooks"
+ },
+ "cards": [
+  {
+   "id": "brooks_ranges-p1-001",
+   "title": "Institutions are the market",
+   "type": "concept",
+   "summary": "Brooks argues that the great bulk of volume in liquid markets comes from institutions, so price can only reach a level if large players are willing to transact there on both sides. An individual's stop is not being hunted; the level is tested because some institution judges it profitable to sell there and another to buy. The practical consequence is to read the chart as a record of what the net institutional flow did and trade with it rather than rationalise against it.",
+   "rules": [
+    "If a segment of the chart rose, assume net institutional buying; if it fell, net selling - trade in that direction.",
+    "When a bar dips below the prior bar's low in a rising market and the trend continues, treat the dip as institutional buying, not a sell signal.",
+    "Do not attribute a stop-out to stop hunting; ask what large traders considered value at that price."
+   ],
+   "tags": [
+    "institutions",
+    "order-flow",
+    "price-action",
+    "trend"
+   ],
+   "related": [
+    "Strong bulls and bears",
+    "Buying pressure",
+    "Always-in direction"
+   ],
+   "chapter": "Introduction",
+   "pages": "55-60",
+   "launch_relevance": "On new tokens the 'institutions' are the few large wallets and market makers; price only moves where they are willing to trade, so follow the dominant wallets' net flow rather than narrative."
+  },
+  {
+   "id": "brooks_ranges-p1-002",
+   "title": "Directional probability hovers near 50-50",
+   "type": "metric",
+   "summary": "For an equidistant move up versus down of a size that is reasonable for the time frame, the chance of either happening first is close to 50 percent most of the time. Only briefly, during strong trends or breakouts, does it rise to roughly 60-70 percent, and it then drifts back toward uncertainty, typically at a support/resistance or measured-move area. Uncertainty is the signature of a trading range.",
+   "rules": [
+    "Baseline assumption: P(up X before down X) = ~50% unless there is clear evidence of a spike/trend.",
+    "In a strong trend or breakout, estimate directional probability at 60-70% in the trend direction, not higher.",
+    "If you cannot form a confident opinion about direction, classify the market as a trading range.",
+    "Expect directional edge to decay at measured-move targets and other magnets."
+   ],
+   "tags": [
+    "probability",
+    "trading-range",
+    "traders-equation",
+    "uncertainty"
+   ],
+   "related": [
+    "Trader's equation",
+    "Measured moves",
+    "Breakout mode"
+   ],
+   "chapter": "Introduction",
+   "pages": "82-83",
+   "launch_relevance": "Default every launch chart to a coin flip and only upgrade the directional score to 60-70% when breakout-strength evidence is present; decay the score as price reaches projected targets."
+  },
+  {
+   "id": "brooks_ranges-p1-003",
+   "title": "Persistence beats mean-reversion logic (market inertia)",
+   "type": "concept",
+   "summary": "Markets are not coin flips from trade to trade: whatever regime is in force tends to persist. In a trend most reversal attempts fail, and in a trading range most breakout attempts fail; Brooks puts the odds of continuation around 70 percent or more. Betting that a streak 'must' end is the gambler's fallacy applied to price.",
+   "rules": [
+    "In a trend, assume ~70%+ of reversal attempts fail and become flags.",
+    "In a trading range, assume ~70%+ of breakout attempts fail and reverse back in.",
+    "Never take a trade solely because several prior signals in one direction failed and a winner is 'due'."
+   ],
+   "tags": [
+    "inertia",
+    "trend",
+    "trading-range",
+    "probability",
+    "failed-breakout"
+   ],
+   "related": [
+    "Most breakouts fail",
+    "Eighty percent rule for trading ranges"
+   ],
+   "chapter": "Introduction",
+   "pages": "102-103",
+   "launch_relevance": "For a token ranging after launch, score any single breakout attempt as more likely to fail than succeed unless strength criteria are met; for a token in a clean trend, do not fade it on dips alone."
+  },
+  {
+   "id": "brooks_ranges-p1-004",
+   "title": "Martingale paradox",
+   "type": "risk",
+   "summary": "Doubling size and reversing after each loss is profitable on paper but unworkable in practice, because the size needed after a losing streak quickly exceeds what the trader can tolerate. Starting at one unit, four straight losses demands 16 units and eight demands 256. A trader comfortable with the large size would never start at one, and vice versa.",
+   "rules": [
+    "Do not increase position size as a function of consecutive losses.",
+    "Size after n doubling losses = 2^n units; verify the worst plausible streak is fundable before using any scale-up scheme."
+   ],
+   "tags": [
+    "position-sizing",
+    "risk",
+    "martingale",
+    "psychology"
+   ],
+   "related": [
+    "Scaling in",
+    "Gambling after losses"
+   ],
+   "chapter": "Introduction",
+   "pages": "97-104",
+   "launch_relevance": "Never average-down or double after losses on illiquid launch tokens; a streak plus thin liquidity makes the required size unfillable."
+  },
+  {
+   "id": "brooks_ranges-p1-005",
+   "title": "Revenge trading turns trading into gambling",
+   "type": "psychology",
+   "summary": "Trading becomes gambling whenever rules are abandoned for hope. The typical trigger is a pair of losses: the trader, anxious to be whole again, takes setups known to be low probability and takes on more risk instead of less. Patience for the best setups, like waiting for good hands in poker, is the edge.",
+   "rules": [
+    "After two consecutive losses, do not lower setup standards or raise size.",
+    "Only trade setups that meet the written rule set; a trade taken to 'get back' losses is disqualified.",
+    "Evaluate a method over ~100 trades, not the last one or two."
+   ],
+   "tags": [
+    "psychology",
+    "discipline",
+    "risk",
+    "overtrading"
+   ],
+   "related": [
+    "Martingale paradox",
+    "I-don't-care position size"
+   ],
+   "chapter": "Introduction",
+   "pages": "100-102",
+   "launch_relevance": "A scoring system should throttle entries after consecutive losing launches rather than chase the next hot token."
+  },
+  {
+   "id": "brooks_ranges-p1-006",
+   "title": "Ignore news; the chart shows how money interprets it",
+   "type": "rule",
+   "summary": "News, pundits and takeover headlines have both bullish and bearish readings, and the trader cannot manage a trade from someone else's opinion or time frame. What matters is how price reacts: a stock can gap up on great earnings and then collapse, or evaporate after a buyout offer. A violent rally inside a larger bear trend is presumed to be a bear flag until higher highs and higher lows prove otherwise.",
+   "rules": [
+    "Trade the price reaction to news, never the headline's implied direction.",
+    "A large up move in a bear trend is treated as a bear flag unless followed by a sequence of higher lows and higher highs.",
+    "If the chart is unclear, do not trade; wait for clarity."
+   ],
+   "tags": [
+    "news",
+    "price-action",
+    "discipline",
+    "gap"
+   ],
+   "related": [
+    "Institutions are the market",
+    "Opening gap"
+   ],
+   "chapter": "Introduction",
+   "pages": "83-95",
+   "launch_relevance": "Score launch tokens on price/volume response to announcements and listings, not on the announcement itself; hype spikes in a downtrending token are presumed bear flags."
+  },
+  {
+   "id": "brooks_ranges-p1-007",
+   "title": "Pullback depth threshold: beyond ~75 percent it is a new trend",
+   "type": "metric",
+   "summary": "After a fast, low-overlap trend the odds favour a pullback and then a test of the trend's extreme. That expectation weakens sharply once the pullback retraces about three quarters or more of the move; at that point it is more useful to think of the counter-move as a new opposite trend than as a pullback.",
+   "rules": [
+    "After a strong momentum leg, expect pullback then retest of the extreme while retracement < ~75%.",
+    "If retracement >= ~75%, stop treating the move as a pullback; reclassify as a possible opposite trend."
+   ],
+   "tags": [
+    "pullback",
+    "retracement",
+    "trend",
+    "probability"
+   ],
+   "related": [
+    "First pullback sequence",
+    "Measured moves"
+   ],
+   "chapter": "Introduction",
+   "pages": "93-94",
+   "launch_relevance": "A launch token that gives back more than about three quarters of its initial pump should no longer be scored as a 'dip in an uptrend'."
+  },
+  {
+   "id": "brooks_ranges-p1-008",
+   "title": "Signs of a strong breakout (checklist)",
+   "type": "metric",
+   "summary": "Breakout quality is graded by accumulation of evidence: a large trend body with small tails, follow-through bars with with-trend bodies, a spike lasting several bars with minimal overlap, urgency (no pullback for buyers), bars opening beyond prior closes, micro gaps between the bar before and after a trend bar, and many prior closes/highs being reversed. Unusually heavy volume (roughly 10-20 times recent average on the breakout bar) raises the odds of follow-through and a measured move. A first pullback that is late, short, shallow and does not return to the breakout point confirms strength.",
+   "rules": [
+    "Breakout bar: large body, close near extreme, small tails; bigger is better.",
+    "Next 2-3 bars have with-trend bodies at least average size.",
+    "Spike runs 5-10 bars without a pullback of more than about one bar.",
+    "Volume of breakout bar ~10-20x recent average increases measured-move odds.",
+    "First pullback comes only after 3+ bars, lasts 1-2 bars, and does not reach the breakout point or the entry price.",
+    "While forming, the breakout bar's intrabar pullbacks stay under ~25% of its height.",
+    "A close that exceeds the closes of many prior bars (5-20+) is stronger than merely exceeding their highs."
+   ],
+   "tags": [
+    "breakout",
+    "strength",
+    "volume",
+    "follow-through",
+    "gap",
+    "checklist"
+   ],
+   "related": [
+    "Micro measuring gap",
+    "Follow-through bar",
+    "Breakout pullback"
+   ],
+   "chapter": "Signs of Strength",
+   "pages": "111-120",
+   "launch_relevance": "Directly usable as a launch-breakout score: body-to-range ratio, consecutive with-trend candles, relative volume multiple, and whether the first dip holds above the breakout level."
+  },
+  {
+   "id": "brooks_ranges-p1-009",
+   "title": "Bar counting basics: high 1/2 and low 1/2",
+   "type": "definition",
+   "summary": "In a pullback within a bull trend or range, the first bar whose high exceeds the prior bar's high is a high 1 and marks the end of the first leg down; after a lower high, the next such bar is a high 2, completing an ABC correction. A third occurrence (high 3) is usually a wedge flag and a high 4 often a larger two-legged correction or a small spike-and-channel. Low 1-4 are the mirror image in bear trends. A failed high 4 or low 4 signals the trend side has lost control.",
+   "rules": [
+    "High 2 entry: buy one tick above the bar that makes the second 'high above prior high' in a bull pullback.",
+    "If price falls below a high 4 signal bar's low after triggering, stop treating the move as a bull pullback; wait.",
+    "If price trades above a low 4 signal bar's high, bears have lost control; expect two-sided trading or a bull swing."
+   ],
+   "tags": [
+    "bar-counting",
+    "pullback",
+    "high-2",
+    "low-2",
+    "abc-correction",
+    "entry"
+   ],
+   "related": [
+    "ABC correction",
+    "Wedge flag",
+    "High 1 in strong spike"
+   ],
+   "chapter": "Bar Counting Basics",
+   "pages": "127-129",
+   "launch_relevance": "A two-attempt dip (second higher-high candle after a pullback) is a mechanical re-entry trigger on trending launch tokens."
+  },
+  {
+   "id": "brooks_ranges-p1-010",
+   "title": "Every bar is a breakout; the core question is succeed or fail",
+   "type": "concept",
+   "summary": "Brooks frames all trading as one repeated decision: will this breakout continue or fail and reverse? Every trend bar is itself a breakout, a spike, a climax and a gap, with buyers and sellers at both of its ends. A breakout is any move beyond a prior significant price, including the previous bar's extreme, and because of market inertia most of them fail.",
+   "rules": [
+    "At each breakout decide: believer (trade with it) or non-believer (fade it); if neither is clear, wait.",
+    "Default prior: a breakout attempt fails more often than it succeeds.",
+    "The prior bar's high/low is a lower-time-frame swing point; a swing high is a higher-time-frame bar high."
+   ],
+   "tags": [
+    "breakout",
+    "failed-breakout",
+    "reversal",
+    "price-action"
+   ],
+   "related": [
+    "Most breakouts fail",
+    "Breakout mode",
+    "Failed breakout"
+   ],
+   "chapter": "Part I: Breakouts",
+   "pages": "130-133",
+   "launch_relevance": "For launch tokens each new high is a breakout test: classify it as continuation or failure using strength evidence instead of assuming pumps continue."
+  },
+  {
+   "id": "brooks_ranges-p1-011",
+   "title": "Breakout point, breakout test and breakout gap",
+   "type": "definition",
+   "summary": "The price exceeded by a breakout is the breakout point. A later pullback that returns to that area is the breakout test, and the space left between the breakout point and the low (or high) of that test is the breakout gap. A gap that stays open is a sign of strength and its midpoint often projects a measured move.",
+   "rules": [
+    "Mark breakout point = prior swing high/low or range edge that was exceeded.",
+    "If the first pullback's extreme stays beyond the breakout point, record an open gap = strength.",
+    "Projection: target = gap midpoint + (gap midpoint - start of the move)."
+   ],
+   "tags": [
+    "breakout",
+    "gap",
+    "measured-move",
+    "support-resistance"
+   ],
+   "related": [
+    "Measuring gap",
+    "Breakout pullback",
+    "Negative gap"
+   ],
+   "chapter": "Part I: Breakouts",
+   "pages": "132-133, 156-157",
+   "launch_relevance": "Whether a token's first retest holds above the broken level (open gap) is a clean binary feature for continuation scoring and gives a projected target."
+  },
+  {
+   "id": "brooks_ranges-p1-012",
+   "title": "Context filter: breakout inside a larger trading range",
+   "type": "rule",
+   "summary": "A strong spike has to be judged against the whole screen, not only the current leg. If no bars exist to the left at the current price, buying spike closes with a stop under the spike is reasonable. If the spike is still below highs from 20-30 bars earlier, the market may simply be vacuuming to the top of a larger range, where smart money takes profits or shorts; there, only pullbacks should be bought.",
+   "rules": [
+    "If price is in 'clear air' (no bars to the left at this level), buying the close of strong breakout bars is allowed with stop below the spike and reduced size.",
+    "If the spike is still beneath a swing high within the last ~20-30 bars, do not buy closes near its top; buy pullbacks only.",
+    "Trade as a trading range until the trend is unambiguous."
+   ],
+   "tags": [
+    "breakout",
+    "trading-range",
+    "context",
+    "vacuum",
+    "entry"
+   ],
+   "related": [
+    "Buy and sell vacuums",
+    "Eighty percent rule for trading ranges"
+   ],
+   "chapter": "Part I: Breakouts",
+   "pages": "134, 142-143",
+   "launch_relevance": "Distinguish a token breaking to all-time highs (no overhead supply) from one spiking toward a prior local high where bag-holders sell; chase only the former."
+  },
+  {
+   "id": "brooks_ranges-p1-013",
+   "title": "I-don't-care position size for breakouts",
+   "type": "rule",
+   "summary": "Breakouts require wide stops (often below the spike) and move fast, which makes traders freeze. The remedy is to cut size until the dollar risk is trivial, typically to a third or a quarter of normal, and take the trade with the wide stop. Institutions do the same thing: they keep dollars at risk constant by shrinking size as stop distance grows.",
+   "rules": [
+    "Position size = fixed dollar risk / distance to the structurally correct stop.",
+    "On fast breakouts with wide stops, trade 1/4 to 1/3 normal size rather than skip or tighten the stop.",
+    "Only apply the 'don't care' mindset after a valid setup is identified, never to justify weak setups."
+   ],
+   "tags": [
+    "position-sizing",
+    "breakout",
+    "stop-loss",
+    "psychology",
+    "risk"
+   ],
+   "related": [
+    "Trader's equation",
+    "Entering in spikes"
+   ],
+   "chapter": "Part I: Breakouts",
+   "pages": "135-139",
+   "launch_relevance": "Volatile launches need wide invalidation levels; size down so that the wide stop costs the same fixed fraction of capital."
+  },
+  {
+   "id": "brooks_ranges-p1-014",
+   "title": "Ways to enter a strong breakout spike",
+   "type": "setup",
+   "summary": "Once a move has clearly flipped the always-in direction, the priority is getting at least a small position on rather than waiting for a deep pullback that may not come. Brooks lists a menu: at the close of the convincing bar (or the next bar if confirmation is wanted), on tiny pullbacks with limit orders, at or below the low of the first pause bar, on a stop above a pause bar, at a test of the bar before the breakout, or on the first high 1. The position is then managed as a swing toward a measured move, not scalped.",
+   "rules": [
+    "Enter at market/close of the bar that confirms always-in, or after one more with-trend close.",
+    "Limit buy at the close, at the low, or 1-2 ticks below the low of the first pause/pullback bar.",
+    "If limit orders go unfilled, place a stop one tick beyond the pause bar in the trend direction.",
+    "Initial stop: below the breakout bar low or below the bottom of the spike.",
+    "Target: measured move equal to the spike height; do not exit for a scalp."
+   ],
+   "tags": [
+    "breakout",
+    "entry",
+    "spike",
+    "pullback",
+    "measured-move"
+   ],
+   "related": [
+    "High 1 in strong spike",
+    "I-don't-care position size",
+    "Always-in direction"
+   ],
+   "chapter": "Part I: Breakouts",
+   "pages": "138-140",
+   "launch_relevance": "On a confirmed launch breakout, enter a starter position immediately and add on the first shallow dip instead of waiting for a deep retrace."
+  },
+  {
+   "id": "brooks_ranges-p1-015",
+   "title": "Fading a single countertrend bar in a strong trend",
+   "type": "setup",
+   "summary": "Because most reversal attempts fail, a large countertrend bar in a strong trend is commonly bought (in a bull trend) at its close. The first objective is the other end of that bar and the second is a measured move of the bar's height beyond it. If a second and third strong countertrend bar follow, the always-in direction has probably flipped and the faders must exit.",
+   "rules": [
+    "In a strong bull trend, buy the close of a lone large bear bar; add above the next bar if it has a bull body.",
+    "Target 1: the bear bar's high. Target 2: high + height of the bear bar.",
+    "Stop: roughly the bar's height below entry, or the usual money stop.",
+    "Exit if two or three consecutive strong bear bars form (always-in flipped)."
+   ],
+   "tags": [
+    "reversal",
+    "failed-breakout",
+    "trend",
+    "fade",
+    "measured-move"
+   ],
+   "related": [
+    "Persistence beats mean-reversion logic",
+    "Failed breakout"
+   ],
+   "chapter": "Part I: Breakouts",
+   "pages": "141-142, 162",
+   "launch_relevance": "One large red candle in a strong uptrend is more often a dip than a top; require consecutive strong red candles before scoring a reversal."
+  },
+  {
+   "id": "brooks_ranges-p1-016",
+   "title": "New high in a trend: new buying, profit taking, or shorting",
+   "type": "concept",
+   "summary": "A move above a prior high is met by one of three dominant flows, and the market's response reveals which. If price extends at least a scalp before pulling back, new buyers dominated; if it stalls sideways with weak bars, bulls were taking profits and will buy lower; if it reverses hard, strong bears took over and a correction of at least two legs and roughly ten bars is likely. As a trend ages the mix shifts from the first toward the third.",
+   "rules": [
+    "Extension beyond the old high by at least a scalp before any pullback = strong trend, buy pullbacks.",
+    "Hesitation with overlapping bars and tails at the new high = profit taking; expect a deeper pullback before new longs.",
+    "Sharp reversal from the new high = expect >= 2 legs and >= ~10 bars of correction.",
+    "Once pullbacks have broken well below the trend line and moving average, treat the next new high as a short zone."
+   ],
+   "tags": [
+    "breakout",
+    "trend",
+    "profit-taking",
+    "reversal",
+    "two-legged-correction"
+   ],
+   "related": [
+    "Trend maturing into trading range",
+    "Ten-bar two-legged correction"
+   ],
+   "chapter": "Part I: Breakouts",
+   "pages": "143-153, 158-162",
+   "launch_relevance": "How a token behaves at each new high (extends, stalls, or rejects) is a direct read on whether holders are adding, taking profit, or distributing."
+  },
+  {
+   "id": "brooks_ranges-p1-017",
+   "title": "Exhaustive breakout late in a trend (vacuum climax)",
+   "type": "risk",
+   "summary": "In an extended trend, an unusually large trend bar or two near a measured-move target or channel line is often an exhaustion event, especially as the second or third consecutive climax. Strong traders step aside to let price run to the level, creating a vacuum; then both profit-taking bulls and new bears sell the close and the following bars. The usual result is at least a ten-bar, two-legged correction, often below the moving average.",
+   "rules": [
+    "Flag as exhaustion risk: largest bull bars of the trend appearing late, near a target/channel line, as the 2nd-3rd consecutive climax without correction.",
+    "Do not initiate new longs on such bars; take profits into them.",
+    "After the climax, wait for a correction of >= ~10 bars and two legs before buying again."
+   ],
+   "tags": [
+    "climax",
+    "exhaustion",
+    "vacuum",
+    "trend",
+    "profit-taking",
+    "reversal"
+   ],
+   "related": [
+    "Buy and sell vacuums",
+    "Exhaustion gap",
+    "Consecutive climaxes"
+   ],
+   "chapter": "Part I: Breakouts",
+   "pages": "149-151, 161-162",
+   "launch_relevance": "The biggest green candle after an already-extended launch run is more likely late-buyer exit liquidity than a fresh breakout; penalise entries there."
+  },
+  {
+   "id": "brooks_ranges-p1-018",
+   "title": "Three outcomes at a trading range extreme",
+   "type": "concept",
+   "summary": "At the top or bottom of a range only three things can happen: price reverses, price breaks out then fails and reverses, or price breaks out successfully. Only the last produces a trend, which is another way of seeing why most breakout attempts fail. A breakout-mode setup in the middle of a range can even behave inversely, with more sellers above and more buyers below.",
+   "rules": [
+    "At a range edge assign roughly one-in-three or lower weight to a clean successful breakout unless strength signs are present.",
+    "In the middle of a range, avoid stop-entry breakout trades; wait for clarity or an edge."
+   ],
+   "tags": [
+    "trading-range",
+    "breakout",
+    "failed-breakout",
+    "probability"
+   ],
+   "related": [
+    "Most breakouts fail",
+    "Breakout mode"
+   ],
+   "chapter": "Part I: Breakouts",
+   "pages": "156-157",
+   "launch_relevance": "For tokens consolidating post-launch, discount range-edge breakouts unless accompanied by strength evidence; avoid mid-range entries."
+  },
+  {
+   "id": "brooks_ranges-p1-019",
+   "title": "Volume as a secondary confirmation of breakouts",
+   "type": "metric",
+   "summary": "Brooks treats volume as optional but notes that reversals and breakouts with lasting follow-through typically print about 5-10 times the average bar's volume, and the most reliable ones far more. A reversal bar with only about three times average volume in a strong opposing trend, followed by just two bars up and a big tail, is weak. Price action alone is sufficient, but a huge-volume breakout bar raises the odds of a measured move.",
+   "rules": [
+    "Strong breakout/reversal bar: volume >= ~5-10x the recent average bar.",
+    "~3x average volume on a countertrend reversal bar is not enough to assume a trend change.",
+    "Use volume only as a tiebreaker; the price structure decides."
+   ],
+   "tags": [
+    "volume",
+    "breakout",
+    "reversal",
+    "confirmation"
+   ],
+   "related": [
+    "Signs of a strong breakout"
+   ],
+   "chapter": "Part I: Breakouts",
+   "pages": "162-165",
+   "launch_relevance": "Relative volume multiple on the breakout candle is a high-value feature for launch tokens: 5-10x or more baseline supports continuation, about 3x is weak."
+  },
+  {
+   "id": "brooks_ranges-p1-020",
+   "title": "Breakout spike math: 60 percent chance of a spike-height measured move",
+   "type": "metric",
+   "summary": "Once a breakout spike is convincing, Brooks estimates at least a 60 percent (sometimes 70-80 percent) chance that price travels a further distance equal to the spike's height before it returns to the bottom of the spike. A buyer who risks to the spike's low therefore has reward at least equal to risk at better than even odds. If the spike keeps growing after entry, the original risk stays fixed while the projected target rises, improving the equation for early entrants.",
+   "rules": [
+    "Risk = entry minus one tick below the lowest bar of the spike (bull case).",
+    "Target = spike top + spike height (measure open/low of first spike bar to close/high of last).",
+    "Assume P(target before stop) >= 60% only when the spike meets strong-breakout criteria.",
+    "Re-measure the target each time the spike extends; early entries keep their original risk.",
+    "The spike ends at the first pause/opposite bar; that begins the channel phase."
+   ],
+   "tags": [
+    "breakout",
+    "spike",
+    "measured-move",
+    "traders-equation",
+    "probability",
+    "risk-reward"
+   ],
+   "related": [
+    "Trader's equation",
+    "Spike and channel",
+    "I-don't-care position size"
+   ],
+   "chapter": "Chapter 1: Example of How to Trade a Breakout",
+   "pages": "166-172, 196-198, 225",
+   "launch_relevance": "Gives a concrete target/invalidation pair for launch pumps: stop under the impulse base, target one impulse-height above its top, with roughly 60% odds when the impulse is clean."
+  },
+  {
+   "id": "brooks_ranges-p1-021",
+   "title": "Take at least a small position immediately in a reliable spike",
+   "type": "rule",
+   "summary": "When a trader notices they are hoping for a pullback but fear it will not come, that feeling itself is evidence of a strong breakout. Because everyone wants the pullback and bears have stopped selling, the dip is deferred and shallow. The correct action is to buy a small piece at the market or on a one- to two-tick dip with a worst-case stop, then add once the stop can be tightened, never exceeding normal total risk.",
+   "rules": [
+    "If you want a pullback and it has not come after several strong bars, buy a starter position at market.",
+    "Initial stop at the worst-case level (bottom of spike); size so risk <= normal (e.g., risk 3x normal distance -> 1/3 size).",
+    "Add only after price moves in favour and the stop on the whole position can be tightened; total risk stays <= normal.",
+    "Trail stop below the most recent strong trend bar or below a micro measuring gap as the spike extends."
+   ],
+   "tags": [
+    "breakout",
+    "entry",
+    "position-sizing",
+    "spike",
+    "stop-loss",
+    "trailing-stop"
+   ],
+   "related": [
+    "Ways to enter a strong breakout spike",
+    "Pressing a winning trade"
+   ],
+   "chapter": "Chapter 1: Example of How to Trade a Breakout",
+   "pages": "169-173",
+   "launch_relevance": "Launch runs rarely offer a comfortable dip; a small starter with a wide structural stop beats waiting for a retrace that never comes."
+  },
+  {
+   "id": "brooks_ranges-p1-022",
+   "title": "Worst-case buy stop above the spike high",
+   "type": "rule",
+   "summary": "When a newly established strong trend begins its first pullback, a trader who is waiting for a deeper two-legged dip risks being left behind. Brooks' safeguard is to place a stop order one tick beyond the spike's extreme as soon as the pullback begins. If an earlier entry such as a high 1 is taken, the order is cancelled; otherwise the trader is swept in when the trend resumes, with a stop under the most recent minor pullback.",
+   "rules": [
+    "As soon as the first pause/pullback bar forms after a strong always-in spike, place a buy stop 1 tick above the spike high.",
+    "Cancel it if filled earlier on a limit below the prior bar or on a high 1.",
+    "After a fill, stop goes below the low of the most recent minor pullback.",
+    "A large trend bar on the bar that breaks the spike high confirms strong participation."
+   ],
+   "tags": [
+    "breakout",
+    "entry",
+    "stop-order",
+    "spike",
+    "pullback",
+    "trend"
+   ],
+   "related": [
+    "High 1 in strong spike",
+    "Trapped out of a trend"
+   ],
+   "chapter": "Chapter 4: Breakout Entries in Existing Strong Trends",
+   "pages": "176-177, 237-242",
+   "launch_relevance": "A resting stop-entry just above the impulse high guarantees participation if a launch token resumes without a deep retest."
+  },
+  {
+   "id": "brooks_ranges-p1-023",
+   "title": "Pullback entry beats breakout entry",
+   "type": "rule",
+   "summary": "Buying on a stop above an old swing high usually means holding through a pullback before profit, whereas buying the pullback that follows offers smaller risk, larger reward and higher probability. Breakout buyers are entering exactly where earlier price-action longs are taking profits. Only in the strongest trends is buying the new high acceptable, and such entries should mostly be scalped unless the trend is exceptional.",
+   "rules": [
+    "Default: enter on the breakout pullback (high 1/high 2, breakout test) rather than on the stop above the prior extreme.",
+    "If entering on a stop at a new extreme, scalp most of the position unless the trend is exceptionally strong.",
+    "Do not buy a breakout that would be a third push up or a higher-high test after a trend line break.",
+    "If a breakout looks too weak to buy at the spike top, wait for the pullback."
+   ],
+   "tags": [
+    "breakout",
+    "pullback",
+    "entry",
+    "risk-reward",
+    "trend"
+   ],
+   "related": [
+    "Breakout pullback",
+    "Fading new highs with scale-in"
+   ],
+   "chapter": "Chapter 4: Breakout Entries in Existing Strong Trends",
+   "pages": "173-175, 204, 237-243",
+   "launch_relevance": "Prefer the first held retest of a launch breakout over buying the breakout tick; third-push new highs are exit zones, not entries."
+  },
+  {
+   "id": "brooks_ranges-p1-024",
+   "title": "Trend strength test: does the breakout past the old extreme pay a scalp?",
+   "type": "metric",
+   "summary": "A quick gauge of trend health is what happens right after price exceeds a prior extreme. If a stop entry one tick beyond the old high can make at least a scalper's profit before a pullback, buyers outnumbered sellers there and the trend is strong. If price pokes through and reverses within a bar or two, sellers dominated, which is range behaviour, and longs should take profits at new extremes instead of adding.",
+   "rules": [
+    "Measure extension beyond the prior swing high before the first pullback bar; >= one scalp unit = strong.",
+    "Reversal within 1-2 bars of the new extreme = treat market as transitioning to a trading range.",
+    "In the weak case, exit longs into new highs and consider shorting; do not buy the breakout."
+   ],
+   "tags": [
+    "breakout",
+    "trend",
+    "strength",
+    "metric",
+    "trading-range"
+   ],
+   "related": [
+    "New high in a trend: new buying, profit taking, or shorting",
+    "Signs of a weak breakout"
+   ],
+   "chapter": "Chapter 4: Breakout Entries in Existing Strong Trends",
+   "pages": "239-240",
+   "launch_relevance": "Track how far each new high on a token extends before reversing; shrinking extensions flag distribution."
+  },
+  {
+   "id": "brooks_ranges-p1-025",
+   "title": "Fading new swing extremes with a scale-in",
+   "type": "setup",
+   "summary": "When a breakout to a new swing high looks weak, bears sell at or slightly above the old high with a limit order and add higher. Because most pullbacks return to the breakout point, the first entry can usually be closed around breakeven and the higher add at a profit on the retest. This is why breakout tests so often stop at the old high: shorts cover there and longs add.",
+   "rules": [
+    "Only fade when the trend is not very strong (weak breakout bars, range context).",
+    "Short on a limit at/just above the prior swing high; add once, a fixed distance higher.",
+    "Exit the whole position on a limit at the original entry (the breakout point).",
+    "If the breakout extends with strong consecutive trend bars, exit; the fade premise is wrong."
+   ],
+   "tags": [
+    "failed-breakout",
+    "fade",
+    "scaling",
+    "limit-order",
+    "breakout-test"
+   ],
+   "related": [
+    "Breakout test",
+    "Scaling in"
+   ],
+   "chapter": "Chapter 4: Breakout Entries in Existing Strong Trends",
+   "pages": "205-206, 240-244",
+   "launch_relevance": "Explains why launch breakouts are so often dragged back to the breakout level: early sellers scale in above and cover on the retest; expect that retest before sizing up."
+  },
+  {
+   "id": "brooks_ranges-p1-026",
+   "title": "Signs of a weak breakout (failure checklist)",
+   "type": "risk",
+   "summary": "Brooks lists features that make a breakout likely to fail into a range or reversal: an average-sized breakout bar with a big tail, an opposite-colour reversal or inside bar immediately after, overlap between the bar after and the bar before the breakout bar (no micro gap), an early and prolonged pullback, penetration of resistance by only a tick, and a pullback that returns below the breakout point or hits the breakeven stop. A feeling of confusion about whether it will work is itself a warning sign.",
+   "rules": [
+    "Breakout bar retraces > 2/3 of its height while forming, or > 1/3 twice: weak.",
+    "Next bar is a strong opposite reversal bar or inside bar closing near its extreme: weak.",
+    "Stop-entry above the prior swing high cannot make a scalp before a pullback: weak.",
+    "Pullback starts within 2 bars, lasts several bars, or falls below the breakout point / first spike bar / entry price: weak.",
+    "Breaks only one resistance level by a tick and stalls below the next: weak.",
+    "Context: several days of trading range, or a rally into the range top with overlapping bars and tails: weak."
+   ],
+   "tags": [
+    "breakout",
+    "failed-breakout",
+    "weakness",
+    "checklist",
+    "risk"
+   ],
+   "related": [
+    "Signs of a strong breakout",
+    "Failed breakout"
+   ],
+   "chapter": "Chapter 2: Signs of Strength in a Breakout",
+   "pages": "184-192",
+   "launch_relevance": "Negative features for a launch-breakout score: long upper wick on the breakout candle, immediate red follow-up, and loss of the breakout level on the first dip."
+  },
+  {
+   "id": "brooks_ranges-p1-027",
+   "title": "A breakout is a search for a new trading range",
+   "type": "concept",
+   "summary": "A breakout is a brief period of agreement that price is wrong, during which follow-through odds run about 60-70 percent. Price moves rapidly until it reaches an area where both sides again see value, which restores uncertainty. The channel that follows the spike usually marks out the approximate boundaries of the trading range that eventually forms, and the channel portion is typically retraced back to its start.",
+   "rules": [
+    "During the spike assume 60-70% follow-through; as the channel extends, reduce that probability toward and below 50%.",
+    "Expect the channel phase to be retraced to its beginning, often forming a double bottom (bull) flag there.",
+    "Even the strongest breakouts fail roughly 30% of the time; always use a stop."
+   ],
+   "tags": [
+    "breakout",
+    "spike-and-channel",
+    "trading-range",
+    "probability",
+    "magnet"
+   ],
+   "related": [
+    "Spike and channel",
+    "Directional probability hovers near 50-50",
+    "Start of channel as magnet"
+   ],
+   "chapter": "Chapter 2: Signs of Strength in a Breakout",
+   "pages": "192-199",
+   "launch_relevance": "After a launch impulse the grind-up channel is the part most likely to be fully retraced; plan exits in the channel and re-entries near where it began."
+  },
+  {
+   "id": "brooks_ranges-p1-028",
+   "title": "Range gravity: middle of the range pulls price back",
+   "type": "concept",
+   "summary": "Inside a balanced market, bears who were willing to sell mid-range sell harder at the top and bulls who bought mid-range hesitate or exit there, which pulls price back toward the middle. Programs and experienced traders fade most large trend bars that reach range edges. The pull persists even after a successful breakout and measured move, which is why horizontal ranges often turn out to be final flags.",
+   "rules": [
+    "In a range, fade strong trend bars that reach or slightly exceed the edge unless follow-through bars appear.",
+    "After a breakout from a horizontal range late in a trend completes a measured move, expect a pull back into the range (final flag).",
+    "Never buy the high or sell the low of barbwire/tight range; fade small bars at extremes instead."
+   ],
+   "tags": [
+    "trading-range",
+    "magnet",
+    "fade",
+    "final-flag",
+    "failed-breakout"
+   ],
+   "related": [
+    "Final flag",
+    "Tight trading range magnet",
+    "Most breakouts fail"
+   ],
+   "chapter": "Chapter 2: Signs of Strength in a Breakout",
+   "pages": "194-196, 232-233",
+   "launch_relevance": "A token's long consolidation zone is a liquidity magnet; breakouts away from it late in a run often revert back into it."
+  },
+  {
+   "id": "brooks_ranges-p1-029",
+   "title": "Deep first pullback after a big breakout bar: wait for a second entry",
+   "type": "rule",
+   "summary": "An unusually large trend bar late in a trend is either a new breakout leg or a climactic end. If the pullback is shallow, the breakout reading is favoured and the high 1 can be bought. If the pullback is deep, for example back to just under the old swing high, bulls typically stand aside for about ten bars while a small range forms, then look for a high 2 or two-legged pullback, ideally holding above the moving average.",
+   "rules": [
+    "Shallow pullback that retraces little of the breakout bar: buy the high 1.",
+    "Pullback that reaches or dips below the breakout point: skip the high 1, wait ~10 bars for a high 2 / two-legged pullback.",
+    "Target on resumption: measured move equal to the height of the pullback range.",
+    "The deeper the pullback, the more weight on 'climax' rather than 'breakout'."
+   ],
+   "tags": [
+    "breakout",
+    "pullback",
+    "climax",
+    "high-2",
+    "measured-move"
+   ],
+   "related": [
+    "Exhaustive breakout late in a trend",
+    "High 2 pullback"
+   ],
+   "chapter": "Chapter 2: Signs of Strength in a Breakout",
+   "pages": "202-203",
+   "launch_relevance": "If a token's breakout candle is mostly given back, do not buy the first bounce; wait for a second higher-low attempt."
+  },
+  {
+   "id": "brooks_ranges-p1-030",
+   "title": "Flag breaking out the unexpected way",
+   "type": "setup",
+   "summary": "A well-formed bear flag (low 2 or wedge bear flag) that triggers and then immediately reverses up through its top traps shorts and often leaves a measuring gap, leading to a measured move in the surprise direction. Trapped bears generally will not short again until at least two legs up have occurred. The mirror applies to bull flags breaking down. Such a flag is frequently the final flag of the prior trend.",
+   "rules": [
+    "Precondition: signs the trend is ending (climax, strong opposite bars, always-in flipped by an outside bar).",
+    "Entry: on the trend bar that breaks the flag the 'wrong' way, or above the next small pullback bar.",
+    "Target: measured move from the gap between the flag's breakout point and the first pullback, or the flag's height.",
+    "Expect at least two legs in the new direction before the trapped side re-enters."
+   ],
+   "tags": [
+    "failed-breakout",
+    "flag",
+    "trap",
+    "measured-move",
+    "measuring-gap",
+    "reversal"
+   ],
+   "related": [
+    "Final flag",
+    "Trapped traders",
+    "Failed low 2"
+   ],
+   "chapter": "Chapter 2: Signs of Strength in a Breakout",
+   "pages": "206-207, 216-219",
+   "launch_relevance": "A bearish-looking consolidation in a dumped token that breaks upward traps shorts/sellers and can fuel a measured squeeze."
+  },
+  {
+   "id": "brooks_ranges-p1-031",
+   "title": "End-of-day forced liquidation spikes",
+   "type": "concept",
+   "summary": "On strong trend days the last hour sometimes produces one or two large with-trend bars or a relentless drift into the close. Brooks attributes this to risk managers forcing traders on the wrong side to exit at the market, amplified by momentum programs. Because the flow is forced rather than discretionary, these late plunges or surges usually lack follow-through.",
+   "rules": [
+    "Do not initiate new with-trend swing positions on a late-session climactic bar after an all-day trend.",
+    "Use such bars to take profits on existing with-trend positions."
+   ],
+   "tags": [
+    "climax",
+    "forced-liquidation",
+    "trend-day",
+    "profit-taking"
+   ],
+   "related": [
+    "Exhaustive breakout late in a trend",
+    "Key inflection times"
+   ],
+   "chapter": "Chapter 2: Signs of Strength in a Breakout",
+   "pages": "207-208",
+   "launch_relevance": "Liquidation cascades and forced unwinds on tokens similarly produce violent bars without follow-through; treat them as exit liquidity, not fresh signals."
+  },
+  {
+   "id": "brooks_ranges-p1-032",
+   "title": "Hold-or-exit test: would I enter here now?",
+   "type": "rule",
+   "summary": "When deciding whether to keep a swing portion during a large breakout bar, Brooks suggests imagining being flat. If you would be willing to enter at the market right now with that size and the swing stop, keep holding; if that would feel too risky, exit at the market. Holding and newly entering are equivalent positions.",
+   "rules": [
+    "Hold the swing position only if a fresh market entry with the same size and stop would be acceptable now.",
+    "Otherwise exit that portion immediately."
+   ],
+   "tags": [
+    "trade-management",
+    "exit",
+    "psychology",
+    "swing"
+   ],
+   "related": [
+    "Trader's equation",
+    "Trailing stop"
+   ],
+   "chapter": "Chapter 2: Signs of Strength in a Breakout",
+   "pages": "205, 246",
+   "launch_relevance": "A clean rule for exits on pumped tokens: if you would not buy it here with this size, you should not be holding it."
+  },
+  {
+   "id": "brooks_ranges-p1-033",
+   "title": "Urgency: limit orders at the prior close do not fill",
+   "type": "metric",
+   "summary": "In the strongest breakouts, successive bars do not dip below the prior bar's close, so traders who try to buy the close with a limit order are left out and must chase. Those trapped-out traders then buy at the market or on one- to two-tick dips, feeding the spike. Clear, comfortable setups tend to yield only small scalps; moves that go far are unclear or frightening at entry, which is how trends keep participants chasing.",
+   "rules": [
+    "Count bars in the spike whose low >= prior close (bull case); several such bars = strong urgency.",
+    "If the bar after a 1-2 bar breakout is a doji, inside bar, big-tailed bar or opposite trend bar, downgrade the breakout.",
+    "In a confirmed urgent spike, enter at market or on a 1-2 tick dip with a full-spike stop and reduced size."
+   ],
+   "tags": [
+    "breakout",
+    "urgency",
+    "spike",
+    "entry",
+    "metric"
+   ],
+   "related": [
+    "Signs of a strong breakout",
+    "Trapped out of a trend"
+   ],
+   "chapter": "Chapter 3: Initial Breakout",
+   "pages": "220-225",
+   "launch_relevance": "Candles that never trade back below the prior close show bids chasing; this 'no-dip' count is a simple momentum feature for launches."
+  },
+  {
+   "id": "brooks_ranges-p1-034",
+   "title": "Trap entry: short where failed reversal buyers must exit",
+   "type": "setup",
+   "summary": "In a tight bear channel with no prior trend-line break, large bars with long lower tails and small bodies lure pattern-buyers. If the next bar shows no upside follow-through, those buyers' stops sit just beneath the bar, and a sell stop placed there joins their forced exit. Buying is deferred until after a trend-line break and then a failed breakout to a new low, entering above the prior bar's high.",
+   "rules": [
+    "No countertrend buy unless there has first been a trend-line break showing opposite strength.",
+    "In a strong bear trend, place a sell stop one tick below a failed bull reversal bar (no follow-through on the next bar).",
+    "After a trend-line break, buy the first or second failed breakout to a new low on a stop above the prior bar, moving the order down each bar until filled.",
+    "After 3 consecutive sell climaxes, expect >= 10 bars and two legs of correction."
+   ],
+   "tags": [
+    "trap",
+    "reversal",
+    "stop-order",
+    "trend",
+    "failed-breakout",
+    "consecutive-climaxes"
+   ],
+   "related": [
+    "Trapped traders",
+    "Trend line break before reversal",
+    "Consecutive climaxes"
+   ],
+   "chapter": "Chapter 3: Initial Breakout",
+   "pages": "231-236",
+   "launch_relevance": "Hammer-like candles in a free-falling token are traps until the downtrend line has been broken and a retest of the low fails."
+  },
+  {
+   "id": "brooks_ranges-p1-035",
+   "title": "Breakout, failure, and breakout pullback sequence",
+   "type": "concept",
+   "summary": "Every breakout is eventually tested by a pullback; at the moment the pullback begins the breakout is nominally failing. If the reversal succeeds, it was a failed breakout; if it lasts only a bar or two and the breakout resumes, the failure has itself failed and become a breakout pullback, which is a second entry and one of the most dependable with-trend setups (the cup-and-handle). The decision rests on comparing the strength of the breakout with the strength of the reversal bar and the bar after it.",
+   "rules": [
+    "Fade a breakout only when the reversal bar/setup is stronger than the breakout spike or context favours reversal.",
+    "If you fade and the next bar is a strong with-breakout reversal bar, reverse: enter one tick beyond it as a breakout pullback.",
+    "If breakout and reversal look equal, let the bar after the reversal bar decide (strong continuation vs. opposite bar).",
+    "A strong run that stops just short of the old extreme then pulls back 1-4 bars is traded as a breakout pullback."
+   ],
+   "tags": [
+    "breakout",
+    "failed-breakout",
+    "breakout-pullback",
+    "second-entry",
+    "reversal"
+   ],
+   "related": [
+    "Failed failure",
+    "Breakout test",
+    "Final flag"
+   ],
+   "chapter": "Chapter 5: Failed Breakouts, Breakout Pullbacks, and Breakout Tests",
+   "pages": "248-257",
+   "launch_relevance": "The first retest after a launch breakout is the key decision point: a weak, brief dip that resumes is the highest-quality entry; a strong rejection is a failed breakout."
+  },
+  {
+   "id": "brooks_ranges-p1-036",
+   "title": "Breakout test and breakeven-stop tolerance",
+   "type": "rule",
+   "summary": "A breakout test is a pullback that returns to within a few ticks of the entry or breakout price, immediately or 20-plus bars later. If buyers defend the level a second time the result is usually at least two more legs; if they do not, expect at least two legs the other way. Because some instruments routinely overshoot the exact entry price, Brooks suggests either allowing a small instrument-specific cushion beyond breakeven or re-entering beyond the test bar, noting that re-entry usually costs more than the cushion.",
+   "rules": [
+    "Treat the test bar as a signal bar: enter (or re-enter) one tick beyond it in the breakout direction.",
+    "Set 'breakeven' stops with a cushion sized to the instrument's typical overshoot of entry prices.",
+    "After the test holds and price resumes, move the stop to just beyond the test bar.",
+    "Two failed attempts to pass a level = expect at least two legs in the opposite direction."
+   ],
+   "tags": [
+    "breakout-test",
+    "stop-loss",
+    "breakeven",
+    "trade-management",
+    "support-resistance"
+   ],
+   "related": [
+    "Breakout point, breakout test and breakout gap",
+    "Double top",
+    "Second entry"
+   ],
+   "chapter": "Chapter 5: Failed Breakouts, Breakout Pullbacks, and Breakout Tests",
+   "pages": "255-259, 268-270",
+   "launch_relevance": "On volatile tokens exact breakeven stops get wicked; place the stop a volatility-sized cushion beyond the breakout level and tighten only after the retest holds."
+  },
+  {
+   "id": "brooks_ranges-p1-037",
+   "title": "Common pullback targets after a breakout",
+   "type": "concept",
+   "summary": "Brooks catalogues the prices a post-breakout pullback tends to revisit: the breakout point, the top of the spike in a spike-and-channel, the swing high before a final flag, the prior swing high in a stair pattern, the top of the second push in a wedge (then the wedge's base), the signal bar high, the entry bar low, the start of the leg, and standard supports such as the moving average or trend lines. Knowing these levels lets a trader anticipate where with-trend buyers return.",
+   "rules": [
+    "After a channel breaks, expect a test of the top of the preceding spike, then the start of the channel.",
+    "After a third push (wedge), expect a test of the second push's extreme, then the wedge's first pullback low.",
+    "A break below the entry bar's low on a strong opposite bar is usually good for at least a scalp against the breakout."
+   ],
+   "tags": [
+    "pullback",
+    "support-resistance",
+    "magnet",
+    "breakout-test",
+    "wedge",
+    "spike-and-channel"
+   ],
+   "related": [
+    "Start of channel as magnet",
+    "Breakout test"
+   ],
+   "chapter": "Chapter 5: Failed Breakouts, Breakout Pullbacks, and Breakout Tests",
+   "pages": "252-253",
+   "launch_relevance": "Defines the ladder of retest levels for a launch token after its first impulse; bids can be staged at those levels."
+  },
+  {
+   "id": "brooks_ranges-p1-038",
+   "title": "News-driven countertrend spikes usually fail",
+   "type": "concept",
+   "summary": "On daily charts, a surprise report can produce a sharp spike against a strong trend, but it typically lacks follow-through and becomes part of a pullback. Experienced traders treat a bear spike in a strong bull trend as a temporary markdown, buying around its low and close near support, and price is often back above the spike within days. The technical test is the strength of the spike relative to the prior trend.",
+   "rules": [
+    "Compare the countertrend spike with the trend on its left; one bar or one spike against many strong trend bars is presumed a pullback.",
+    "A successful breakout is normally followed by another with-direction bar or at least a doji; an opposite-body bar right after raises failure odds.",
+    "If the spike is followed by a channel in the same direction, abandon the 'failed breakout' premise."
+   ],
+   "tags": [
+    "news",
+    "failed-breakout",
+    "trend",
+    "pullback",
+    "spike"
+   ],
+   "related": [
+    "Ignore news",
+    "Fading a single countertrend bar in a strong trend"
+   ],
+   "chapter": "Chapter 5: Failed Breakouts, Breakout Pullbacks, and Breakout Tests",
+   "pages": "177-178, 222-223, 260-261, 267",
+   "launch_relevance": "FUD wicks in a strongly trending token are usually bought back; require follow-through selling before scoring a trend change."
+  },
+  {
+   "id": "brooks_ranges-p1-039",
+   "title": "Final flag",
+   "type": "definition",
+   "summary": "A flag whose breakout fails and reverses is the final flag of the trend. The reversal may come after a new extreme or without one (a higher low or lower high). Sometimes the last bear flag is in hindsight the first leg of the new bull trend, the final plunge being a lower-low pullback, and the slope of that flag can approximate the slope of the new trend. When price then exceeds the flag's far side without pausing, trapped traders give up and the move tends to extend with few pullbacks.",
+   "rules": [
+    "A horizontal flag after a long trend is a final-flag candidate; a failed breakout from it targets at least two legs back through the flag.",
+    "If the reversal impulse clears the final flag's opposite extreme without a pause, hold more of the position for a swing.",
+    "Final-flag reversals need not exceed the old trend extreme."
+   ],
+   "tags": [
+    "final-flag",
+    "reversal",
+    "failed-breakout",
+    "flag",
+    "trend"
+   ],
+   "related": [
+    "Range gravity",
+    "Flag breaking out the unexpected way",
+    "Major trend reversal"
+   ],
+   "chapter": "Chapter 5: Failed Breakouts, Breakout Pullbacks, and Breakout Tests",
+   "pages": "259-260, 276-280",
+   "launch_relevance": "The last sideways shelf before a blow-off in a launch token often marks where price returns after the blow-off fails."
+  },
+  {
+   "id": "brooks_ranges-p1-040",
+   "title": "Gap taxonomy: breakaway, measuring, exhaustion",
+   "type": "definition",
+   "summary": "A gap that starts a trend is a breakaway (breakout) gap, one in the middle is a measuring gap, and one near the end that soon gets closed is an exhaustion gap; the label is only knowable from what follows. Brooks extends the idea intraday: because every trend bar is a breakout, each trend bar is functionally a gap, and thinly traded instruments show literal gaps where liquid ones show trend bars. The question behind each gap is the same as for any breakout: will it hold (measuring) or be filled (exhaustion)?",
+   "rules": [
+    "Gap early in a move = sign of strength; hold for more, do not use it to set a near target.",
+    "Gap after 5-10+ bars of trend that is followed by more strong trend bars = measuring gap candidate.",
+    "Gap after dozens of bars at resistance that is closed (price trades back past the bar before the gap) = exhaustion; expect >= 10 bars / two legs of correction.",
+    "Exhaustion gap followed by an opposite gap that stays open = island reversal."
+   ],
+   "tags": [
+    "gap",
+    "breakout",
+    "measuring-gap",
+    "exhaustion",
+    "trend",
+    "definition"
+   ],
+   "related": [
+    "Breakout point, breakout test and breakout gap",
+    "Measuring gap projection",
+    "Exhaustive breakout late in a trend"
+   ],
+   "chapter": "Chapter 6: Gaps",
+   "pages": "281-288, 299-303",
+   "launch_relevance": "Thin launch tokens print literal gaps/large candles; an early gap that stays open signals strength while a late gap that fills signals exhaustion."
+  },
+  {
+   "id": "brooks_ranges-p1-041",
+   "title": "Measuring gap projection",
+   "type": "metric",
+   "summary": "When the first pullback after a breakout does not overlap the breakout point, the midpoint of the space between them often turns out to be the midpoint of the whole leg. The projection takes the distance from the start of the leg to that midpoint and adds it again above the midpoint. It is most useful when the leg up to the gap is already about a third to a half of a typical daily range; with a small early breakout the target is too close and the gap should be read only as strength.",
+   "rules": [
+    "Gap = [breakout point, low of first pullback/breakout test] for a bull move.",
+    "Target = gap midpoint + (gap midpoint - low of the leg).",
+    "Use for profit-taking only if the distance from leg start to gap is ~1/3 to 1/2 of the average daily range; otherwise treat as strength only.",
+    "If price later pulls back deeper but still holds, redefine the test low and recompute.",
+    "Draw every plausible projection; act where several coincide with other resistance."
+   ],
+   "tags": [
+    "measuring-gap",
+    "measured-move",
+    "gap",
+    "target",
+    "profit-taking"
+   ],
+   "related": [
+    "Negative gap",
+    "Micro measuring gap",
+    "Measured move from spike"
+   ],
+   "chapter": "Chapter 6: Gaps",
+   "pages": "289-294, 298, 312-313",
+   "launch_relevance": "Use the gap between a token's breakout level and its first retest low to project a profit-taking level, scaled against the token's typical range."
+  },
+  {
+   "id": "brooks_ranges-p1-042",
+   "title": "Negative gap",
+   "type": "definition",
+   "summary": "If the breakout test dips slightly below the breakout point, the 'gap' has a negative size. The midpoint between test low and breakout point can still be used for a projection, but the result is less reliable and the overlap signals reduced strength. Stair patterns have negative gaps after each breakout, and micro gaps are frequently negative by a tick or two.",
+   "rules": [
+    "Test low within about a tick or two of the breakout point: still treat breakout as intact.",
+    "Test falls more than a couple of ticks below the bar before the breakout bar: lower confidence in follow-through.",
+    "Pullback below the low of the breakout bar itself: breakout premise invalid."
+   ],
+   "tags": [
+    "gap",
+    "breakout-test",
+    "measured-move",
+    "weakness"
+   ],
+   "related": [
+    "Measuring gap projection",
+    "Stairs pattern"
+   ],
+   "chapter": "Chapter 6: Gaps",
+   "pages": "289-290, 294-295, 302, 316",
+   "launch_relevance": "A retest that slightly undercuts the breakout level is tolerable; a retest that loses the whole breakout candle invalidates the long thesis."
+  },
+  {
+   "id": "brooks_ranges-p1-043",
+   "title": "Micro measuring gap",
+   "type": "metric",
+   "summary": "For any three consecutive trending bars, if the third bar's low is at or above the first bar's high (bull case) the middle trend bar has left a micro gap: bar one's high is the breakout point and bar three's low the breakout test. These gaps are often tested without being filled, which is evidence of strong buyers, and their midpoints can project measured moves. Early in a trend they should be read as strength, since the move usually goes much further than the projection.",
+   "rules": [
+    "Detect: low[bar+1] >= high[bar-1] around a bull trend bar (mirror for bear).",
+    "Projection: target = gap mid + (gap mid - leg start); most accurate when the trend bar acted as a breakout.",
+    "In the first few bars of a new trend, do not exit at the micro-gap projection.",
+    "Aggressive entry: limit buy one tick above the high of the bar before the breakout bar, risk ~3 ticks; ~40% win rate but reward many times risk."
+   ],
+   "tags": [
+    "micro-gap",
+    "measuring-gap",
+    "breakout",
+    "strength",
+    "measured-move"
+   ],
+   "related": [
+    "Signs of a strong breakout",
+    "Measuring gap projection"
+   ],
+   "chapter": "Chapter 6: Gaps",
+   "pages": "295-297, 315-318",
+   "launch_relevance": "A three-candle sequence with no overlap between candle 1's high and candle 3's low is a codable strength feature on launch charts."
+  },
+  {
+   "id": "brooks_ranges-p1-044",
+   "title": "Exhaustion bar after a long trend (buy/sell vacuum into climax)",
+   "type": "risk",
+   "summary": "After a trend has run for many bars, an unusually large with-trend bar, especially one piercing a trend channel line, is rarely a fresh acceleration; far more often it is capitulation by the last urgent traders. Experienced traders deliberately wait for it, and their absence creates the vacuum that makes the bar large. Afterward only pullback-buyers remain, so price goes sideways to down for about ten bars, and occasionally reverses.",
+   "rules": [
+    "Late-trend bar with the largest body of the move = presume climax; sell longs on its close or the next bar's close.",
+    "Shorts: at the close, above the bar, on weak following closes, or on a stop below those bars.",
+    "If price trades back below the high of the bar before the climax bar, the gap is closed: exhaustion confirmed.",
+    "Watch for a test of the swing high that the climax bar broke above."
+   ],
+   "tags": [
+    "climax",
+    "exhaustion",
+    "vacuum",
+    "gap",
+    "trend-channel-line",
+    "profit-taking"
+   ],
+   "related": [
+    "Exhaustive breakout late in a trend",
+    "Buy and sell vacuums"
+   ],
+   "chapter": "Chapter 6: Gaps",
+   "pages": "297-299, 308, 314-315",
+   "launch_relevance": "The biggest candle of a mature launch run is where late FOMO buyers supply exit liquidity; the three largest bodies on a chart often mark reversals."
+  },
+  {
+   "id": "brooks_ranges-p1-045",
+   "title": "Open-versus-prior-close gaps as pressure gauge",
+   "type": "metric",
+   "summary": "When a bar opens above the prior bar's close, market orders at the close were filled at the offer, meaning sellers were only available higher. One such gap can be noise from thin volume, but two or more in succession on bars with trending bodies indicate real one-sided pressure.",
+   "rules": [
+    "Count consecutive bars with open > prior close and bull bodies; >= 2 = strength signal.",
+    "Ignore such gaps among dojis/low-volume bars."
+   ],
+   "tags": [
+    "gap",
+    "strength",
+    "order-flow",
+    "metric"
+   ],
+   "related": [
+    "Urgency: limit orders at the prior close do not fill"
+   ],
+   "chapter": "Chapter 6: Gaps",
+   "pages": "288, 316-318",
+   "launch_relevance": "On thin tokens, repeated opens above prior closes show takers lifting offers; useful as a micro-momentum feature."
+  },
+  {
+   "id": "brooks_ranges-p1-046",
+   "title": "Magnets: trade toward them, reassess on arrival",
+   "type": "rule",
+   "summary": "Support and resistance act as magnets whose pull strengthens as price nears. When an obvious magnet is within reach, Brooks advises trading only toward it until it is hit, then deciding whether price reverses, stalls or runs through. Magnets indicate destination but not path, and they are primarily places to take profits; initiating the opposite trade requires a stronger setup than taking profits does. A first overshoot and reversal that fails, followed by a second reversal, is a reliable counter-trade.",
+   "rules": [
+    "If a magnet is near, take only trades in its direction until it is tested.",
+    "Take profits at magnets by default; reverse only with a strong reversal setup, ideally when the approach was weak and against the larger trend.",
+    "Second reversal after price pushes further past the magnet, with a strong reversal bar = valid counter-trend entry.",
+    "Never fade with a limit order purely because a projection was reached."
+   ],
+   "tags": [
+    "magnet",
+    "support-resistance",
+    "profit-taking",
+    "reversal",
+    "second-entry"
+   ],
+   "related": [
+    "Measured moves",
+    "Buy and sell vacuums",
+    "List of support and resistance types"
+   ],
+   "chapter": "Part II: Magnets",
+   "pages": "319-322, 346-347",
+   "launch_relevance": "Use prior highs, round numbers and projected targets as exit magnets for launch positions rather than as blind short levels."
+  },
+  {
+   "id": "brooks_ranges-p1-047",
+   "title": "Support/resistance requires a ~60 percent bounce edge",
+   "type": "definition",
+   "summary": "Brooks defines a price as support or resistance only if it carries a real directional imbalance: roughly a 60 percent or better chance of a reaction large enough for a scalp. Every price has some tiny edge exploitable by high-frequency programs, but a 52-53 percent edge over two ticks is not support for a discretionary trader. Levels work because the market has memory and tends to repeat what it did there last time, driven by trapped holders exiting and earlier winners re-entering.",
+   "rules": [
+    "Label a level as S/R only if expected reaction >= one scalp unit with ~60%+ probability.",
+    "Broken support becomes resistance and vice versa; expect trapped longs to sell the retest of a broken range bottom.",
+    "Typical S/R sources: trend/channel lines, moving averages, measured-move targets, prior swing points, signal/entry bar extremes, prior day OHLC, extremes of large trend bars."
+   ],
+   "tags": [
+    "support-resistance",
+    "probability",
+    "magnet",
+    "market-memory",
+    "definition"
+   ],
+   "related": [
+    "Magnets: trade toward them, reassess on arrival",
+    "Breakout test"
+   ],
+   "chapter": "Part II: Magnets",
+   "pages": "322-325, 329",
+   "launch_relevance": "For tokens, the launch price, first range edges and large-candle extremes are memory levels where trapped holders sell retests."
+  },
+  {
+   "id": "brooks_ranges-p1-048",
+   "title": "Buy and sell vacuums",
+   "type": "concept",
+   "summary": "As price nears a level where strong traders intend to act, they stop trading in front of it because they expect a better price shortly. Their absence leaves one side unopposed and price is sucked rapidly to the level, often in a large trend bar that looks like new strength. Once the level is reached they appear in size, and traders who chased the bar are stunned by the lack of follow-through. Every sharp countertrend spike that reverses should be read this way.",
+   "rules": [
+    "A large trend bar that runs into obvious resistance/support without prior reversal structure is a vacuum test, not a breakout, until follow-through bars appear.",
+    "Do not buy the close of a strong bull bar at a bear trend line, range top or measured-move target.",
+    "Trade the lower-time-frame reversal only when it actually forms; do not pre-empt it just because a higher-time-frame level exists."
+   ],
+   "tags": [
+    "vacuum",
+    "support-resistance",
+    "trap",
+    "climax",
+    "order-flow"
+   ],
+   "related": [
+    "Context filter: breakout inside a larger trading range",
+    "Exhaustion bar after a long trend"
+   ],
+   "chapter": "Part II: Magnets",
+   "pages": "228-229, 325-328, 333-334",
+   "launch_relevance": "Fast candles into a prior high or liquidity wall on a token are often vacuums with sellers waiting above; require follow-through before chasing."
+  },
+  {
+   "id": "brooks_ranges-p1-049",
+   "title": "Repeated tests weaken a level",
+   "type": "rule",
+   "summary": "If support is tested four or five times without producing a rally big enough to reward the buyers, those buyers stop defending it and begin to sell, so a break becomes more likely than not. The same holds for a trend line or moving average touched many times without acceleration away. If buyers do not reappear within 10-20 bars after the break, the level flips to resistance and lower highs begin.",
+   "rules": [
+    "After 4-5 tests of a level with no profitable bounce, shift bias to a breakout through it.",
+    "After the break, if no reversal within ~10-20 bars, sell rallies back to the level.",
+    "A trend line touched many times with no sharp rally away signals waning demand."
+   ],
+   "tags": [
+    "support-resistance",
+    "breakout",
+    "trend-line",
+    "moving-average",
+    "trading-range"
+   ],
+   "related": [
+    "Support/resistance requires a ~60 percent bounce edge",
+    "Double bottom"
+   ],
+   "chapter": "Part II: Magnets",
+   "pages": "328-330, 341-342",
+   "launch_relevance": "A token floor that is hit many times with ever-weaker bounces is likely to fail; count tests and bounce size."
+  },
+  {
+   "id": "brooks_ranges-p1-050",
+   "title": "Reversals happen only at support/resistance, but most levels fail in trends",
+   "type": "concept",
+   "summary": "Most support will not stop a bear trend and most resistance will not stop a bull trend, yet every reversal and pullback that does occur starts at such a level. A reversal trade taken at a level therefore has low probability, around 40 percent, but reward several times the risk, which can still make the trader's equation positive. Bottoms tend to be climactic on heavy volume while tops more often form as trading ranges such as double tops; news is most bullish at tops and most bearish at bottoms.",
+   "rules": [
+    "Counter-trend reversal entries at S/R: assume ~40% success; require reward >= 2x risk.",
+    "In a strong trend, do not fade each projected target; buy pullbacks that 'look bad'.",
+    "Expect tops to form as ranges (double top, head-and-shoulders) followed by a bear spike; expect bottoms as sell climaxes."
+   ],
+   "tags": [
+    "reversal",
+    "support-resistance",
+    "trend",
+    "traders-equation",
+    "climax"
+   ],
+   "related": [
+    "Trader's equation",
+    "Persistence beats mean-reversion logic"
+   ],
+   "chapter": "Part II: Magnets",
+   "pages": "320-321, 332-340",
+   "launch_relevance": "Token bottoms are typically capitulation wicks on big volume while tops are distribution ranges; size reversal attempts small and demand asymmetric payoff."
+  },
+  {
+   "id": "brooks_ranges-p1-051",
+   "title": "Channels are flags in the opposite direction",
+   "type": "rule",
+   "summary": "Brooks treats any rising channel as a bear flag and any falling channel as a bull flag, whatever the larger trend is. The reasoning is that the channel's trend line will eventually be broken, and once it is, the market behaves as though a flag had broken out. This keeps the trader expecting a retrace of the channel instead of extrapolating it.",
+   "rules": [
+    "Expect an eventual break below a rising channel's trend line and plan for a test of the channel's start.",
+    "Trade the breakout of a falling channel as the start of a bull leg."
+   ],
+   "tags": [
+    "channel",
+    "flag",
+    "trend-line",
+    "breakout"
+   ],
+   "related": [
+    "Spike and channel",
+    "Start of channel as magnet"
+   ],
+   "chapter": "Part II: Magnets",
+   "pages": "342",
+   "launch_relevance": "A slow grind-up channel after a launch spike is a bear flag in waiting; plan for a retrace to where the grind began."
+  },
+  {
+   "id": "brooks_ranges-p1-052",
+   "title": "Why measured moves work (risk = reward at 60 percent)",
+   "type": "concept",
+   "summary": "Brooks' explanation is arithmetic: a trader who buys a spike risks to its base, so risk equals the spike height. With about 60 percent confidence in direction, the trade is only worth taking if the reward is at least as large as the risk, so institutions must be expecting at least a spike-height further. Profit taking then clusters where reward equals risk, which is the measured-move target, and price there has overshot fair odds and tends to form a range.",
+   "rules": [
+    "Minimum acceptable target for a ~60% trade = distance to the structural stop.",
+    "Expect profit-taking and at least a pause where reward first equals the initial risk.",
+    "A measured move from a spike usually ends in a range; one from a range usually comes via a spike."
+   ],
+   "tags": [
+    "measured-move",
+    "traders-equation",
+    "risk-reward",
+    "probability",
+    "spike"
+   ],
+   "related": [
+    "Breakout spike math",
+    "Trader's equation",
+    "Directional probability hovers near 50-50"
+   ],
+   "chapter": "Chapter 7: Measured Moves Based on the Size of the First Leg",
+   "pages": "338-339, 343-345, 353-355",
+   "launch_relevance": "Expect the first wave of profit-taking on a launch pump where gain equals the impulse height (1R); score risk accordingly."
+  },
+  {
+   "id": "brooks_ranges-p1-053",
+   "title": "Leg 1 = Leg 2 (AB=CD) projection",
+   "type": "metric",
+   "summary": "After a sharp move and a pullback, the next leg in the same direction is often about the same size as the first. The projection adds leg one's height to the end of the pullback; it equals the projection from the midpoint of the pullback's thick area. The same arithmetic can estimate where a two-legged pullback ends: subtract the first pullback leg from the top of the bounce, or track the midpoint of the mid-pullback range.",
+   "rules": [
+    "Trend target = pullback end + (leg-1 end - leg-1 start).",
+    "Two-legged pullback end estimate = bounce high - height of first pullback leg.",
+    "Use the target to stay with the trend until reached, then take profits; counter-trade only with a strong setup.",
+    "If the target is clearly exceeded, the move may be leg 1 of a larger pattern; look for larger projections."
+   ],
+   "tags": [
+    "measured-move",
+    "leg1-leg2",
+    "pullback",
+    "target",
+    "two-legged-correction"
+   ],
+   "related": [
+    "Measured move from spike",
+    "ABC correction"
+   ],
+   "chapter": "Chapter 7: Measured Moves Based on the Size of the First Leg",
+   "pages": "345-347, 355-357",
+   "launch_relevance": "After a token's first impulse and dip, project the second leg as equal to the first for a take-profit level."
+  },
+  {
+   "id": "brooks_ranges-p1-054",
+   "title": "Measured move from spike (open of first bar to close of last)",
+   "type": "metric",
+   "summary": "For a strong spike the most reliable projection uses the distance from the open of the first spike bar to the close of the last, added to that close; alternates use the low and the high. The conservative (smaller) measure is used first and larger ones only if it is exceeded. The following channel often stalls near this target, and its height is frequently similar to the spike's. Directional odds erode as the channel progresses: by about halfway to the target they are back near 50-55 percent, and at the target they favour a move back to the channel's start.",
+   "rules": [
+    "Spike ends at the first non-momentum bar (doji, pause, opposite bar).",
+    "Target A = close_last + (close_last - open_first); Target B uses low_first and high_last.",
+    "Check the nearest target first; if passed, move to the next.",
+    "Take profits on longs at the target; expect a retrace to the bottom of the channel and a double-bottom attempt there.",
+    "Halfway to target assume P(continuation) ~50-55%; do not add late in the channel."
+   ],
+   "tags": [
+    "measured-move",
+    "spike-and-channel",
+    "target",
+    "profit-taking",
+    "probability"
+   ],
+   "related": [
+    "Breakout spike math",
+    "Start of channel as magnet",
+    "A breakout is a search for a new trading range"
+   ],
+   "chapter": "Chapter 7: Measured Moves Based on the Size of the First Leg",
+   "pages": "211, 226-227, 347-355",
+   "launch_relevance": "Body-to-body height of the launch impulse added to its close is a default exit target; odds of continuation fade as the grind approaches it."
+  },
+  {
+   "id": "brooks_ranges-p1-055",
+   "title": "Eighty percent rule for reversals and range breakouts",
+   "type": "metric",
+   "summary": "Brooks quantifies market inertia: roughly 80 percent of attempts to reverse a trend fail and roughly 80 percent of attempts to break out of a trading range fail. Hence one waits for a reversal attempt in a trend to turn into a pullback and enters with the trend, and in a range one fades the extremes instead of buying large bull bars at the top or selling large bear bars at the bottom. Near a range bottom the odds favour up; near the top they favour down.",
+   "rules": [
+    "Trend: treat a reversal attempt as a pullback setup ~80% of the time; enter with-trend when it stalls.",
+    "Range: sell strength near the top, buy weakness near the bottom; avoid stop entries on big bars at the edges.",
+    "Mid-range: assume 50-50 and stand aside unless reward exceeds risk."
+   ],
+   "tags": [
+    "probability",
+    "trading-range",
+    "trend",
+    "failed-breakout",
+    "fade"
+   ],
+   "related": [
+    "Persistence beats mean-reversion logic",
+    "Three outcomes at a trading range extreme"
+   ],
+   "chapter": "Chapter 7: Measured Moves Based on the Size of the First Leg",
+   "pages": "348-349",
+   "launch_relevance": "Base rates for scoring: about a 20% prior for any single range breakout or trend reversal on a token unless strength features override."
+  },
+  {
+   "id": "brooks_ranges-p1-056",
+   "title": "Measured move from a trading range or flag (thin and fat areas)",
+   "type": "metric",
+   "summary": "Besides gaps, the height of a prior trading range can be added to its breakout point to project a target, and the approximate middle of a breakout flag can be treated as the midpoint of the leg. In Market Profile terms, ranges are fat areas of price agreement and fast breakouts are thin areas of agreement that no trading should occur; the midpoint of either roughly halves the leg that contains it. When the breakout point or pullback is unclear, the middle of the breakout bar itself can serve as the gap midpoint.",
+   "rules": [
+    "Range target = breakout point + (range top - range bottom).",
+    "Flag-midpoint target = flag mid - (leg top - flag mid) for a bear leg (mirror for bull).",
+    "With a negative gap, prefer the range-height projection over the gap-midpoint projection.",
+    "Start measurements from the beginning of the current leg first; use earlier starting points only after the nearer target is exceeded.",
+    "Once a breakout flag forms, swing part of the with-trend position until the projection is approached."
+   ],
+   "tags": [
+    "measured-move",
+    "trading-range",
+    "flag",
+    "target",
+    "market-profile"
+   ],
+   "related": [
+    "Measuring gap projection",
+    "Leg 1 = Leg 2 (AB=CD) projection"
+   ],
+   "chapter": "Chapter 8: Measured Moves Based on Gaps and Trading Ranges",
+   "pages": "365-377",
+   "launch_relevance": "After a token leaves a consolidation box, box height added to the breakout edge is a first exit target; consolidation midpoints often mark the halfway point of the full move."
+  },
+  {
+   "id": "brooks_ranges-p1-057",
+   "title": "No countertrend trade at a target without prior countertrend strength",
+   "type": "rule",
+   "summary": "Reaching a measured-move target alone does not justify fading the trend. The best countertrend trades come only after an earlier counter-move strong enough to break the trend line, followed by a test of the extreme. Until then the target is for taking profits on with-trend positions, and any counter-trade must be a quick scalp taken only by someone who can flip back to the trend immediately. Two strong legs that stall at a target may complete a higher-time-frame correction, which then deserves a swing.",
+   "rules": [
+    "Fade at a target only if a prior counter-move broke the trend line (or price closed/gapped across the moving average).",
+    "Otherwise restrict to with-trend setups and profit-taking.",
+    "After two completed legs plus a stall at the target, swing part of any counter-trend entry; expect at least two counter legs and possibly a test of the breakout point.",
+    "Targets are approximate: expect under- or overshoot."
+   ],
+   "tags": [
+    "measured-move",
+    "countertrend",
+    "trend-line",
+    "reversal",
+    "rule"
+   ],
+   "related": [
+    "Magnets: trade toward them, reassess on arrival",
+    "Major trend reversal"
+   ],
+   "chapter": "Chapter 8: Measured Moves Based on Gaps and Trading Ranges",
+   "pages": "367-368, 375, 384",
+   "launch_relevance": "Do not short or exit-and-reverse a running token just because a projected target was hit; wait for a structure break first."
+  },
+  {
+   "id": "brooks_ranges-p1-058",
+   "title": "Failed-reversal signal bars become later targets",
+   "type": "concept",
+   "summary": "Entry prices and signal-bar extremes from earlier reversal attempts that failed act as magnets once a reversal finally works. In a bear trend, the highs of prior failed buy signal bars are upside targets for the eventual rally, which often runs to the highest of them before a meaningful pullback and may form a double top there. Plausible mechanisms are scaled-in traders exiting their worst entry at breakeven and the fact that sellers previously took control at that price.",
+   "rules": [
+    "Mark the extreme of every failed reversal signal bar during a trend.",
+    "After a successful reversal, use those marks as sequential profit targets; expect a reaction at the highest/earliest one.",
+    "Expect the developing range's top (after a bear trend) to form near those earlier buy-signal highs."
+   ],
+   "tags": [
+    "magnet",
+    "reversal",
+    "signal-bar",
+    "target",
+    "support-resistance",
+    "trapped-traders"
+   ],
+   "related": [
+    "Start of channel as magnet",
+    "Breakout test",
+    "Scaling in"
+   ],
+   "chapter": "Chapter 9: Reversals Often End at Signal Bars from Prior Failed Reversals",
+   "pages": "378-383",
+   "launch_relevance": "On a token recovering from a dump, each prior failed-bounce high is where trapped dip-buyers exit at breakeven; use them as staged take-profit levels."
+  },
+  {
+   "id": "brooks_ranges-p1-059",
+   "title": "Directional probability cycle through a channel and range",
+   "type": "concept",
+   "summary": "At the start of a channel the odds of an equidistant move in the channel's direction are about 60 percent. They decay to roughly 50 percent around the midpoint of the move, and at the eventual extreme, located at a cluster of technical levels, they overshoot in favour of the other side. The market repeatedly overshoots fair value in both directions as it homes in on a range whose midpoint has neutral odds.",
+   "rules": [
+    "Early channel: ~60% with-trend; mid-move: ~50%; at a multi-level confluence extreme: favour the reversal side.",
+    "Bottom of a developing range favours longs, top favours shorts, middle is neutral.",
+    "Look for reversal patterns specifically where several technical levels coincide."
+   ],
+   "tags": [
+    "probability",
+    "channel",
+    "trading-range",
+    "magnet",
+    "confluence"
+   ],
+   "related": [
+    "Directional probability hovers near 50-50",
+    "A breakout is a search for a new trading range"
+   ],
+   "chapter": "Chapter 9: Reversals Often End at Signal Bars from Prior Failed Reversals",
+   "pages": "379-382",
+   "launch_relevance": "Decay the continuation score as a token's grind extends, and flip bias only where multiple levels cluster."
+  },
+  {
+   "id": "brooks_ranges-p1-060",
+   "title": "Catalogue of price magnets",
+   "type": "concept",
+   "summary": "Chapter 10 lists further magnets: trend and channel lines, all measured-move targets, the start of a channel after a spike, yesterday's high/low/open/close, recent swing points, breakout points, gaps including moving-average gaps, the trend extreme after any pullback, earlier trading ranges (edges and middle), final flags, stop locations beyond signal and entry bars, the entry price, the opposite end of a huge trend bar, common profit-target distances, round numbers, and a move equal to the size of the stop that was required. A stock that runs quickly toward a round number usually tests it and goes somewhat beyond before pulling back.",
+   "rules": [
+    "Expect an eventual favourable move at least equal to the stop size the trade required.",
+    "Expect stops beyond a huge trend bar's far extreme to be tested before the move resumes; a reversal bar there is an entry.",
+    "When price accelerates toward a round number, expect a test and overshoot of ~5-10% before a pullback.",
+    "Trade with the trend until the magnet is tested and preferably overshot."
+   ],
+   "tags": [
+    "magnet",
+    "support-resistance",
+    "round-numbers",
+    "stop-loss",
+    "target"
+   ],
+   "related": [
+    "Magnets: trade toward them, reassess on arrival",
+    "Big trend bar extremes are magnets"
+   ],
+   "chapter": "Chapter 10: Other Magnets",
+   "pages": "384-388",
+   "launch_relevance": "Round market-cap/price numbers, the base of the largest launch candle, and the launch-day high/low are natural magnets for target and stop placement."
+  },
+  {
+   "id": "brooks_ranges-p1-061",
+   "title": "Why pullbacks occur: profit taking, not reversal",
+   "type": "concept",
+   "summary": "Pullbacks in a strong trend are caused mainly by with-trend traders taking profits at resistance and only secondarily by countertrend scalpers. Holders exit first on strength and later on weakness, and most do not reverse because flipping direction is hard to do well. Each pullback starts with a reversal pattern good enough to tempt countertrend traders but not strong enough to flip the always-in direction, so the correct response is to wait for the pullback to end and re-enter with the trend. On the trading chart most range breakouts fail but most pullback breakouts succeed.",
+   "rules": [
+    "Use a weaker signal to take profits than to reverse.",
+    "Do not take a low-probability countertrend scalp if it risks missing the higher-probability with-trend entry.",
+    "Any pause (inside bar, doji, opposite bar) counts as a pullback.",
+    "If the trend ended in a climax or clear major reversal pattern, stop buying pullbacks in the old direction for at least ~10 bars."
+   ],
+   "tags": [
+    "pullback",
+    "trend",
+    "profit-taking",
+    "countertrend",
+    "always-in"
+   ],
+   "related": [
+    "First pullback sequence",
+    "Eighty percent rule for reversals and range breakouts"
+   ],
+   "chapter": "Part III: Pullbacks",
+   "pages": "389-393, 406-407",
+   "launch_relevance": "Early dips in a strong launch trend are holder profit-taking; treat them as re-entry opportunities unless a climax or structure break preceded them."
+  },
+  {
+   "id": "brooks_ranges-p1-062",
+   "title": "Trend maturing into a trading range",
+   "type": "concept",
+   "summary": "As a trend ages, pullbacks deepen and lengthen: from high 1 dips, to high 2 and wedge flags, to two-legged corrections whose second leg undercuts the first. Holders stop trailing stops under the latest higher low because they now expect it to be broken, taking profits at highs and rebuying near the prior low instead. Eventually price repeatedly sells off near the old high and rallies from near the old low, with about 80 percent of breakout attempts failing; this range is still a flag on a higher time frame and usually breaks in the trend direction for a measured move of its height.",
+   "rules": [
+    "Strong trend: trail the stop below the most recent higher low.",
+    "Once a two-legged correction is likely, stop trailing under the last swing low; take profits above the prior swing high and rebuy near the prior low.",
+    "Range inside a bull trend: bias to an upside breakout; target = range height added to the top.",
+    "A lower high after a strong down-leg signals a probable second leg down."
+   ],
+   "tags": [
+    "trend",
+    "trading-range",
+    "pullback",
+    "trailing-stop",
+    "two-legged-correction",
+    "measured-move"
+   ],
+   "related": [
+    "New high in a trend: new buying, profit taking, or shorting",
+    "Double bottom bull flag"
+   ],
+   "chapter": "Part III: Pullbacks",
+   "pages": "391-398",
+   "launch_relevance": "Track pullback depth and duration on a token: growing dips signal transition from trend to range, changing the exit logic from trailing stops to selling highs."
+  },
+  {
+   "id": "brooks_ranges-p1-063",
+   "title": "Start of channel as magnet (earliest two-sided trading)",
+   "type": "rule",
+   "summary": "A trend tends to pull back to the first area where two-sided trading appeared. After a spike, the pause that begins the channel is where counter-traders first scaled in; when the channel finally breaks they are glad to exit everything at that earliest entry, so price is drawn there and usually bounces, creating a double bottom or lower high. The same logic applies to the first push of a wedge. This lets traders anticipate both that a pullback will come and how deep it should go.",
+   "rules": [
+    "After a spike-and-channel, expected pullback depth = the low of the first pullback after the spike (channel start).",
+    "After a wedge ends a trend, expect a correction to the wedge's first pullback (its top in a bear wedge).",
+    "Take countertrend trades only after the channel/wedge shows reversal signs; exit them at the channel start.",
+    "Look to re-enter with-trend at the channel start (double bottom bull flag)."
+   ],
+   "tags": [
+    "spike-and-channel",
+    "magnet",
+    "pullback",
+    "wedge",
+    "target",
+    "support-resistance"
+   ],
+   "related": [
+    "Common pullback targets after a breakout",
+    "Double bottom bull flag",
+    "Channels are flags in the opposite direction"
+   ],
+   "chapter": "Part III: Pullbacks",
+   "pages": "198-199, 400-402",
+   "launch_relevance": "After a launch spike and grind, the price where the grind began is the default retrace target and the first place to look for a re-entry."
+  },
+  {
+   "id": "brooks_ranges-p1-064",
+   "title": "Fade breakouts within a pullback (two-legged pullback logic)",
+   "type": "setup",
+   "summary": "Because traders expect the main trend to resume, a breakout beyond the first leg of a pullback is usually sold in a bear trend or bought in a bull trend. A two-legged pullback reverses after the second leg because with-trend traders enter on the new extreme, counter-scalpers cover, and earlier with-trend entrants add. When the legs are not explicit they can be inferred: a lone opposite-colour bar is leg A, a with-trend close that fails to make a new extreme is B, and the next opposite bar or bar taking out the prior low is C. The more inference required, the weaker the signal.",
+   "rules": [
+    "In a strong bear trend, short at/above the high of the first leg up of a two-legged rally (limit) or below the low-2 signal bar (stop).",
+    "Especially reliable on the first two-legged pullback of a strong trend.",
+    "Treat any two-legged move as a pullback, even a two-legged push to a new extreme after a trend-line break.",
+    "Reduce size when the two legs must be inferred from bar bodies."
+   ],
+   "tags": [
+    "pullback",
+    "two-legged-correction",
+    "abc-correction",
+    "fade",
+    "high-2",
+    "low-2"
+   ],
+   "related": [
+    "Bar counting basics: high 1/2 and low 1/2",
+    "ABC correction"
+   ],
+   "chapter": "Part III: Pullbacks",
+   "pages": "402-405",
+   "launch_relevance": "In a down-trending token, the second push of a bounce above the first push's high is typically a sell zone, not a breakout."
+  },
+  {
+   "id": "brooks_ranges-p1-065",
+   "title": "Micro channel breakout at the end of a pullback",
+   "type": "setup",
+   "summary": "The last leg of a pullback is often a micro channel against the trend. A break of it usually runs only a bar or two before a failure attempt, particularly when the micro channel has four or more bars; in a very strong trend there may be no pullback and the breakout itself is enterable. Otherwise the trader compares breakout strength with the reversal bar's strength, and if they are equal lets the next bar decide.",
+   "rules": [
+    "Strong underlying trend + strong breakout bar: enter on the micro-channel breakout or on the failed reversal (breakout pullback).",
+    "Weak breakout bar (small, big tails) + strong reversal bar + reversal context (e.g., flag under a range top): take the reversal.",
+    "Equal strength: if the bar after the reversal bar becomes a with-breakout reversal bar, buy above it; if it closes on its extreme beyond the breakout bar, go with the reversal."
+   ],
+   "tags": [
+    "micro-channel",
+    "pullback",
+    "breakout",
+    "failed-breakout",
+    "entry"
+   ],
+   "related": [
+    "Breakout, failure, and breakout pullback sequence",
+    "Micro trend line"
+   ],
+   "chapter": "Part III: Pullbacks",
+   "pages": "398-400",
+   "launch_relevance": "A tight staircase dip in a trending token usually needs a second attempt to break; the first break often fails for a bar or two."
+  },
+  {
+   "id": "brooks_ranges-p1-066",
+   "title": "Second signal required after a strong counter-channel",
+   "type": "rule",
+   "summary": "When a pullback or countertrend channel is steep and tight (for example four to seven consecutive trend bars or closes), the first break of its trend line is likely to fail even if it is in the direction of the larger trend. The trade is to wait for the breakout pullback, which may be a lower high, a double top or even a higher high, and enter on that second signal. A small pullback relative to the trend can be entered as soon as it ends; a large, tradable counter-move needs the second signal.",
+   "rules": [
+    "Do not enter on the first trend-line break of a channel with >= 4 consecutive trend bars; wait for the breakout pullback.",
+    "Enter one tick beyond the signal bar of the pullback that tests the channel extreme (LH/DT/HH for shorts).",
+    "Prefer entry after a bar that closes in your direction for confirmation.",
+    "Pause-bar entries (high 1/low 1) are only for the early stage of a strong spike with ~3 strong closes."
+   ],
+   "tags": [
+    "second-entry",
+    "channel",
+    "breakout-pullback",
+    "pullback",
+    "trend-line",
+    "entry"
+   ],
+   "related": [
+    "Micro channel breakout at the end of a pullback",
+    "Breakout, failure, and breakout pullback sequence"
+   ],
+   "chapter": "Part III: Pullbacks",
+   "pages": "408-409, 417, 430-433",
+   "launch_relevance": "After a steep one-way slide or run in a token, skip the first reversal attempt and act on the retest that follows."
+  },
+  {
+   "id": "brooks_ranges-p1-067",
+   "title": "Strong countertrend bar needs follow-through to flip the trend",
+   "type": "rule",
+   "summary": "A pullback often ends with one or two large bars against the trend that break the moving average or a small range and look like a reversal. Whether the always-in direction flips depends on the very next bar: another strong bar in the new direction confirms, while a bar closing back with the trend marks the spike as a brief markdown and a buying opportunity. Strong traders often wait for exactly such a climactic bar into support to enter with the trend.",
+   "rules": [
+    "After 1-2 strong countertrend bars, require at least one more strong follow-through bar before treating the trend as reversed.",
+    "If the next bar closes with the trend, buy above it (or its high) as a failed reversal.",
+    "Conservative entry: wait for a with-trend reversal bar and buy above it, or buy the pullback after the flag breakout.",
+    "Rule for countertrend scalps: exit on the market's second attempt to resume the trend (e.g., low 2 at the moving average in a bear trend)."
+   ],
+   "tags": [
+    "always-in",
+    "reversal",
+    "pullback",
+    "follow-through",
+    "climax",
+    "exit"
+   ],
+   "related": [
+    "Fading a single countertrend bar in a strong trend",
+    "Buy and sell vacuums"
+   ],
+   "chapter": "Part III: Pullbacks",
+   "pages": "409-414, 423-427, 432-433",
+   "launch_relevance": "One or two violent red candles into support on a trending token are a dip unless the following candle confirms; define the flip by follow-through, not by candle size."
+  },
+  {
+   "id": "brooks_ranges-p1-068",
+   "title": "Pullback trader's equation: 60 percent with-trend assumption",
+   "type": "metric",
+   "summary": "If a move is correctly identified as a pullback, the trend is by definition intact, so a with-trend entry can be assumed to have about a 60 percent chance of an equidistant move; if it were much lower the 'pullback' would really be a trading range with 50-50 breakout odds. With the stop beyond the flag, any target at least as large as the risk is positive expectancy, and a test of the trend extreme often offers several times the risk at similar odds. The test of the extreme may be a higher high, double top or lower high.",
+   "rules": [
+    "With-trend pullback entry: assume ~60% for reward = risk; require target >= risk.",
+    "Preferred target: test of the trend extreme; compute reward/risk and take if >= 1.",
+    "If the pullback has lasted so long it looks like a range (roughly 20+ bars, 50-50 feel), drop the 60% assumption.",
+    "In a very strong trend (~70% for 2-3 units up before 1 down), buy at market instead of waiting for the dip."
+   ],
+   "tags": [
+    "traders-equation",
+    "pullback",
+    "probability",
+    "risk-reward",
+    "trend"
+   ],
+   "related": [
+    "Trader's equation",
+    "Take at least a small position immediately in a reliable spike"
+   ],
+   "chapter": "Part III: Pullbacks",
+   "pages": "412-415, 419-424",
+   "launch_relevance": "Provides default probabilities for expected-value scoring of dip entries in trending tokens: about 60% for 1R, with the prior high as the natural target."
+  },
+  {
+   "id": "brooks_ranges-p1-069",
+   "title": "Reversal pullbacks can exceed the old extreme",
+   "type": "concept",
+   "summary": "Brooks dates a new trend from the spike that breaks the old trend line, not from the final extreme. The test that follows may be a higher low, a double bottom, or even a lower low and still be 'just a pullback' in the new bull trend; likewise a weak rally to a higher high after a strong break below a bull trend line is a pullback in a new bear trend. Close is close enough: stopping one tick above or below the old extreme changes little.",
+   "rules": [
+    "After a strong trend-line-breaking spike, treat the retest of the old extreme (undershoot or overshoot) as an entry zone in the new direction.",
+    "A weak, overlapping, wedge-like rally to a new high after a strong bear spike is a short setup below its signal bar.",
+    "A tight-channel rally in a bear trend: its first downside break usually pulls back to a higher high (ABC); short the low 2 there."
+   ],
+   "tags": [
+    "major-trend-reversal",
+    "pullback",
+    "trend-line",
+    "higher-high",
+    "lower-low",
+    "reversal"
+   ],
+   "related": [
+    "Breakout, failure, and breakout pullback sequence",
+    "Final flag"
+   ],
+   "chapter": "Part III: Pullbacks",
+   "pages": "415-419",
+   "launch_relevance": "A marginal new high on weak momentum after a token has already had a sharp structure-breaking drop is distribution, not strength."
+  },
+  {
+   "id": "brooks_ranges-p1-070",
+   "title": "Sequence of weakening in a trend",
+   "type": "metric",
+   "summary": "Brooks orders the signs that a trend is losing strength, from subtle to obvious: shrinking with-trend bodies, growing tails, more overlap, a doji, an opposite body, a bar failing to make a new extreme, a one-legged pullback, a two-legged pullback of 5-10 bars, a three-legged pullback of 5-15 bars, a minor trend-line break, a touch of the moving average, a close beyond it, a full bar beyond it (gap bar), a major trend-line break, a second leg before recovering the average, a correction over ten bars that makes a lower low, then a trading range. Until the last stages, each sign is theoretically a with-trend setup.",
+   "rules": [
+    "Score trend maturity by the deepest stage reached on this ladder.",
+    "Before the major trend-line break, treat every new type of pullback as a with-trend entry aimed at the extreme.",
+    "After a major trend-line break and a test of the extreme, expect at least a two-legged counter move.",
+    "If price cannot get back above the moving average within ~10-20 bars of touching it, expect a deeper discount first."
+   ],
+   "tags": [
+    "trend",
+    "weakness",
+    "pullback",
+    "moving-average",
+    "trend-line",
+    "checklist"
+   ],
+   "related": [
+    "First pullback sequence",
+    "Trend maturing into a trading range"
+   ],
+   "chapter": "Chapter 11: First Pullback Sequence",
+   "pages": "434-441",
+   "launch_relevance": "A graded 'trend decay' ladder is easy to encode for tokens: body shrinkage, wick growth, first EMA touch, first close under EMA, first full candle under EMA, structure break."
+  },
+  {
+   "id": "brooks_ranges-p1-071",
+   "title": "First pullback sequence",
+   "type": "concept",
+   "summary": "Pullbacks can be ranked by size: a one- or two-bar pullback, a break of a minor trend line, a touch of the moving average, a moving average gap bar, and a break of a major trend line. The first appearance of each type is a 'first pullback' of that kind and is usually followed by at least a test of the trend extreme and typically a new one, because strong moves have at least two legs. Pullbacks get progressively deeper; after the major trend-line break, the retest of the extreme tends to lead to a two-legged counter move or reversal.",
+   "rules": [
+    "First 1-2 bar pullback in a strong spike: buy on a stop above it (high 1) or on a limit below the prior bar's low.",
+    "First touch of the moving average after a long stretch away from it: with-trend entry for a test of the extreme.",
+    "First moving average gap bar: with-trend entry for a test of the extreme; often also the major trend-line break.",
+    "After several winning with-trend entries, if a larger pullback (high 2) is followed by an apparent shallow high 1, wait: it may be a final-flag trap.",
+    "When each successive test penetrates the moving average more deeply, be cautious with further with-trend entries."
+   ],
+   "tags": [
+    "pullback",
+    "trend",
+    "moving-average",
+    "trend-line",
+    "high-1",
+    "two-legs"
+   ],
+   "related": [
+    "Sequence of weakening in a trend",
+    "Twenty gap bars",
+    "First moving average gap bar"
+   ],
+   "chapter": "Chapter 11: First Pullback Sequence",
+   "pages": "434-448",
+   "launch_relevance": "For a trending token, the first dip of each depth class (first red candle, first EMA touch, first close below EMA) is usually bought and followed by a retest of the high."
+  },
+  {
+   "id": "brooks_ranges-p1-072",
+   "title": "Sideways bars after a trend: buy low in the range, not its breakout",
+   "type": "rule",
+   "summary": "After several profitable with-trend trades, a cluster of sideways bars means the market has become a small trading range with both sides active. Entries should be confined to setups near the favourable edge of the range, where risk is small; buying the breakout above the range in a bull trend (or shorting below a bear flag after a long decline) invites profit-taking bulls and new-high sellers.",
+   "rules": [
+    "In a late-trend sideways cluster, take with-trend entries only near the range's far side from the trend (bottom in a bull trend).",
+    "Do not enter on the breakout of the range in the trend direction after a protracted move."
+   ],
+   "tags": [
+    "trading-range",
+    "pullback",
+    "entry",
+    "breakout",
+    "trend"
+   ],
+   "related": [
+    "Final flag",
+    "Pullback entry beats breakout entry"
+   ],
+   "chapter": "Chapter 11: First Pullback Sequence",
+   "pages": "443-444",
+   "launch_relevance": "After an extended token run, buy the bottom of a consolidation or not at all; late breakouts from such shelves are frequent final flags."
+  },
+  {
+   "id": "brooks_ranges-p1-073",
+   "title": "Double bottom bull flag / double top bear flag",
+   "type": "setup",
+   "summary": "A pullback in a bull trend that makes two lows at about the same price is a double bottom bull flag, a particularly reliable form of the high 2. It arises because bulls trailing stops under the last higher low defend that level, while bears make their strongest stand at the last lower high in the mirror case. The two lows need not match exactly and may be many bars apart; a classic instance is the retest of the start of a channel after a spike-and-channel. Prior momentum decides the likely break direction when a small range contains both a double top and a double bottom.",
+   "rules": [
+    "Entry: buy stop one tick above the bar that turns up from the second low; initial stop one tick below that signal bar (or below the double bottom).",
+    "After the entry bar closes as a trend bar, move the stop to one tick below it; if it is a small bar, wait for a trend bar first.",
+    "Minimum target: measured move equal to the height of the small range; minimum expectation from a channel-start double bottom: a bounce of ~25% of the preceding sell-off.",
+    "Bias the breakout direction by the momentum before the range (strong up-move -> buy the double bottom).",
+    "The second low may undershoot or overshoot the first by a small amount and still qualify.",
+    "The first higher low of a new bull trend often takes this form."
+   ],
+   "tags": [
+    "double-bottom",
+    "double-top",
+    "flag",
+    "high-2",
+    "pullback",
+    "stop-loss",
+    "measured-move"
+   ],
+   "related": [
+    "Start of channel as magnet",
+    "Failed double bottom becomes wedge",
+    "Bar counting basics: high 1/2 and low 1/2"
+   ],
+   "chapter": "Chapter 12: Double Top Bear Flags and Double Bottom Bull Flags",
+   "pages": "449-464, 468-469",
+   "launch_relevance": "Two matching dip lows inside an uptrending token, especially at the base where the grind began, form a defined-risk re-entry with stop just under the lows."
+  },
+  {
+   "id": "brooks_ranges-p1-074",
+   "title": "Two failed attempts lead to the opposite move",
+   "type": "rule",
+   "summary": "When the market tries twice to do something at about the same price and fails both times, it usually tries the reverse. Two failed pushes to a new low just above the bear low make a double bottom (a failed low 2); two failed pushes to a new high make a double top and the market must go lower to find buyers. This principle underlies double tops and bottoms, second entries and failed-flag reversals.",
+   "rules": [
+    "After two failed pushes at the same level, take the first reasonable signal in the opposite direction.",
+    "Expect at least two legs in the opposite direction after the second failure."
+   ],
+   "tags": [
+    "double-top",
+    "double-bottom",
+    "second-entry",
+    "reversal",
+    "failed-breakout"
+   ],
+   "related": [
+    "Breakout test and breakeven-stop tolerance",
+    "Double bottom bull flag / double top bear flag"
+   ],
+   "chapter": "Chapter 12: Double Top Bear Flags and Double Bottom Bull Flags",
+   "pages": "256, 269-270, 453-455",
+   "launch_relevance": "Two rejected attempts at a token's local high (or two held attempts at a low) are a tradeable signal that the path of least resistance is the other way."
+  },
+  {
+   "id": "brooks_ranges-p1-075",
+   "title": "Failed double bottom/top becomes a wedge (three pushes) or a measured breakout",
+   "type": "setup",
+   "summary": "If a double bottom bull flag breaks down instead of up, a measured move of the pattern's height may follow, and traders sell on a stop below it. If that downside break itself fails within a bar or two, the pattern has three pushes and trades as a wedge bull flag; exact wedge shape is irrelevant. Repeated tiny breaks of the lows that keep reversing trap both sides, and when both bulls and bears have been trapped, the next breakout usually produces a good swing.",
+   "rules": [
+    "Sell stop one tick below a double bottom that fails; target = height of the pattern projected down.",
+    "If the breakdown reverses within 1-2 bars and price trades above the prior bar's high, buy: three-push (wedge) bottom.",
+    "A third marginal break of the lows after two reversals = failed wedge; then expect a measured move down of the range/wedge height.",
+    "After failed breakouts on both sides of a small range, trade the next breakout with stop entries on either side (breakout mode).",
+    "Do not buy the top of a tall bull reversal bar inside a range; wait for a breakout pullback / second entry."
+   ],
+   "tags": [
+    "wedge",
+    "double-bottom",
+    "failed-breakout",
+    "three-pushes",
+    "measured-move",
+    "breakout-mode",
+    "trap"
+   ],
+   "related": [
+    "Wedge flag",
+    "Breakout mode",
+    "Trapped traders"
+   ],
+   "chapter": "Chapter 12: Double Top Bear Flags and Double Bottom Bull Flags",
+   "pages": "275, 456, 464-467, 478-480",
+   "launch_relevance": "A stop-run just under a token's double low that snaps back is a strong long trigger; a third clean loss of the lows signals a measured leg down."
+  },
+  {
+   "id": "brooks_ranges-p1-076",
+   "title": "In a trend, reversal patterns fail and continuation patterns succeed",
+   "type": "rule",
+   "summary": "Most tops in a bull trend, including head-and-shoulders formations, fail and become continuation patterns; the same shape can be read as a head-and-shoulders top or as a double bottom pullback. It therefore pays to keep buying near the bottom of any range within a bull trend. If early shorts sold under the right shoulder, a move above it traps them and projects a measured move up.",
+   "rules": [
+    "In an established bull trend, buy setups at the bottom of a range rather than short its top-pattern neckline.",
+    "Failed head-and-shoulders top: buy above the right shoulder; target = (right-shoulder high - prior low) projected up.",
+    "In a strong channel day with no closes on the far side of the moving average, take only with-trend trades and use wider swing stops; plan to buy the first close beyond the average and the first gap bar."
+   ],
+   "tags": [
+    "head-and-shoulders",
+    "continuation",
+    "reversal",
+    "trend",
+    "trading-range",
+    "moving-average"
+   ],
+   "related": [
+    "Eighty percent rule for reversals and range breakouts",
+    "Double bottom bull flag / double top bear flag"
+   ],
+   "chapter": "Chapter 12: Double Top Bear Flags and Double Bottom Bull Flags",
+   "pages": "459, 462-464, 476-478",
+   "launch_relevance": "Topping patterns on a strongly trending token usually resolve upward; do not exit solely on a head-and-shoulders shape without a confirmed break."
+  },
+  {
+   "id": "brooks_ranges-p1-077",
+   "title": "Twenty gap bars setup",
+   "type": "setup",
+   "summary": "When price stays entirely on one side of the 20-bar EMA for about 20 or more consecutive bars, the trend is strong but stretched, and a return to the average is due. If no clear reversal preceded the pullback, the first touch of the average is a high-probability with-trend scalp back toward the trend extreme. The number 20 is only a guideline. Waiting for a price-action trigger is safer than a blind limit order at the average because the pullback may run well through it.",
+   "rules": [
+    "Condition: >= ~20 consecutive bars not touching the 20 EMA.",
+    "Fade the first touch of the EMA in the trend direction: enter on a stop beyond a reversal bar that turns back with the trend.",
+    "Target: test of the trend extreme; swing part because the trend may extend.",
+    "Take at most two attempts; a third signal after two failures is not taken (market likely in a counter channel).",
+    "Disqualify if the move ended in a parabolic climax or a clear reversal: then expect >= 2 legs and ~10 bars against the old trend."
+   ],
+   "tags": [
+    "moving-average",
+    "pullback",
+    "trend",
+    "20-gap-bars",
+    "mean-reversion-entry",
+    "setup"
+   ],
+   "related": [
+    "First moving average gap bar",
+    "First pullback sequence",
+    "Consecutive climaxes"
+   ],
+   "chapter": "Chapter 13: Twenty Gap Bars",
+   "pages": "483-492",
+   "launch_relevance": "A launch token that has not touched its 20-period EMA for 20+ candles is strong; the first EMA touch is a dip entry unless the run ended in a parabolic blow-off."
+  },
+  {
+   "id": "brooks_ranges-p1-078",
+   "title": "Turning away before the level shows urgency",
+   "type": "metric",
+   "summary": "When a pullback reverses a tick or two short of an obvious level such as the moving average or a breakout point, the with-trend side was not willing to wait for the touch and placed orders in front of it. This front-running indicates strong conviction, especially if the turn is a large trend bar.",
+   "rules": [
+    "Pullback that stalls just short of the EMA/breakout point and reverses on a strong trend bar = strong with-trend pressure; favour continuation.",
+    "If confident of a touch use a limit one tick inside the level; if unsure whether it will be reached, place orders 2-3 ticks in front."
+   ],
+   "tags": [
+    "moving-average",
+    "urgency",
+    "support-resistance",
+    "strength",
+    "limit-order"
+   ],
+   "related": [
+    "Twenty gap bars setup",
+    "Signs of a strong breakout"
+   ],
+   "chapter": "Chapter 13: Twenty Gap Bars",
+   "pages": "211-212, 486-487",
+   "launch_relevance": "Dips in a token that are bought before reaching the obvious support show aggressive bids and support a continuation score."
+  },
+  {
+   "id": "brooks_ranges-p1-079",
+   "title": "First moving average gap bar",
+   "type": "setup",
+   "summary": "After a strong trend, a deeper pullback eventually prints a bar wholly on the far side of the EMA (for a bull trend, high below the average). The first such gap bar is usually followed by a test of the trend extreme, as a higher high or lower high, so it is a swing entry on a stop beyond the prior bar. That pullback has typically broken the major trend line, so after the retest a two-legged correction or major reversal commonly follows. If the first attempt fails, the second gap-bar entry has excellent odds. Outside a strong trend, gap bars only offer scalps back to the average.",
+   "rules": [
+    "Bull trend: after the first bar with high < EMA, place a buy stop one tick above the prior bar's high; trail the order down each bar until filled.",
+    "If stopped out, take the second entry (second moving average gap bar) once more; no third.",
+    "Target: test of the old extreme (swing).",
+    "After that test reverses, expect at least a two-legged correction or trend reversal; stop buying pullbacks.",
+    "Without a strong trend: only fade gap bars toward the EMA if there is room for a scalp.",
+    "Do not take it if a strong reversal has already occurred or the trend has decayed into a 20-30 bar range."
+   ],
+   "tags": [
+    "moving-average",
+    "gap-bar",
+    "pullback",
+    "trend",
+    "second-entry",
+    "major-trend-reversal"
+   ],
+   "related": [
+    "Twenty gap bars setup",
+    "First pullback sequence",
+    "Major trend reversal"
+   ],
+   "chapter": "Chapter 14: First Moving Average Gap Bars",
+   "pages": "291-292, 311-312, 442, 493-500",
+   "launch_relevance": "The first full candle below the EMA in a strong token uptrend typically leads to one more test of the high, which is the last good exit before a larger correction."
+  },
+  {
+   "id": "brooks_ranges-p1-080",
+   "title": "Key inflection times and the late countertrend trap",
+   "type": "concept",
+   "summary": "Brooks observes that breakouts and reversals cluster around scheduled report times early in the session and again late morning to midday Pacific time. On strong trend days a sharp countertrend panic move often occurs in that late window, runs stops, breaks a significant trend line and then fails, letting institutions add at better prices before the trend resumes into the close. On range days, a late break of the opposite extreme from where price has been hovering commonly fails, and most range days close near the middle.",
+   "rules": [
+    "On a trend day, treat a sharp late-session countertrend spike as a with-trend entry once it fails (reversal bar / second entry), not as a reversal.",
+    "Because that spike broke the trend line, look for an opposite-direction setup after the next new extreme (often early next session).",
+    "On a range day, fade a late breakout of either extreme after a second failed attempt; expect a close near mid-range.",
+    "When both bulls and bears have just been trapped, take the next clear signal for at least a scalp."
+   ],
+   "tags": [
+    "time-of-day",
+    "trap",
+    "stop-run",
+    "trend-day",
+    "trading-range",
+    "failed-breakout"
+   ],
+   "related": [
+    "End-of-day forced liquidation spikes",
+    "Trapped traders",
+    "First moving average gap bar"
+   ],
+   "chapter": "Chapter 15: Key Inflection Times of the Day",
+   "pages": "501-509",
+   "launch_relevance": "Crypto has no session close, but the analogue holds: scheduled events and liquidity windows produce stop-run spikes against the trend that usually fail."
+  },
+  {
+   "id": "brooks_ranges-p1-081",
+   "title": "Everything tends to have two legs",
+   "type": "concept",
+   "summary": "After a move of any size the market tries to reverse it and usually tries twice, so trends, countertrend moves and each of their components tend to subdivide into two legs. After a strong first leg of a potential reversal, both sides expect the retest of the old extreme to hold and a second leg to follow. Two legs inside a tight channel or wedge may be only subdivisions of a single leg, particularly if they contain too few bars relative to the pattern being corrected.",
+   "rules": [
+    "After a strong first leg, plan for a pullback and a second leg; exit old-trend positions on the retest.",
+    "If both 'legs' fit in a tight channel or are small in bars versus the prior pattern, count them as one leg and expect another.",
+    "A near-perfect breakout test of the start of a move raises the odds of a measured move equal to the first leg."
+   ],
+   "tags": [
+    "two-legs",
+    "pullback",
+    "trend",
+    "leg-counting",
+    "measured-move"
+   ],
+   "related": [
+    "Leg 1 = Leg 2 (AB=CD) projection",
+    "Bar counting basics: high 1/2 and low 1/2"
+   ],
+   "chapter": "Chapter 16: Counting the Legs of Trends and Trading Ranges",
+   "pages": "510-517",
+   "launch_relevance": "Expect token corrections and recoveries to come in two pushes; a single-leg dip after a big run is often incomplete."
+  },
+  {
+   "id": "brooks_ranges-p1-082",
+   "title": "High 2 / low 2: trend continuation versus range reversal",
+   "type": "rule",
+   "summary": "The same bar count means different things by context. In a bull trend a high 2 is a continuation setup that can be bought at or above the moving average near the highs. In a trading range it is a reversal setup and is only worth buying below the average near the range bottom; a high 2 near the range top is likely to fail and is better faded with a limit order at or above its signal bar. Low 2s mirror this. In a clear trend, counter-direction counts are not setups at all.",
+   "rules": [
+    "Bull trend: buy high 2 at/near the EMA; valid even near the day's high.",
+    "Range: buy high 2 only in the lower part of the range; sell low 2 only in the upper part.",
+    "Range top high 2 / range bottom low 2: fade with a limit order at the signal bar's extreme.",
+    "Clear bull trend: no low 1/low 2 shorts; clear bear trend: no high 1/high 2 buys - instead sell above prior bars.",
+    "Require at least a small trend-line break between the high 1 and high 2; otherwise it is one complex leg."
+   ],
+   "tags": [
+    "high-2",
+    "low-2",
+    "bar-counting",
+    "trading-range",
+    "trend",
+    "fade",
+    "context"
+   ],
+   "related": [
+    "Bar counting basics: high 1/2 and low 1/2",
+    "Eighty percent rule for reversals and range breakouts"
+   ],
+   "chapter": "Chapter 17: Bar Counting",
+   "pages": "518-525, 546-548",
+   "launch_relevance": "A two-attempt dip signal is a buy only when the token is trending or sitting at the bottom of its range; the same signal at the range top is a fade."
+  },
+  {
+   "id": "brooks_ranges-p1-083",
+   "title": "High 1 / low 1 filter: spike, trend, no climax",
+   "type": "rule",
+   "summary": "A high 1 bets that the pullback will be minimal, so it is valid only when three things are present: a strong bull spike, an established bull trend (not merely a spike inside a trading range), and no significant buy climax. High 1s at the top of a range, where the spike is usually a vacuum test of the range high, are traps and good fades. If the market drifts sideways for about five bars with dojis, urgency is gone and a high 2 is preferable. The first high 1 after a spike can be swung; by the third consecutive one only a scalp is reasonable.",
+   "rules": [
+    "Take a high 1 only if: strong spike AND clear trend (price above prior highs on the screen) AND no climax/reversal just before.",
+    "If the spike is still under earlier highs on the chart, do not buy the high 1; consider shorting at/above its signal bar with a limit (expect ~60% failure).",
+    "If all three criteria hold, you must get in: also rest a stop above the spike high.",
+    "Third consecutive high 1: scalp only.",
+    "A with-pullback-direction micro trend line failure near the EMA is not a trade; wait for it to fail and enter with the trend."
+   ],
+   "tags": [
+    "high-1",
+    "low-1",
+    "spike",
+    "climax",
+    "trading-range",
+    "trap",
+    "filter"
+   ],
+   "related": [
+    "Worst-case buy stop above the spike high",
+    "Context filter: breakout inside a larger trading range",
+    "Buy and sell vacuums"
+   ],
+   "chapter": "Chapter 17: Bar Counting",
+   "pages": "522, 533-541, 551-554",
+   "launch_relevance": "Buy the first shallow dip of a launch impulse only if the token is at fresh highs and the impulse did not end in a blow-off candle."
+  },
+  {
+   "id": "brooks_ranges-p1-084",
+   "title": "Entering where trapped traders exit",
+   "type": "concept",
+   "summary": "With-trend bar-count entries work because they sit on the stops of traders who faded the trend. A countertrend trader typically tolerates one move against the position (a low 1 against early longs in a bear trend) but not a second, so the low 2 collects their exits, the with-trend entries and a temporary absence of buyers. This is why a low 2 or wedge flag near the moving average in a bear trend, particularly with a bear signal bar, is among the strongest setups, estimated at about 60 percent or better.",
+   "rules": [
+    "Place with-trend entry stops where counter-trend traders' protective stops are (one tick beyond the high 2/low 2 signal bar).",
+    "If you entered against the trend, exit - and reverse if able - when a with-trend low 2/3 (or high 2/3) triggers, especially with a strong signal bar.",
+    "Trapped traders on both sides (bulls in, bears out) raise the odds of the next with-trend signal."
+   ],
+   "tags": [
+    "trapped-traders",
+    "low-2",
+    "high-2",
+    "stop-order",
+    "trend",
+    "entry",
+    "exit"
+   ],
+   "related": [
+    "Trap entry: short where failed reversal buyers must exit",
+    "High 2 / low 2: trend continuation versus range reversal"
+   ],
+   "chapter": "Chapter 17: Bar Counting",
+   "pages": "423-425, 533, 546-550, 555-556",
+   "launch_relevance": "In a down-trending token, the second failed bounce is where dip-buyers capitulate; that is the highest-odds continuation short or exit point."
+  },
+  {
+   "id": "brooks_ranges-p1-085",
+   "title": "Failed high 2: wedge (high 3) or wait for high 4",
+   "type": "rule",
+   "summary": "When a high 2 triggers but price then falls below its signal bar before a scalp is made, the pullback is extending. Momentum of the break decides the next step: if the decline continues at similar, unremarkable pace and has a wedge shape, the high 3 is a wedge bull flag worth buying; if the break comes with one or two large bear bars, the count resets and at least two more legs down are likely, so wait for a high 4 or for a channel breakout and its pullback. A failed high 4 means the market is probably in a bear swing. The usual root cause of high/low 2 failure is denial of a trend reversal.",
+   "rules": [
+    "Failed high 2 + weak follow-through + wedge shape -> buy the high 3 above its signal bar.",
+    "Failed high 2 + strong bear breakout bar(s) -> expect a measured move; no high 3; wait for high 4.",
+    "If the channel into the high 3/4 is tight, wait for the bull breakout and buy the breakout pullback instead.",
+    "Price below a high 4 signal bar's low -> stop buying; look to sell rallies.",
+    "Small doji high 4/low 4 signal bar: use a wider money stop (about 2-3 ticks beyond, or the normal money stop) to avoid the one-tick whipsaw."
+   ],
+   "tags": [
+    "high-2",
+    "wedge",
+    "high-4",
+    "bar-counting",
+    "pullback",
+    "measured-move",
+    "stop-loss"
+   ],
+   "related": [
+    "Failed double bottom/top becomes a wedge",
+    "Second signal required after a strong counter-channel",
+    "Wedge flag"
+   ],
+   "chapter": "Chapter 17: Bar Counting",
+   "pages": "522-523, 527-533, 542-545",
+   "launch_relevance": "If a token's second dip attempt fails, use the force of the breakdown to decide: a slow drift sets up a third-push buy, a violent break means stand aside for more downside."
+  },
+  {
+   "id": "brooks_ranges-p1-086",
+   "title": "Do not trade bar counts in a tight trading range",
+   "type": "risk",
+   "summary": "Bar-count setups need swings. In a tight, overlapping range the market flips direction every few bars and prints high 1s, high 2s, low 1s and low 2s within ten bars; entering each on a stop means buying the top and selling the bottom of the range, the opposite of what institutions do. Brooks warns that an hour of this can erase a week of profits. The exception is a tight range that is clearly a small flag in a very strong trend, where a with-trend stop entry is acceptable.",
+   "rules": [
+    "In a tight range with heavy overlap in the middle of the day's range: no stop-entry bar-count trades.",
+    "Only very experienced traders: fade instead - sell above the prior bar's high, buy below the prior bar's low.",
+    "Exception: tight range right after a strong spike with no climax -> with-trend stop entry beyond a with-trend bar is allowed."
+   ],
+   "tags": [
+    "tight-trading-range",
+    "overtrading",
+    "bar-counting",
+    "risk",
+    "barbwire"
+   ],
+   "related": [
+    "Range gravity: middle of the range pulls price back",
+    "Barbwire"
+   ],
+   "chapter": "Chapter 17: Bar Counting",
+   "pages": "232, 481, 525-527",
+   "launch_relevance": "When a token chops in a narrow band, suppress breakout/dip signals entirely; churn destroys edge."
+  },
+  {
+   "id": "brooks_ranges-p1-087",
+   "title": "Most reversals come from a double top or double bottom (failed final flag)",
+   "type": "concept",
+   "summary": "Traders anticipating a reversal down look for a high 1, high 2 or triangle that they expect to fail as the final flag, and sell above its buy signal bar. Because that breakout retests the high and turns down, it is a second push up and therefore a form of double top, which is also a low 2 sell setup; when small it is a micro double top. Bottoms form the same way from failed low 1/low 2/triangle breakouts. A three-push pattern with a dominant first leg behaves like both a wedge and a low 2.",
+   "rules": [
+    "Reversal short: sell at/above a high 1/high 2 signal bar expected to fail, or below the bar that completes the double top (low 2).",
+    "Reversal long: buy one tick above the bar that makes the last push of a double bottom (high 2).",
+    "Label three-push patterns by function: wedge reversal vs. high 3/low 3 flag; trade them the same way."
+   ],
+   "tags": [
+    "double-top",
+    "double-bottom",
+    "final-flag",
+    "reversal",
+    "wedge",
+    "low-2"
+   ],
+   "related": [
+    "Final flag",
+    "Two failed attempts lead to the opposite move"
+   ],
+   "chapter": "Chapter 17: Bar Counting",
+   "pages": "530-532, 548-549",
+   "launch_relevance": "Most token tops print as a failed second push to the high; a failed continuation flag near the high is the practical exit trigger."
+  },
+  {
+   "id": "brooks_ranges-p1-088",
+   "title": "Consecutive climaxes lead to a ten-bar, two-legged correction",
+   "type": "rule",
+   "summary": "Throughout the book Brooks applies one recurring rule: when two or three climactic spikes occur in the same direction within a short time without an intervening correction, the market usually corrects for at least about ten bars in at least two legs, often to or through the moving average. The phrase means a correction longer and more complex than a simple pullback, which can occasionally become a reversal. An extraordinarily strong new spike can reset the count.",
+   "rules": [
+    "Count consecutive climaxes (large trend bars/spikes) without a >= ~10-bar correction; at 2-3, stop adding with-trend and take profits.",
+    "After the climax reversal, wait for two legs and ~10 bars before re-entering with the old trend.",
+    "A single-leg pullback to the EMA after a parabolic climax is a risky with-trend entry."
+   ],
+   "tags": [
+    "climax",
+    "consecutive-climaxes",
+    "two-legged-correction",
+    "profit-taking",
+    "exhaustion"
+   ],
+   "related": [
+    "Exhaustive breakout late in a trend",
+    "Twenty gap bars setup"
+   ],
+   "chapter": "Chapter 5 / Chapter 13 (recurring)",
+   "pages": "159, 179-180, 213, 262-264, 470, 482, 489",
+   "launch_relevance": "Two or three successive vertical bursts in a token without a real consolidation is a sell-into-strength condition; expect a multi-candle, two-leg correction."
+  },
+  {
+   "id": "brooks_ranges-p1-089",
+   "title": "Bar count needs prior strength (trend-line break) to be a signal",
+   "type": "rule",
+   "summary": "A numerical count alone is never sufficient. A high 2 or even a high 4 after a steep first leg whose bounces lasted only a bar or two, without breaking any meaningful trend line, should be treated as still part of the first leg down. The trader wants a show of strength, a bounce that breaks at least a minor trend line, before the buy setup. Likewise a low 2 in a strong bull trend is not a short until bears have broken the bull trend line or held price sideways for roughly ten bars.",
+   "rules": [
+    "Require the corrective bounce before a high 2 to break at least a minor trend line; otherwise skip.",
+    "If high 1, 2 and 3 all showed no bullish strength, do not buy the high 4.",
+    "After a wedge/climax low, allow a correction of two clear legs lasting at least about half as many bars as the wedge before shorting again.",
+    "Avoid signals whose signal bar is a large doji overlapping the prior two bars."
+   ],
+   "tags": [
+    "bar-counting",
+    "trend-line",
+    "high-2",
+    "low-2",
+    "filter",
+    "reversal"
+   ],
+   "related": [
+    "No countertrend trade at a target without prior countertrend strength",
+    "Failed high 2: wedge (high 3) or wait for high 4"
+   ],
+   "chapter": "Chapter 17: Bar Counting",
+   "pages": "559-561, 566-568, 574",
+   "launch_relevance": "Do not buy a falling token on its second or fourth bounce attempt unless a prior bounce actually broke the downtrend line."
+  },
+  {
+   "id": "brooks_ranges-p1-090",
+   "title": "Failed low 4 / high 4 confirms the opposite trend",
+   "type": "setup",
+   "summary": "When a low 4 short triggers and immediately fails, the remaining bears accept that the market is in a bull trend and price often surges for about a measured move equal to the height of the whole low-4 pattern, leaving a measuring gap between the pattern's high and the first pullback. The first pause after that surge marks the start of a channel and becomes a magnet for the later correction. A high 1 right after such a surge is a poor buy because it follows a climax.",
+   "rules": [
+    "Do not short a low 4 when the rally into it is nearly all bull bars after a major bear trend-line break and lower low; instead buy at/below the signal bar's low.",
+    "On failure of the low 4, target = pattern high + pattern height.",
+    "Expect a later pullback to reach the lows of the first reversal-attempt bars after the surge (channel start).",
+    "Failed wedges in a tight range that break out with two trend bars also project a measured move."
+   ],
+   "tags": [
+    "low-4",
+    "failed-breakout",
+    "measured-move",
+    "measuring-gap",
+    "trend",
+    "bar-counting"
+   ],
+   "related": [
+    "Flag breaking out the unexpected way",
+    "Start of channel as magnet (earliest two-sided trading)"
+   ],
+   "chapter": "Chapter 17: Bar Counting",
+   "pages": "474, 569-574",
+   "launch_relevance": "A fourth failed attempt by sellers to roll a token over often releases a squeeze sized to the whole consolidation."
+  },
+  {
+   "id": "brooks_ranges-p1-091",
+   "title": "Five-tick failure and scalp arithmetic",
+   "type": "definition",
+   "summary": "A profit-taking limit order generally fills only when price trades one tick through it, and a stop entry is one tick beyond the signal bar, so a four-tick scalp needs a six-tick move from the signal bar and a move that stalls at five ticks leaves scalpers unfilled and trapped. When that happens and the bar reverses, their exits fuel a trade in the opposite direction. The general lesson is to compute required travel as target plus entry offset plus fill slippage.",
+   "rules": [
+    "Required move = profit target + 1 tick (entry beyond signal bar) + 1 tick (fill-through).",
+    "If a breakout stalls one tick short of the common scalp target and the next bar takes out the prior bar's opposite extreme, treat it as a failed signal and consider the opposite trade.",
+    "A failed low 2 after strong upward momentum is a buy; expect a low 3 wedge or low 4 to follow."
+   ],
+   "tags": [
+    "scalp",
+    "five-tick-failure",
+    "trapped-traders",
+    "limit-order",
+    "failed-breakout",
+    "definition"
+   ],
+   "related": [
+    "Entering where trapped traders exit",
+    "Trend strength test: does the breakout past the old extreme pay a scalp?"
+   ],
+   "chapter": "List of Terms / Chapter 17: Bar Counting",
+   "pages": "26, 565",
+   "launch_relevance": "On thin tokens, add spread and fill-through to targets; pushes that stall just short of an obvious take-profit level tend to reverse as trapped scalpers exit."
+  },
+  {
+   "id": "brooks_ranges-p1-092",
+   "title": "If you need more analysis, skip the trade (inverse-chart test)",
+   "type": "psychology",
+   "summary": "When a signal is ambiguous, Brooks suggests viewing it from another angle such as an inverse instrument: if you would not take the mirrored trade there, do not take it here. More fundamentally, the very urge to study a setup further indicates that it is not clear and strong, so it should be passed. Clarity always returns, and there is no need to trade when the chart cannot be read.",
+   "rules": [
+    "If you would not sell the mirror-image setup on an inverted chart, do not buy the original.",
+    "Any setup that needs extra confirmation tools to feel acceptable is a no-trade.",
+    "Three or more overlapping bars with a doji: wait for more price action."
+   ],
+   "tags": [
+    "psychology",
+    "discipline",
+    "filter",
+    "barbwire",
+    "clarity"
+   ],
+   "related": [
+    "Do not trade bar counts in a tight trading range",
+    "Signs of a weak breakout (failure checklist)"
+   ],
+   "chapter": "Chapter 17: Bar Counting",
+   "pages": "95-96, 566-568",
+   "launch_relevance": "For launch scoring, ambiguity itself should lower the score; invert the chart and ask whether you would short it."
+  },
+  {
+   "id": "brooks_ranges-p1-093",
+   "title": "Lower-time-frame temptation: smaller stops, worse selection",
+   "type": "risk",
+   "summary": "Dropping to a one-minute chart to get tighter stops backfires. It offers many more entries than can be taken, so the trader cherry-picks and tends to pick badly, and a trade based on five-minute structure will routinely be stopped by one-minute noise. The trade must be managed on the time frame it was taken from, with that chart's stops and targets. Brooks likewise considers scanning higher time frames a distraction that causes missed signals on the trading chart.",
+   "rules": [
+    "Use stops and targets from the chart that generated the signal; do not tighten them using a lower time frame.",
+    "Trade from one chart; infer higher/lower-time-frame structure from it rather than switching.",
+    "Reduce size rather than stop distance when risk feels too large."
+   ],
+   "tags": [
+    "time-frame",
+    "stop-loss",
+    "discipline",
+    "risk",
+    "overtrading"
+   ],
+   "related": [
+    "I-don't-care position size for breakouts",
+    "Breakout test and breakeven-stop tolerance"
+   ],
+   "chapter": "Introduction",
+   "pages": "96, 266, 328, 442-443",
+   "launch_relevance": "On launch tokens, managing a 5m/15m thesis with 1m stops guarantees noise stop-outs; keep stop and signal on the same time frame."
+  },
+  {
+   "id": "brooks_ranges-p1-094",
+   "title": "Edges are small and fleeting; no fixed rule set can persist",
+   "type": "concept",
+   "summary": "Because trading is close to zero-sum and the other side of each trade is usually a profitable institution, any edge is small and is competed away once discovered. A rule that always worked would leave no counterparty, so reliable mechanical rules cannot exist; only guidelines applied with probabilistic judgement. Brooks therefore stresses taking only the best setups, keeping reward at least equal to risk, treating patterns that are close to textbook as equivalent, and growing size rather than trade count.",
+   "rules": [
+    "Require reward >= risk on every trade unless win rate is demonstrably ~70%+.",
+    "Treat near-textbook patterns as valid ('close is close enough') but downgrade as resemblance weakens.",
+    "Expect any optimised rule to decay when the market changes regime between trend and range; re-evaluate regularly."
+   ],
+   "tags": [
+    "edge",
+    "traders-equation",
+    "risk-reward",
+    "psychology",
+    "probability"
+   ],
+   "related": [
+    "Trader's equation",
+    "Directional probability hovers near 50-50"
+   ],
+   "chapter": "Introduction",
+   "pages": "61, 67, 72-82",
+   "launch_relevance": "Any launch-scoring rule set will decay as others adopt it and as market regime shifts; treat scores as probabilities and re-validate them."
+  }
+ ]
+}
