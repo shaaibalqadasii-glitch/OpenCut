@@ -76,7 +76,8 @@ class PaperAccount:
         if self.day_pnl_frac() <= -c.daily_loss_limit:
             return None
         eq = self.equity()
-        usd = min(eq * c.risk_per_trade / c.stop_loss, eq * c.max_position_frac, self.account()["cash"] * 0.95)
+        # the loss at the stop includes fees on both sides, so size on stop distance + costs
+        usd = min(eq * c.risk_per_trade / (c.stop_loss + 2 * c.fee), eq * c.max_position_frac, self.account()["cash"] * 0.95)
         reserves, _ = reserves_for(s)
         if reserves > 0:
             usd = min(usd, c.max_pool_frac * reserves * s.price_usd)
@@ -125,7 +126,7 @@ class PaperAccount:
                 reason = "stop"
             elif p["took_partial"] and price <= peak * (1 - c.trail):
                 reason = "trailing_stop"
-            elif not p["took_partial"] and age_min >= c.time_stop_min and r_mult < 1.0:
+            elif not p["took_partial"] and age_min >= c.time_stop_min:  # never reached the partial target in time
                 reason = "time_stop"
             if reason:
                 pnl = self._sell(p, s, 1.0, reason)

@@ -154,8 +154,8 @@ class PaperTests(unittest.TestCase):
 
     def test_position_size_risks_one_percent(self):
         f = self.acct.open(self.snap, 90)
-        # 1% risk / 30% stop = 3.33% of equity
-        self.assertAlmostEqual(f["usd"], 10_000 * 0.01 / 0.30, delta=0.5)
+        # 1% risk / (30% stop + 2 x 1.25% fees)
+        self.assertAlmostEqual(f["usd"], 10_000 * 0.01 / 0.325, delta=0.5)
         self.assertIsNone(self.acct.open(self.snap, 90))  # no doubling up
 
     def test_stop_loss_costs_about_one_r(self):
@@ -163,7 +163,7 @@ class PaperTests(unittest.TestCase):
         ev = self.acct.sync(self._at(0.65))
         self.assertEqual(ev[0]["event"], "stop")
         loss = 10_000 - self.acct.equity()
-        self.assertTrue(100 < loss < 135, loss)   # ~1R + slippage/fees + gap through stop
+        self.assertTrue(95 < loss < 125, loss)   # ~1R + slippage/fees + gap through stop
         self.assertEqual(self.acct.positions(), [])
 
     def test_partial_then_breakeven_then_trail(self):
@@ -180,6 +180,12 @@ class PaperTests(unittest.TestCase):
         s = self.acct.summary()
         self.assertEqual(s["open_positions"], 0)
         self.assertEqual(s["win_rate"], 1.0)
+
+    def test_time_stop_closes_trades_stuck_below_the_partial_target(self):
+        self.acct.open(self.snap, 90)
+        self.db.execute("UPDATE positions SET entry_ts=entry_ts-91*60")
+        ev = self.acct.sync(self._at(1.45))      # +1.5R after 91 minutes: still short of +2R
+        self.assertEqual(ev[0]["event"], "time_stop")
 
     def test_ledger_reconciles(self):
         self.acct.open(self.snap, 90)
