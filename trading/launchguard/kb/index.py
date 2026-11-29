@@ -274,12 +274,17 @@ class KnowledgeBase:
         situation this token is in (used to annotate alerts)."""
         queries = []
         flags = " ".join(report.flags)
+        dims = report.dimensions
         if report.passed:
             queries += ["breakout entry stop measured move target", "position sizing risk per trade stop loss"]
-        if "cluster" in flags or "dump" in flags or report.dimensions.get("concentration", 100) < 60:
-            queries.append("concentrated ownership supply overhang insider selling manipulation")
+        if dims.get("sell_impact", 100) < 60 or "dump" in flags:
+            queries.append("liquidity minimum exit slippage planned exit executable")
+        if "cluster" in flags or dims.get("concentration", 100) < 60 or dims.get("clusters", 100) < 60:
+            queries.append("float supply concentrated holders optimistic minority sets price")
         if "dev" in flags or "bundled" in flags or "launch_slot" in flags:
-            queries.append("red flags fraud insiders promotion overvaluation")
+            queries.append("insider selling supply overhang lock-up new issue")
+        if any(f.startswith("low_coverage") for f in report.flags):
+            queries.append("uncertain probability wait do not trade unclear")
         if not queries:
             queries.append("low probability trade wait avoid trading")
         seen, out = set(), []
