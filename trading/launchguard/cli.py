@@ -143,27 +143,50 @@ def cmd_tape_stats(a):
     _print(tape.stats(tape.connect(a.db)))
 
 
+def _research_dir(a):
+    import os
+    from .research import tape
+    return os.path.dirname(a.db or tape.default_path())
+
+
+def _log_look(a, entry: dict):
+    """Every look at an out-of-sample number is recorded; the count is part of the evidence."""
+    import os
+    entry["time"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    with open(os.path.join(_research_dir(a), "study_log.jsonl"), "a") as fh:
+        fh.write(json.dumps(entry) + "\n")
+
+
 def cmd_study(a):
     import os
     from .research import study, tape
+    frozen = os.path.join(_research_dir(a), "model_frozen.json")
+    if os.path.exists(frozen) and not a.refit:
+        sys.exit("a model is already frozen (" + frozen + "). Its test part has been read once; "
+                 "the next clean evidence is `forward`. Use --refit only to start a new study design.")
     rep = study.run_study(tape.connect(a.db))
-    out = os.path.join(os.path.dirname(a.db or tape.default_path()), "study_report.json")
-    with open(out, "w") as fh:
+    model = rep.pop("model", None)
+    with open(os.path.join(_research_dir(a), "study_report.json"), "w") as fh:
         json.dump(rep, fh, indent=2)
-    rep.pop("model", None)
+    if model:
+        with open(frozen, "w") as fh:
+            json.dump(model, fh)
+        _log_look(a, {"action": "study", "verdict": rep["verdict"], "test": rep["selected"]["test"], "refit": bool(a.refit)})
     _print(rep)
-    print("saved:", out)
 
 
 def cmd_forward(a):
     import os
     from .research import study, tape
-    path = os.path.join(os.path.dirname(a.db or tape.default_path()), a.model)
+    path = os.path.join(_research_dir(a), "model_frozen.json")
+    if not os.path.exists(path):
+        sys.exit("no frozen model; run `study` first")
     with open(path) as fh:
-        rep = json.load(fh)
-    if "model" not in rep:
-        sys.exit("no frozen model in " + path)
-    _print(study.forward_test(tape.connect(a.db), rep["model"]))
+        model = json.load(fh)
+    res = study.forward_test(tape.connect(a.db), model)
+    if res["verdict"] != "pending":
+        _log_look(a, {"action": "forward", "verdict": res["verdict"], "model": res["model"]})
+    _print(res)
 
 
 def main(argv=None):
@@ -196,9 +219,10 @@ def main(argv=None):
     s.add_argument("--db"); s.set_defaults(f=cmd_tape_collect)
     s = sub.add_parser("tape-stats"); s.add_argument("--db"); s.set_defaults(f=cmd_tape_stats)
     s = sub.add_parser("study", help="features + simulated trades + out-of-sample test on the tape")
-    s.add_argument("--db"); s.set_defaults(f=cmd_study)
+    s.add_argument("--db"); s.add_argument("--refit", action="store_true", help="discard the frozen model and start a new study")
+    s.set_defaults(f=cmd_study)
     s = sub.add_parser("forward", help="frozen model on tape recorded after the study (true out-of-sample)")
-    s.add_argument("--db"); s.add_argument("--model", default="study_report.json"); s.set_defaults(f=cmd_forward)
+    s.add_argument("--db"); s.set_defaults(f=cmd_forward)
     a = p.parse_args(argv)
     a.f(a)
 

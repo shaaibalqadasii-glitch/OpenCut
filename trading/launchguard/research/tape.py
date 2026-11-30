@@ -185,33 +185,45 @@ def stats(db) -> dict:
             "gap_seconds": round(sum(b - a for a, b in inner), 1), "first_ts": t0, "last_ts": t1}
 
 
-def chain(rows):
+def chain(rows, orphans: list | None = None):
     """Order one token's trades so the reserves chain; return (ordered, ok).
 
-    Trades arrive nearly in order, but within a slot the stream may swap
-    them. A buy must satisfy vsol = prev + sol, a sell vsol = prev - sol.
-    `ok` is False when some trade cannot be linked - a hole in the tape."""
+    A buy must satisfy vsol = prev + sol, a sell vsol = prev - sol.
+    Two things are repaired: trades the stream delivered out of order
+    within neighbouring slots, and orphans - a trade that the following
+    trades ignore (they chain from the state before it). The stream
+    delivers some of those; the reserves that later trades report are the
+    record of what really happened, so the orphan is dropped (and appended
+    to `orphans`). `ok` is False when a trade cannot be linked either way -
+    a hole in the tape. An orphan that is a token's very last trade cannot
+    be told apart from a real one."""
     if not rows:
         return [], False
     out, ok = [], True
     pending = list(rows)
-    prev = None
     while pending:
         window = [r for r in pending if r["slot"] <= pending[0]["slot"] + 1][:12]
         pick = None
-        if prev is not None:
-            for r in window:
-                before = r["vsol"] - r["sol"] if r["is_buy"] else r["vsol"] + r["sol"]
-                if abs(before - prev) <= 2:
-                    pick = r
+        if out:
+            for back in range(0, min(3, len(out) - 1) + 1):
+                prev = out[-1 - back]["vsol"]
+                for r in window:
+                    before = r["vsol"] - r["sol"] if r["is_buy"] else r["vsol"] + r["sol"]
+                    if abs(before - prev) <= 2:
+                        pick = r
+                        break
+                if pick is not None:
+                    for _ in range(back):
+                        dropped = out.pop()
+                        if orphans is not None:
+                            orphans.append(dropped)
                     break
-        if pick is None:
-            if prev is not None:
+            if pick is None:
                 ok = False
+        if pick is None:
             pick = pending[0]
         pending.remove(pick)
         out.append(pick)
-        prev = pick["vsol"]
     return out, ok
 
 
@@ -231,18 +243,42 @@ def born_in_view(first) -> bool:
     return bool(first["is_buy"]) and abs(first["vsol"] - first["sol"] - INITIAL_VSOL) <= 2
 
 
-def load_tokens(db, min_trades: int = 1):
-    """Yield (mint, trades) for tokens seen from their first buy with unbroken reserves."""
+def first_buys(db) -> list:
+    """(ts, mint, creator) of every token whose first recorded trade is its first buy, oldest first."""
+    cur = db.execute("SELECT ts, mint, creator, is_buy, sol, vsol FROM trades WHERE id IN (SELECT MIN(id) FROM trades GROUP BY mint) ORDER BY ts")
+    return [(ts, mint, creator) for ts, mint, creator, is_buy, sol, vsol in cur
+            if born_in_view({"is_buy": is_buy, "sol": sol, "vsol": vsol})]
+
+
+def load_tokens(db, min_trades: int = 1, max_life: float | None = None, counts: dict | None = None):
+    """Yield (mint, trades) for tokens seen from their first buy with unbroken reserves.
+
+    With `max_life`, only trades in the first `max_life` seconds are read, so
+    whether a token is kept cannot depend on what happened after the period
+    a study looks at. `counts` collects how many tokens each filter drops."""
+    counts = counts if counts is not None else {}
     cur = db.execute("SELECT mint,sid,slot,ts,user,creator,is_buy,sol,tok,vsol,vtok,rtok,fee_bps,id FROM trades ORDER BY mint, id")
     keys = ("mint", "sid", "slot", "ts", "user", "creator", "is_buy", "sol", "tok", "vsol", "vtok", "rtok", "fee_bps", "id")
     batch, mint = [], None
 
+    def bump(k):
+        counts[k] = counts.get(k, 0) + 1
+
     def finish():
-        if len(batch) < min_trades:
-            return None
-        ordered, ok = chain(batch)
-        if not ok or not born_in_view(ordered[0]) or not classic_curve(ordered):
-            return None
+        rows = batch
+        bump("tokens_seen")
+        if not born_in_view(rows[0]):
+            return bump("first_buy_not_seen")
+        if max_life is not None:
+            rows = [r for r in rows if r["ts"] <= rows[0]["ts"] + max_life]
+        if len(rows) < min_trades:
+            return bump("too_few_trades")
+        if not classic_curve(rows):
+            return bump("non_classic_curve")
+        ordered, ok = chain(rows)
+        if not ok:
+            return bump("chain_broken")
+        bump("usable")
         return ordered[0]["mint"], ordered
 
     for row in cur:

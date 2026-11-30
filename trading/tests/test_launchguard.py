@@ -357,6 +357,67 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(r["reason"], "stop")
         self.assertLess(r["ret"], -0.25)                    # filled after the next sell, below the stop
 
+    def test_orphan_trade_is_dropped(self):
+        T = self.T
+        evs = _tape(self.db, b"a" * 32, 2000, [(0, 1, True, 10**9), (2, 2, True, 10**9), (4, 3, True, 10**9)])
+        rows = [dict(e, slot=s) for e, s in zip(evs, (5, 9, 13))]
+        ghost = dict(rows[1], user=b"g" * 32, sol=5 * 10**8, vsol=rows[0]["vsol"] + 5 * 10**8, slot=7)
+        orphans = []
+        ordered, ok = T.chain([rows[0], ghost, rows[1], rows[2]], orphans)
+        self.assertTrue(ok)
+        self.assertEqual([r["user"][0] for r in ordered], [1, 2, 3])
+        self.assertEqual(orphans, [ghost])
+
+    def test_entry_and_exit_wait_for_latency(self):
+        from launchguard.research import study as S
+        cfg = S.SimConfig()
+        # last trade at t=3, decision at t=15, a big buy lands at t=16: we must pay the price after it
+        jump = [(0, 1, True, 10**9), (2, 2, True, 10**9), (3, 3, True, 10**9), (16, 4, True, 14 * 10**9), (30, 5, True, 10**7)]
+        evs = _tape(self.db, b"a" * 32, 2000, jump)
+        r = S.simulate(evs, 2, cfg, decision_ts=2015)
+        self.assertLess(r["ret"], 0)
+        self.assertNotEqual(r["reason"], "target")
+        # a stop seen at t=50 is filled at the state two seconds later, after the cascade
+        dump = [(0, 1, True, 20 * 10**9), (10, 2, True, 10**9), (40, 3, True, 10**7), (50, 1, False, 8 * 10**9),
+                (50, 2, False, 10**8), (51, 1, False, 6 * 10**9), (52, 1, False, 4 * 10**9), (60, 6, True, 10**7)]
+        evs = _tape(self.db, b"d" * 32, 2000, dump)
+        r = S.simulate(evs, 2, cfg)
+        self.assertEqual(r["reason"], "stop")
+        after_cascade = S.simulate(evs[:7], 2, S.SimConfig(stop=-9, silence_s=10**6, time_stop_s=10**6))
+        self.assertAlmostEqual(r["ret"], after_cascade["ret"])
+        # flat tape: with our own buy counted in the pool, a round trip costs fees and tx cost only
+        flat = _tape(self.db, b"f" * 32, 2000, [(0, 1, True, 10**9), (10, 2, True, 10**9), (40, 3, True, 10**7)])
+        r = S.simulate(flat, 2, cfg)
+        self.assertTrue(-0.03 < r["ret"] < -0.024)
+
+    def test_block_bootstrap_and_forward_gate(self):
+        from launchguard.research import study as S
+        one_block = [{"born": 10 + k, "ret": 0.2, "reason": "t"} for k in range(40)]
+        s = S.summarize(one_block)
+        self.assertEqual((s["n"], s["blocks"]), (40, 1))
+        self.assertEqual(S.verdict_of(s), "positive_but_unconfirmed")      # one block is one observation
+        spread = [{"born": k * S.BLOCK_S + 5, "ret": 0.2 if k % 5 else -0.1, "reason": "t"} for k in range(120)]
+        self.assertEqual(S.verdict_of(S.summarize(spread)), "edge_supported")
+        mixed = [{"born": k * S.BLOCK_S, "ret": 0.3 if k % 2 else -0.3, "reason": "t"} for k in range(120)]
+        self.assertEqual(S.verdict_of(S.summarize(mixed)), "no_edge_shown")
+        model = S.Logit(names=("age",)).fit([{"age": 1.0}, {"age": 2.0}], [0.0, 1.0]).to_dict()
+        model.update(threshold=0.0, trained_until=0)
+        self.assertEqual(S.forward_test(self.db, model)["verdict"], "pending")
+
+    def test_price_action_features(self):
+        from launchguard.research import study as S
+        # launch block, a run up, a shallow pullback, then a new push above the bounce
+        steps = [(0, 9, True, 10**9), (2, 2, True, 2 * 10**9), (4, 3, True, 3 * 10**9), (6, 4, False, 10**9),
+                 (8, 5, True, 4 * 10**8), (10, 4, False, 2 * 10**8), (12, 6, True, 5 * 10**8)]
+        evs = _tape(self.db, b"p" * 32, 2000, steps)
+        rows = [dict(e, slot=100 + 3 * n) for n, e in enumerate(evs)]
+        f = S.price_action(rows, 6, 15)
+        self.assertGreater(f["pole"], 0.2)
+        self.assertTrue(0 < f["pullback_frac"] < 0.5)
+        self.assertEqual(f["above_flag_high"], 1)
+        self.assertEqual(f["secs_since_peak"], 11)
+        self.assertEqual(f, S.price_action(rows + [dict(rows[-1], ts=rows[-1]["ts"] + 5, vsol=10**12)], 6, 15))
+
     def test_features_use_only_the_past(self):
         from launchguard.research import study as S
         evs = _tape(self.db, b"a" * 32, 2000, [(0, 9, True, 2 * 10**9), (0, 2, True, 10**9), (20, 3, True, 10**9),
