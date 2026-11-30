@@ -307,4 +307,18 @@ def run_study(db, cfg: SimConfig | None = None) -> dict:
     report["verdict"] = "edge_supported" if edge else "no_edge_shown"
     report["model"] = model.to_dict()
     report["model"]["threshold"] = thr
+    report["model"]["trained_until"] = max(r["born"] for r in rows)
     return report
+
+
+def forward_test(db, model_dict: dict, cfg: SimConfig | None = None) -> dict:
+    """Frozen model and threshold on tokens born after everything the study saw."""
+    model = Logit.from_dict(model_dict)
+    rows = [r for r in build_dataset(db, cfg) if r["born"] > model_dict["trained_until"]]
+    taken = policy(rows, lambda r: model.prob(r["x"]), model_dict["threshold"])
+    out = {"tokens_seen": len({r["mint"] for r in rows}), "baseline": summarize(policy(rows, lambda r: 1.0, 0)),
+           "model": summarize(taken)}
+    m = out["model"]
+    out["verdict"] = ("edge_supported" if m.get("n", 0) >= MIN_TEST_TRADES and m["ci95"][0] > 0
+                      else "insufficient_data" if m.get("n", 0) < MIN_TEST_TRADES else "no_edge_shown")
+    return out

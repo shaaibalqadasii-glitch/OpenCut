@@ -155,6 +155,17 @@ def cmd_study(a):
     print("saved:", out)
 
 
+def cmd_forward(a):
+    import os
+    from .research import study, tape
+    path = os.path.join(os.path.dirname(a.db or tape.default_path()), a.model)
+    with open(path) as fh:
+        rep = json.load(fh)
+    if "model" not in rep:
+        sys.exit("no frozen model in " + path)
+    _print(study.forward_test(tape.connect(a.db), rep["model"]))
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="launchguard", description="Solana launch radar, holder-risk scoring and paper trading")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -186,6 +197,8 @@ def main(argv=None):
     s = sub.add_parser("tape-stats"); s.add_argument("--db"); s.set_defaults(f=cmd_tape_stats)
     s = sub.add_parser("study", help="features + simulated trades + out-of-sample test on the tape")
     s.add_argument("--db"); s.set_defaults(f=cmd_study)
+    s = sub.add_parser("forward", help="frozen model on tape recorded after the study (true out-of-sample)")
+    s.add_argument("--db"); s.add_argument("--model", default="study_report.json"); s.set_defaults(f=cmd_forward)
     a = p.parse_args(argv)
     a.f(a)
 
