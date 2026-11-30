@@ -23,6 +23,7 @@ def _snap(p: dict) -> TokenSnapshot:
         volume_m5_usd=float(vol.get("m5") or 0), volume_h1_usd=float(vol.get("h1") or 0),
         buys_m5=(tx.get("m5") or {}).get("buys", 0), sells_m5=(tx.get("m5") or {}).get("sells", 0),
         buys_h1=(tx.get("h1") or {}).get("buys", 0), sells_h1=(tx.get("h1") or {}).get("sells", 0),
+        trades_h24=(tx.get("h24") or {}).get("buys", 0) + (tx.get("h24") or {}).get("sells", 0),
         change_m5_pct=float(chg.get("m5") or 0), change_h1_pct=float(chg.get("h1") or 0),
         created_at=created / 1000 if created else None, ts=time.time(), url=p.get("url", ""))
 

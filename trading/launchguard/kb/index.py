@@ -65,7 +65,8 @@ def build(cards_dir: str = CARDS_DIR, db_path: str = DEFAULT_DB) -> dict:
     db.executescript(SCHEMA)
     cards, books = [], {}
     for path in sorted(glob.glob(os.path.join(cards_dir, "*.json"))):
-        doc = json.load(open(path, encoding="utf-8"))
+        with open(path, encoding="utf-8") as fh:
+            doc = json.load(fh)
         b = doc["book"]
         books.setdefault(b["id"], {"title": b["title"], "author": b.get("author", ""), "n": 0})
         for c in doc["cards"]:
@@ -152,7 +153,8 @@ def ingest_pages(book_id: str, text_path: str, db_path: str = DEFAULT_DB) -> int
     db = sqlite3.connect(db_path)
     db.execute("DELETE FROM pages WHERE book=?", (book_id,))
     db.execute("DELETE FROM pages_fts WHERE book=?", (book_id,))
-    pages = open(text_path, encoding="utf-8", errors="replace").read().split("\f")
+    with open(text_path, encoding="utf-8", errors="replace") as fh:
+        pages = fh.read().split("\f")
     for i, t in enumerate(pages, 1):
         if t.strip():
             db.execute("INSERT INTO pages VALUES(?,?,?)", (book_id, i, t))

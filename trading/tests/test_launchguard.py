@@ -112,6 +112,25 @@ class PipelineTests(unittest.TestCase):
         self.assertFalse(r.passed)
         self.assertTrue(any(f.startswith("low_coverage") for f in r.flags))
 
+    def test_unobserved_holders_do_not_score_as_safe(self):
+        b = fixtures.organic_launch()
+        d = b.data()
+        d.txs, d.history_complete = d.txs[-5:], False      # 5 of ~170 txs, launch not seen
+        r = pipeline.score_token(b.snapshot(), d)
+        self.assertLess(r.score, 60)
+        self.assertTrue(all(v < 60 for v in r.dimensions.values()), r.dimensions)
+
+    def test_entry_filter_blocks_chasing_and_falling(self):
+        s = fixtures.organic_launch().snapshot()
+        s.change_h1_pct, s.change_m5_pct = 80.0, 4.0
+        self.assertEqual(pipeline.entry_ok(s), [])
+        s.change_m5_pct = 45.0
+        self.assertTrue(pipeline.entry_ok(s)[0].startswith("chasing"))
+        s.change_m5_pct = -20.0
+        self.assertTrue(pipeline.entry_ok(s)[0].startswith("falling"))
+        s.change_m5_pct, s.sells_m5 = 2.0, 99
+        self.assertEqual(pipeline.entry_ok(s), ["sellers_dominate_5m"])
+
     def test_exact_top_balances_restore_holder_coverage(self):
         b = fixtures.organic_launch()
         d = b.data()

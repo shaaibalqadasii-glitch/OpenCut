@@ -37,6 +37,8 @@ class Analysis:
     dev: DevProfile
     coverage: float
     funders: dict
+    holders_known: float = 1.0   # how much of the current holder picture was observed
+    launch_seen: float = 1.0     # 1 if the launch window (first txs) was observed
 
     def ranked(self, n: int = 20) -> list:
         return sorted(self.holders.values(), key=lambda h: -h.balance)[:n]
@@ -104,4 +106,4 @@ def analyze(data: ChainData) -> Analysis:
     return Analysis(mint=data.mint, supply=supply, holders=holders, moves=moves, pools=pools,
                     first_buyers=first_buyers, launch_slot=launch_slot, launch_slot_pct=launch_pct,
                     bundle_pct=launch_pct - dev_launch, dev=dev, coverage=coverage,
-                    funders=dict(data.funders))
+                    funders=dict(data.funders), holders_known=holders_known, launch_seen=launch_seen)

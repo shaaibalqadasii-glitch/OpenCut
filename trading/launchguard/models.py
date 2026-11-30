@@ -24,6 +24,7 @@ class TokenSnapshot:
     sells_m5: int = 0
     buys_h1: int = 0
     sells_h1: int = 0
+    trades_h24: int = 0
     change_m5_pct: float = 0.0
     change_h1_pct: float = 0.0
     created_at: Optional[float] = None  # unix seconds

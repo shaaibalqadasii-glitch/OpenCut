@@ -5,6 +5,9 @@ description = "Solana launch radar, on-chain holder-risk scoring, paper trading 
 requires-python = ">=3.10"
 dependencies = []
 
+[project.optional-dependencies]
+stream = ["websockets"]
+
 [project.scripts]
 launchguard = "launchguard.cli:main"
 

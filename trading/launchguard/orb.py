@@ -85,6 +85,12 @@ def score(s: TokenSnapshot, a: Analysis, clusters: list, cfg: OrbConfig = OrbCon
         d5 = 40.0
         flags.append("first_buyers_unobserved")
 
+    # Unobserved is not the same as safe: pull each dimension toward a neutral 50
+    # in proportion to how much of its evidence was actually seen.
+    def known(v, conf):
+        return conf * v + (1.0 - conf) * 50.0
+    d1, d2, d3 = known(d1, a.holders_known), known(d2, a.holders_known), known(d3, a.holders_known)
+    d4, d5 = known(d4, a.launch_seen), known(d5, a.launch_seen)
     dims = {"concentration": d1, "clusters": d2, "sell_impact": d3, "developer": d4, "early_buyers": d5}
     dims = {k: round(max(0.0, min(100.0, v)), 1) for k, v in dims.items()}
     total = sum(dims[k] * w for k, w in WEIGHTS.items())

@@ -68,20 +68,35 @@ def cmd_paper_run(a):
     db = store.connect(a.db)
     acct = PaperAccount(db)
     kb = KnowledgeBase()
+    stream = None
+    if not a.no_stream:
+        from .connectors.pumpportal import NewTokenStream
+        stream = NewTokenStream()
+        if not stream.start():
+            print("[radar] websockets not installed: new-token stream off (pip install websockets)", flush=True)
+            stream = None
     end = time.time() + a.minutes * 60
     n = 0
     while True:
         n += 1
         try:
-            st = pipeline.cycle(db, acct, max_scans=a.max_scans, tx_budget=a.tx_budget, kb=kb,
+            st = pipeline.cycle(db, acct, max_scans=a.max_scans, tx_budget=a.tx_budget, kb=kb, stream=stream,
                                 allow_provisional=a.allow_provisional)
-            print(f"[cycle {n}] discovered={st['discovered']} new={st['new']} gated_out={st['gated_out']} scanned={st['scanned']} "
-                  f"passed={st['passed']} provisional={st.get('provisional', 0)} opened={st['opened']} events={st['events']} equity=${st['equity']:,.2f}", flush=True)
+            print(f"[cycle {n}] stream={st.get('stream_tracked', '-')} discovered={st['discovered']} new={st['new']} gated_out={st['gated_out']} scanned={st['scanned']} "
+                  f"too_busy={st.get('too_busy', 0)} passed={st['passed']} provisional={st.get('provisional', 0)} opened={st['opened']} events={st['events']} equity=${st['equity']:,.2f}", flush=True)
         except Exception as e:
             print(f"[cycle {n}] error: {type(e).__name__}: {e}", flush=True)
         if time.time() + a.interval > end:
             break
-        time.sleep(a.interval)
+        wake = time.time() + a.interval
+        while time.time() < wake:           # open positions are checked every few seconds
+            time.sleep(min(a.position_interval, max(0.5, wake - time.time())))
+            try:
+                ev = pipeline.sync_positions(acct)
+            except Exception as e:
+                ev = [f"sync error: {e}"]
+            if ev:
+                print(f"[sync] {ev} equity=${acct.equity():,.2f}", flush=True)
     _print(acct.summary())
 
 
@@ -134,6 +149,8 @@ def main(argv=None):
     s = sub.add_parser("paper-run", help="run the live loop against the paper account")
     s.add_argument("--minutes", type=float, default=10); s.add_argument("--interval", type=float, default=60)
     s.add_argument("--max-scans", type=int, default=1); s.add_argument("--tx-budget", type=int, default=120)
+    s.add_argument("--no-stream", action="store_true", help="do not use the live new-token stream")
+    s.add_argument("--position-interval", type=float, default=12, help="seconds between checks of open positions")
     s.add_argument("--allow-provisional", action="store_true",
                    help="paper-only: also open on good scores whose holder coverage is incomplete")
     s.add_argument("--db"); s.set_defaults(f=cmd_paper_run)
