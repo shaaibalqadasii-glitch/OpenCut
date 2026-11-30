@@ -130,6 +130,8 @@ class PipelineTests(unittest.TestCase):
         self.assertTrue(pipeline.entry_ok(s)[0].startswith("falling"))
         s.change_m5_pct, s.sells_m5 = 2.0, 99
         self.assertEqual(pipeline.entry_ok(s), ["sellers_dominate_5m"])
+        s.buys_m5, s.sells_m5 = 0, 0
+        self.assertEqual(pipeline.entry_ok(s), ["no_recent_buying"])
 
     def test_exact_top_balances_restore_holder_coverage(self):
         b = fixtures.organic_launch()
@@ -173,8 +175,8 @@ class PaperTests(unittest.TestCase):
 
     def test_position_size_risks_one_percent(self):
         f = self.acct.open(self.snap, 90)
-        # 1% risk / (30% stop + 2 x 1.25% fees)
-        self.assertAlmostEqual(f["usd"], 10_000 * 0.01 / 0.325, delta=0.5)
+        # 1% risk / (30% stop + 2 x 1.25% fees + 3% expected slippage)
+        self.assertAlmostEqual(f["usd"], 10_000 * 0.01 / 0.355, delta=0.5)
         self.assertIsNone(self.acct.open(self.snap, 90))  # no doubling up
 
     def test_stop_loss_costs_about_one_r(self):
@@ -182,7 +184,7 @@ class PaperTests(unittest.TestCase):
         ev = self.acct.sync(self._at(0.65))
         self.assertEqual(ev[0]["event"], "stop")
         loss = 10_000 - self.acct.equity()
-        self.assertTrue(95 < loss < 125, loss)   # ~1R + slippage/fees + gap through stop
+        self.assertTrue(85 < loss < 115, loss)   # ~1R + slippage/fees + gap through stop
         self.assertEqual(self.acct.positions(), [])
 
     def test_partial_then_breakeven_then_trail(self):
@@ -198,7 +200,7 @@ class PaperTests(unittest.TestCase):
         self.assertGreater(self.acct.equity(), 10_000)
         s = self.acct.summary()
         self.assertEqual(s["open_positions"], 0)
-        self.assertEqual(s["win_rate"], 1.0)
+        self.assertEqual((s["closed_trades"], s["win_rate"]), (1, 1.0))   # two sell legs, one trade
 
     def test_time_stop_closes_trades_stuck_below_the_partial_target(self):
         self.acct.open(self.snap, 90)

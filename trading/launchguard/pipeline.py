@@ -22,7 +22,9 @@ def entry_ok(s: TokenSnapshot) -> list:
         r.append(f"chasing:+{s.change_m5_pct:.0f}%/5m")
     if s.change_m5_pct < -12:
         r.append(f"falling:{s.change_m5_pct:.0f}%/5m")
-    if s.sells_m5 > s.buys_m5:
+    if s.buys_m5 < 5:
+        r.append("no_recent_buying")
+    elif s.sells_m5 > s.buys_m5:
         r.append("sellers_dominate_5m")
     if s.change_h1_pct <= 0:
         r.append("no_uptrend_1h")
@@ -59,6 +61,7 @@ def fetch_chain(mint: str, tx_budget: int = 120, funder_budget: int = 8, log=lam
     # funding sources of the biggest holders (for clustering)
     a = scanner.analyze(data)
     for h in a.ranked(funder_budget):
+        tick()
         try:
             data.funders[h.wallet] = funder_of(h.wallet)
         except ConnectorError as e:
@@ -96,7 +99,7 @@ def scan_mint(mint: str, tx_budget: int = 120, kb=None, log=print) -> ScoreRepor
     return score_token(snap, fetch_chain(mint, tx_budget, log=log), kb=kb)
 
 
-WATCH_MINUTES = 30.0
+WATCH_MINUTES = 10.0   # a holder scan older than this is stale: do not enter on it
 
 
 def sync_positions(account) -> list:

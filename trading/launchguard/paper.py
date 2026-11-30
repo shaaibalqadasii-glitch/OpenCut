@@ -25,7 +25,8 @@ class PaperConfig:
     trail: float = 0.35              # trailing stop from peak after the partial
     max_position_frac: float = 0.05  # never more than 5% of equity in one token
     max_pool_frac: float = 0.02      # never more than 2% of pool reserves
-    max_open: int = 5
+    max_open: int = 3               # 3 x 1% keeps total open risk under a 4-5% cap
+    slippage_est: float = 0.03       # expected round-trip slippage, counted as part of the risk
     time_stop_min: float = 90.0
     fee: float = 0.0125              # venue + priority fee per side
     daily_loss_limit: float = 0.03   # stop opening trades after -3% on the day
@@ -76,8 +77,8 @@ class PaperAccount:
         if self.day_pnl_frac() <= -c.daily_loss_limit:
             return None
         eq = self.equity()
-        # the loss at the stop includes fees on both sides, so size on stop distance + costs
-        usd = min(eq * c.risk_per_trade / (c.stop_loss + 2 * c.fee), eq * c.max_position_frac, self.account()["cash"] * 0.95)
+        # the loss at the stop includes fees on both sides, so size on stop distance + fees + expected slippage
+        usd = min(eq * c.risk_per_trade / (c.stop_loss + 2 * c.fee + c.slippage_est), eq * c.max_position_frac, self.account()["cash"] * 0.95)
         reserves, _ = reserves_for(s)
         if reserves > 0:
             usd = min(usd, c.max_pool_frac * reserves * s.price_usd)
@@ -142,12 +143,15 @@ class PaperAccount:
 
     def summary(self) -> dict:
         a, pos = self.account(), self.positions()
-        sells = [dict(r) for r in self.db.execute("SELECT pnl FROM trades WHERE side='sell'")]
+        # a trade = all sell legs of one token that is no longer held
+        open_mints = {p["mint"] for p in pos}
+        sells = [dict(r) for r in self.db.execute("SELECT mint, sum(pnl) AS pnl FROM trades WHERE side='sell' GROUP BY mint")
+                 if r["mint"] not in open_mints]
         wins = [t for t in sells if t["pnl"] > 0]
         eq = self.equity()
         return {"start_cash": a["start_cash"], "cash": round(a["cash"], 2), "equity": round(eq, 2),
                 "return_pct": round(100 * (eq / a["start_cash"] - 1), 3), "realized": round(a["realized"], 2),
-                "fees": round(a["fees"], 2), "open_positions": len(pos), "closed_legs": len(sells),
+                "fees": round(a["fees"], 2), "open_positions": len(pos), "closed_trades": len(sells),
                 "win_rate": round(len(wins) / len(sells), 3) if sells else None,
                 "positions": [{"symbol": p["symbol"], "qty": round(p["qty"], 2), "entry": p["entry_price"],
                                "last": p["last_price"], "pnl_pct": round(100 * (p["last_price"] / p["entry_price"] - 1), 2),
