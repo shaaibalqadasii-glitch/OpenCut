@@ -133,6 +133,28 @@ def cmd_paper_status(a):
     _print(t_paper({}))
 
 
+def cmd_tape_collect(a):
+    from .research import tape
+    _print(tape.collect(a.minutes, a.db, feeds=a.feeds))
+
+
+def cmd_tape_stats(a):
+    from .research import tape
+    _print(tape.stats(tape.connect(a.db)))
+
+
+def cmd_study(a):
+    import os
+    from .research import study, tape
+    rep = study.run_study(tape.connect(a.db))
+    out = os.path.join(os.path.dirname(a.db or tape.default_path()), "study_report.json")
+    with open(out, "w") as fh:
+        json.dump(rep, fh, indent=2)
+    rep.pop("model", None)
+    _print(rep)
+    print("saved:", out)
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="launchguard", description="Solana launch radar, holder-risk scoring and paper trading")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -158,6 +180,12 @@ def main(argv=None):
     s.add_argument("-n", type=int, default=3); s.add_argument("--minutes", type=float, default=5)
     s.add_argument("--interval", type=float, default=30); s.add_argument("--db"); s.set_defaults(f=cmd_paper_drill)
     sub.add_parser("paper-status").set_defaults(f=cmd_paper_status)
+    s = sub.add_parser("tape-collect", help="record every pump.fun curve trade (live, public WebSocket)")
+    s.add_argument("--minutes", type=float, default=60); s.add_argument("--feeds", type=int, default=2)
+    s.add_argument("--db"); s.set_defaults(f=cmd_tape_collect)
+    s = sub.add_parser("tape-stats"); s.add_argument("--db"); s.set_defaults(f=cmd_tape_stats)
+    s = sub.add_parser("study", help="features + simulated trades + out-of-sample test on the tape")
+    s.add_argument("--db"); s.set_defaults(f=cmd_study)
     a = p.parse_args(argv)
     a.f(a)
 

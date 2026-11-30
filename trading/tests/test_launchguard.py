@@ -277,5 +277,116 @@ class McpTests(unittest.TestCase):
         self.assertIn("error", bad)
 
 
+def _tape(db, mint, born, steps, creator=b"c" * 32, slot0=100):
+    """steps: (dt, user_byte, is_buy, sol_lamports). Writes a chained token to the tape."""
+    from launchguard.research import tape as T
+    vsol, vtok, evs = T.INITIAL_VSOL, T.INITIAL_VTOK, []
+    k = vsol * vtok
+    for n, (dt, u, is_buy, sol) in enumerate(steps):
+        new_vsol = vsol + sol if is_buy else vsol - sol
+        new_vtok = k // new_vsol
+        tok = abs(vtok - new_vtok)
+        vsol, vtok = new_vsol, new_vtok
+        raw = T.encode_trade(mint, bytes([u]) * 32, creator, is_buy, sol, tok, born + dt, vsol, vtok)
+        ev = T.decode_trade(raw)
+        T.store(db, 1, slot0 + (0 if dt == 0 else n + dt * 2), [ev])
+        evs.append(ev)
+    db.commit()
+    return evs
+
+
+class ResearchTests(unittest.TestCase):
+    def setUp(self):
+        from launchguard.research import tape as T
+        self.T = T
+        self.dir = tempfile.mkdtemp()
+        self.db = T.connect(os.path.join(self.dir, "tape.db"))
+        self.addCleanup(self.db.close)
+        self.db.execute("INSERT INTO sessions(id,start,end) VALUES(1,?,?)", (1000.0, 9000.0))
+
+    def test_event_roundtrip_and_rejects(self):
+        T = self.T
+        raw = T.encode_trade(b"m" * 32, b"u" * 32, b"c" * 32, True, 5, 7, 1234, 31 * 10**9, 10**15)
+        ev = T.decode_trade(raw)
+        self.assertEqual((ev["sol"], ev["tok"], ev["is_buy"], ev["ts"], ev["fee_bps"]), (5, 7, 1, 1234, 125))
+        self.assertEqual((ev["mint"], ev["user"], ev["creator"]), (b"m" * 32, b"u" * 32, b"c" * 32))
+        self.assertIsNone(T.decode_trade(b"x" * 300))
+        self.assertIsNone(T.decode_trade(T.encode_trade(b"m" * 32, b"u" * 32, b"c" * 32, True, 0, 7, 1, 0, 10**15)))
+
+    def test_chain_reorders_and_flags_holes(self):
+        T = self.T
+        evs = _tape(self.db, b"a" * 32, 2000, [(0, 1, True, 10**9), (1, 2, True, 10**9), (1, 3, False, 5 * 10**8)])
+        rows = [dict(e, slot=5) for e in evs]
+        ordered, ok = T.chain([rows[0], rows[2], rows[1]])
+        self.assertTrue(ok)
+        self.assertEqual([r["user"][0] for r in ordered], [1, 2, 3])
+        _, ok = T.chain([rows[0], rows[2]])
+        self.assertFalse(ok)
+        self.assertTrue(T.born_in_view(rows[0]))
+        self.assertFalse(T.born_in_view(rows[1]))
+
+    def test_gaps_and_token_loading(self):
+        T = self.T
+        self.db.execute("INSERT INTO sessions(id,start,end) VALUES(2,?,?)", (9500.0, 9900.0))
+        g = T.gaps(self.db)
+        self.assertEqual(g[1], (9000.0, 9500.0))
+        _tape(self.db, b"a" * 32, 2000, [(0, 1, True, 10**9), (3, 2, True, 10**9)])
+        # token first seen mid-life: reserves do not start at the initial curve
+        raw = T.encode_trade(b"b" * 32, b"u" * 32, b"c" * 32, True, 10**9, 10**12, 2000, 50 * 10**9, 6 * 10**14)
+        T.store(self.db, 1, 1, [T.decode_trade(raw)])
+        self.assertEqual([m for m, _ in T.load_tokens(self.db)], [b"a" * 32])
+
+    def test_simulation_costs_and_exits(self):
+        from launchguard.research import study as S
+        cfg = S.SimConfig()
+        flat = [(0, 1, True, 10**9), (10, 2, True, 10**9), (40, 3, True, 10**7), (60, 4, True, 10**7), (90, 5, True, 10**7)]
+        evs = _tape(self.db, b"a" * 32, 2000, flat)
+        r = S.simulate(evs, 2, cfg)
+        self.assertEqual(r["reason"], "silence")
+        self.assertTrue(-0.05 < r["ret"] < -0.02)          # round trip: two fees, impact, tx cost
+        pump = flat[:3] + [(50, 6, True, 12 * 10**9), (55, 7, True, 10**9)]
+        r = S.simulate(_tape(self.db, b"b" * 32, 2000, pump), 2, cfg)
+        self.assertEqual(r["reason"], "target")
+        self.assertGreater(r["ret"], 0.5)
+        dump = [(0, 1, True, 20 * 10**9), (10, 2, True, 10**9), (40, 3, True, 10**7), (50, 1, False, 15 * 10**9), (52, 2, False, 10**9)]
+        r = S.simulate(_tape(self.db, b"d" * 32, 2000, dump), 2, cfg)
+        self.assertEqual(r["reason"], "stop")
+        self.assertLess(r["ret"], -0.25)                    # filled after the next sell, below the stop
+
+    def test_features_use_only_the_past(self):
+        from launchguard.research import study as S
+        evs = _tape(self.db, b"a" * 32, 2000, [(0, 9, True, 2 * 10**9), (0, 2, True, 10**9), (20, 3, True, 10**9),
+                                                (30, 9, False, 10**9), (200, 4, True, 30 * 10**9)], creator=bytes([9]) * 32)
+        rows = [dict(e, slot=s) for e, s in zip(evs, (100, 100, 140, 160, 500))]
+        f = S.features_at(rows, 3, creator_prior=2)
+        self.assertEqual((f["n_trades"], f["n_buyers"], f["dev_sold"], f["creator_prior"]), (4, 3, 1, 2))
+        self.assertAlmostEqual(f["slot0_pct"], (rows[0]["tok"] + rows[1]["tok"]) / self.T.TOTAL_SUPPLY)
+        self.assertEqual(f, S.features_at(rows[:4], 3, creator_prior=2))
+        self.assertGreater(f["dump_impact"], 0)
+
+    def test_split_policy_and_model(self):
+        import random
+        from launchguard.research import study as S
+        rng = random.Random(1)
+        rows = []
+        for n in range(400):
+            good = rng.random() < 0.3
+            x = {k: rng.random() for k in S.FEATURES}
+            x["n_buyers"] = rng.uniform(30, 60) if good else rng.uniform(1, 25)
+            ret = rng.gauss(0.3, 0.2) if good else rng.gauss(-0.15, 0.1)
+            for age in (45, 120):
+                rows.append({"mint": f"m{n}", "born": n, "age": age, "x": x, "ret": ret, "reason": "time", "hold_s": 1})
+        tr, va, te = S.split(rows)
+        self.assertFalse({r["mint"] for r in tr} & {r["mint"] for r in te})
+        self.assertLess(max(r["born"] for r in tr), min(r["born"] for r in va))
+        model = S.Logit().fit([r["x"] for r in tr], [1.0 if r["ret"] > 0 else 0.0 for r in tr])
+        taken = S.policy(te, lambda r: model.prob(r["x"]), 0.5)
+        self.assertEqual(len(taken), len({t["mint"] for t in taken}))      # one trade per token
+        s = S.summarize(taken)
+        self.assertGreater(s["ci95"][0], 0)
+        self.assertLess(S.summarize(S.policy(te, lambda r: 1, 0))["mean_ret"], s["mean_ret"])
+        self.assertEqual(S.Logit.from_dict(model.to_dict()).prob(te[0]["x"]), model.prob(te[0]["x"]))
+
+
 if __name__ == "__main__":
     unittest.main()
