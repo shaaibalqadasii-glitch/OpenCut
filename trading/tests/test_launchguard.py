@@ -334,6 +334,10 @@ class ResearchTests(unittest.TestCase):
         # token first seen mid-life: reserves do not start at the initial curve
         raw = T.encode_trade(b"b" * 32, b"u" * 32, b"c" * 32, True, 10**9, 10**12, 2000, 50 * 10**9, 6 * 10**14)
         T.store(self.db, 1, 1, [T.decode_trade(raw)])
+        # token whose virtual SOL reserve moves without a trade: not the classic curve
+        evs = _tape(self.db, b"d" * 32, 2000, [(0, 1, True, 10**9), (3, 2, True, 10**9)])
+        self.db.execute("UPDATE trades SET vsol = vsol + 5000000000 WHERE mint=? AND ts=2003", (b"d" * 32,))
+        self.assertTrue(T.classic_curve(evs))
         self.assertEqual([m for m, _ in T.load_tokens(self.db)], [b"a" * 32])
 
     def test_simulation_costs_and_exits(self):

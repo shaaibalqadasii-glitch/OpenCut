@@ -9,8 +9,10 @@ rate limit - the data the sampled-transaction scanner could not get.
 The public endpoint drops connections often, so several run staggered and
 their events are de-duplicated. Every connection's live span is recorded
 (`sessions`); `gaps` are the moments none was live. A token is only studied
-when it was seen from its first buy and its reserves chain without holes
-(see `chain`)."""
+when it was seen from its first buy, its reserves chain without holes
+(see `chain`) and it trades on the classic constant-product curve
+(see `classic_curve`). Tokens quoted in something other than SOL carry no
+SOL amounts in the event and are skipped at decode time."""
 from __future__ import annotations
 
 import asyncio
@@ -213,6 +215,17 @@ def chain(rows):
     return out, ok
 
 
+def classic_curve(rows) -> bool:
+    """True when vsol * vtok stays at the launch constant for every trade.
+
+    About half of new tokens fail this: their virtual SOL reserve is moved
+    between trades by something other than trades, so price changes with no
+    token flow. Their execution cannot be simulated from the tape; they are
+    left out rather than guessed at."""
+    k0 = INITIAL_VSOL * INITIAL_VTOK
+    return all(abs(r["vsol"] * r["vtok"] - k0) <= k0 * 1e-6 for r in rows)
+
+
 def born_in_view(first) -> bool:
     """True when the first trade we hold is the token's first buy off the initial curve."""
     return bool(first["is_buy"]) and abs(first["vsol"] - first["sol"] - INITIAL_VSOL) <= 2
@@ -228,7 +241,7 @@ def load_tokens(db, min_trades: int = 1):
         if len(batch) < min_trades:
             return None
         ordered, ok = chain(batch)
-        if not ok or not born_in_view(ordered[0]):
+        if not ok or not born_in_view(ordered[0]) or not classic_curve(ordered):
             return None
         return ordered[0]["mint"], ordered
 
