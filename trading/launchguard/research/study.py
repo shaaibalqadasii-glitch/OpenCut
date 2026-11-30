@@ -3,8 +3,10 @@ with exact curve execution, and an out-of-sample test.
 
 Protocol (fixed before looking at any data):
   * One token, at most one trade. Decision points are token ages
-    DECISION_AGES; a point exists only if the token traded in the last
-    ALIVE_S seconds and its tape is gap-free until the trade must be over.
+    DECISION_AGES (chosen from how long tokens stay active - 95% are
+    silent by two minutes - before any outcome was looked at); a point
+    exists only if the token traded in the last ALIVE_S seconds and its
+    tape is gap-free until the trade must be over.
   * Execution: buy STAKE lamports LATENCY_S after the decision at the curve
     state then, pay the event's fee and TX_COST per side, sell back into
     the curve with our own price impact. Exits: stop, target, time stop or
@@ -23,7 +25,7 @@ from dataclasses import dataclass, asdict
 
 from .tape import INITIAL_VTOK, TOTAL_SUPPLY, gaps, load_tokens
 
-DECISION_AGES = (45, 120, 300)
+DECISION_AGES = (15, 45, 120)
 ALIVE_S = 20
 FEATURES = ("age", "vsol", "n_trades", "n_buyers", "uniq_ratio", "sell_ratio", "flow30", "trades30", "ret30",
             "drawdown", "dev_pct", "dev_sold", "top1_pct", "top5_pct", "hhi", "slot0_pct", "dump_impact",
@@ -138,7 +140,7 @@ def simulate(trades, i: int, cfg: SimConfig):
 def build_dataset(db, cfg: SimConfig | None = None) -> list:
     """One row per (token, decision age): features, simulated outcome, birth time."""
     cfg = cfg or SimConfig()
-    holes = gaps(db)
+    holes = gaps(db, min_gap=5.0)    # a shorter hole that swallowed a trade breaks the token's chain anyway
     tape_end = holes[-1][0] if holes else 0.0
     tokens = sorted(load_tokens(db, min_trades=3), key=lambda x: x[1][0]["ts"])
     prior, rows = {}, []
