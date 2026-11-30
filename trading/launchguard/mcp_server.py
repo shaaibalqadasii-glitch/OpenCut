@@ -84,6 +84,23 @@ S = lambda **p: {"type": "object", "properties": p, "required": [k for k, v in p
 STR = lambda d, req=False: {"type": "string", "description": d, "req": req}
 INT = lambda d: {"type": "integer", "description": d, "req": False}
 
+def t_tape_stats(a):
+    from .research import tape
+    return tape.stats(tape.connect())
+
+
+def t_study_report(a):
+    import os
+    from .research import tape
+    path = os.path.join(os.path.dirname(tape.default_path()), "study_report.json")
+    if not os.path.exists(path):
+        return {"error": "no study yet; run `python3 -m launchguard study`"}
+    with open(path) as fh:
+        rep = json.load(fh)
+    rep.pop("model", None)
+    return rep
+
+
 TOOLS = {
     "kb_search": (t_kb_search, "Search the trading-books knowledge web (concept cards with rules). Accepts English or Arabic. Returns cards plus graph neighbours.",
                   S(query=STR("question or keywords", True), k=INT("max results"), book=STR("limit to a book id"), type=STR("concept|setup|rule|risk|psychology|metric|definition"), tag=STR("require a tag"))),
@@ -95,6 +112,8 @@ TOOLS = {
     "radar_latest": (t_radar, "Fresh Solana tokens from the radar with market data and SHIELD gate results.", S()),
     "paper_status": (t_paper, "Paper (demo) account: equity, open positions, recent simulated trades.", S()),
     "recent_reports": (t_reports, "Most recent ORB score reports.", S(k=INT("how many"))),
+    "tape_stats": (t_tape_stats, "Trade tape size: trades, tokens, hours recorded, stream gaps.", S()),
+    "study_report": (t_study_report, "Last saved tape study: sample, baseline, selected model, out-of-sample test with interval, verdict.", S()),
 }
 
 
