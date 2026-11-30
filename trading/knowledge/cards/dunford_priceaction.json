@@ -1,0 +1,1051 @@
+{
+ "book": {
+  "id": "dunford_priceaction",
+  "title": "Price Action Trading Course",
+  "author": "Dunford & Blackmore"
+ },
+ "cards": [
+  {
+   "id": "dunford_priceaction-001",
+   "title": "Higher-timeframe bias as a larger statistical sample",
+   "type": "concept",
+   "summary": "The authors treat a chart as a record of the crowd's opinion of value and argue that a candle covering more time summarises more participants, so its message is more trustworthy. They therefore trade almost only from daily candles, checking weekly and monthly for context, and accept fewer trades in exchange for cleaner signals and less screen time. Lower timeframes throw up the same patterns far more often but with rapidly falling quality and many whipsaws.",
+   "rules": [
+    "Make decisions on the daily chart; use 4-hour only occasionally and only when the daily agrees.",
+    "Expect false-signal frequency to rise sharply as timeframe shrinks.",
+    "A signal worth taking intraday will usually also show on the daily chart.",
+    "Set orders and walk away rather than watching ticks."
+   ],
+   "tags": [
+    "timeframe",
+    "daily-chart",
+    "price-action",
+    "whipsaw"
+   ],
+   "related": [
+    "Chart setup: 10/20 EMA",
+    "Patience and trade frequency"
+   ],
+   "chapter": "Introduction / Charts",
+   "pages": "2, 4-6, 28",
+   "launch_relevance": "Launch tokens only have minute-scale history, so every pattern here is in its least reliable regime; demand extra confluence and treat single-candle signals with lower weight."
+  },
+  {
+   "id": "dunford_priceaction-002",
+   "title": "Chart setup: 10/20 EMA",
+   "type": "rule",
+   "summary": "The only indicators used are two exponential moving averages on daily and higher charts: a 10-period fast line and a 20-period slow line. Charts below daily are left bare. Everything else is read from candles and horizontal levels.",
+   "rules": [
+    "Daily/weekly/monthly: plain candlesticks plus EMA(10) and EMA(20).",
+    "Below daily: plain candlesticks only, with daily levels carried down.",
+    "No oscillators or other overlays.",
+    "Build daily candles to end at the New York close (about 22:00 GMT): five true 24-hour bars per week, no Sunday stub; analyse on that feed even if executing elsewhere."
+   ],
+   "tags": [
+    "ema",
+    "moving-average",
+    "chart-setup",
+    "parameters",
+    "daily-chart",
+    "candlestick"
+   ],
+   "related": [
+    "EMAs as dynamic support and resistance",
+    "EMA spread as trend strength"
+   ],
+   "chapter": "Charts / Chart Setup",
+   "pages": "5-6",
+   "launch_relevance": "A 10/20 EMA pair on 1m-5m candles is a minimal trend reference for a new token; fix one consistent candle boundary so patterns are reproducible."
+  },
+  {
+   "id": "dunford_priceaction-003",
+   "title": "Marking significant support and resistance",
+   "type": "rule",
+   "summary": "Signals that form at meaningful levels succeed far more often than those in open space, so only the handful of levels price is currently reacting to are drawn. Levels come from daily charts, with weekly and monthly levels carrying extra weight; intraday levels are ignored. A level is a place where price turned cleanly or where candles piled up against it. Levels shift in relevance over time and must be refreshed, and drawing them is more craft than formula.",
+   "rules": [
+    "Zoom to roughly the last 1-2 months of daily candles and mark only levels price reacted to in that window.",
+    "Mark the nearest level above and below current price; skip distant ones.",
+    "Qualifying evidence: a clear bounce (turning point) or congestion resting on/under the level.",
+    "On lower timeframes still use daily levels.",
+    "If the chart is covered in lines, there are too many.",
+    "Periodically update levels as market interest changes."
+   ],
+   "tags": [
+    "support-resistance",
+    "levels",
+    "price-action",
+    "daily-chart"
+   ],
+   "related": [
+    "Support and resistance zones in ranges",
+    "Hot spots (confluence zones)",
+    "Consolidation: stand aside"
+   ],
+   "chapter": "Support & Resistance",
+   "pages": "7-9",
+   "launch_relevance": "For launches keep only a few levels: listing high/low, the first consolidation boundaries, and the most recent swing points."
+  },
+  {
+   "id": "dunford_priceaction-004",
+   "title": "Trend as swing structure",
+   "type": "definition",
+   "summary": "A trend is defined purely by swing sequence: rising lows and rising highs for an uptrend, falling highs and falling lows for a downtrend. The preferred place to join is the corrective swing: buy when a pullback forms a higher low, sell when a rally forms a lower high.",
+   "rules": [
+    "Uptrend: successive higher highs and higher lows. Downtrend: successive lower highs and lower lows.",
+    "Long entries: look for bullish signals at a forming higher low (pullback).",
+    "Short entries: look for bearish signals at a forming lower high."
+   ],
+   "tags": [
+    "trend",
+    "swing-structure",
+    "pullback",
+    "higher-low"
+   ],
+   "related": [
+    "EMAs as dynamic support and resistance"
+   ],
+   "chapter": "Trending Markets",
+   "pages": "10",
+   "launch_relevance": "Higher-high/higher-low structure on short candles is the simplest trend test for a new token, and the higher-low is the place to buy."
+  },
+  {
+   "id": "dunford_priceaction-005",
+   "title": "Support and resistance zones in ranges",
+   "type": "concept",
+   "summary": "A ranging market oscillates between two boundaries that behave as areas, not exact prices. Only the upper and lower boundaries are marked; internal levels are discarded. Buy signals are taken at the lower zone and sell signals at the upper zone until the range gives way.",
+   "rules": [
+    "Mark only the top and bottom zones of a range.",
+    "Take bullish signals at the support zone and bearish signals at the resistance zone.",
+    "Ignore signals in the middle of the range.",
+    "EMAs are not respected as support/resistance inside ranges."
+   ],
+   "tags": [
+    "range",
+    "support-resistance",
+    "zones"
+   ],
+   "related": [
+    "Range breakout and retest",
+    "Rejection candle (pin bar)"
+   ],
+   "chapter": "Ranging Markets",
+   "pages": "9, 11, 15, 19",
+   "launch_relevance": "Post-launch ranges can be traded edge to edge, but only at the boundaries."
+  },
+  {
+   "id": "dunford_priceaction-006",
+   "title": "Range breakout and retest",
+   "type": "setup",
+   "summary": "Ranges eventually break, and the exit tends to be violent. A trader who misses the break usually gets a second chance, because price commonly returns to test the broken boundary from the other side, and that retest area is a strong location for signals in the breakout direction.",
+   "rules": [
+    "Expect an explosive move when a range boundary finally gives way.",
+    "If not positioned, wait for a pullback to the broken range top (now support) or bottom (now resistance).",
+    "Enter only when a candle signal forms on that retest."
+   ],
+   "tags": [
+    "breakout",
+    "retest",
+    "range",
+    "support-resistance",
+    "polarity"
+   ],
+   "related": [
+    "Hot spots (confluence zones)",
+    "Consolidation breakouts",
+    "False breakouts"
+   ],
+   "chapter": "Ranging Markets",
+   "pages": "11",
+   "launch_relevance": "Buying the retest of a broken launch-range high, confirmed by a rejection candle, avoids chasing the breakout spike."
+  },
+  {
+   "id": "dunford_priceaction-007",
+   "title": "EMAs as dynamic support and resistance",
+   "type": "concept",
+   "summary": "In trends the 10 and 20 EMAs act as moving support or resistance: price keeps returning to them and often turns there. The authors describe them as magnets whose pull grows the further price strays. The 20 EMA is the stronger of the two and is where signals are sought. In ranges this behaviour disappears.",
+   "rules": [
+    "In an uptrend look for bullish signals when price pulls back to the EMA(10)-EMA(20) area, especially the 20.",
+    "In a downtrend look for bearish signals on rallies into the EMAs.",
+    "Do not rely on EMAs as support/resistance in ranging markets.",
+    "Weekly 10/20 EMAs are respected similarly and give context for the daily chart."
+   ],
+   "tags": [
+    "ema",
+    "moving-average",
+    "dynamic-support",
+    "trend",
+    "pullback"
+   ],
+   "related": [
+    "Overextension from the EMAs",
+    "EMA spread as trend strength",
+    "Market bias from the 20 EMA"
+   ],
+   "chapter": "Dynamic Support & Resistance",
+   "pages": "12-15",
+   "launch_relevance": "Dips to a fast/slow EMA band during a launch uptrend are the natural value zone for continuation entries."
+  },
+  {
+   "id": "dunford_priceaction-008",
+   "title": "EMA spread as trend strength",
+   "type": "metric",
+   "summary": "The gap between the fast and slow EMA is read as a strength gauge. A widening gap means the trend is gathering force; a narrowing gap suggests it is tiring, and the market may turn choppy, start ranging or be in a deep correction. Widening can also be seen building just before a trend launches.",
+   "rules": [
+    "EMA(10) - EMA(20) expanding in the trend direction = strengthening trend.",
+    "Spread contracting = weakening trend; expect chop, a range or a deep retracement.",
+    "Cross-check with price's position relative to the weekly 10/20 EMAs."
+   ],
+   "tags": [
+    "ema",
+    "trend-strength",
+    "momentum",
+    "moving-average"
+   ],
+   "related": [
+    "EMAs as dynamic support and resistance",
+    "Market bias from the 20 EMA"
+   ],
+   "chapter": "Dynamic Support & Resistance",
+   "pages": "13",
+   "launch_relevance": "Normalised EMA spread (fast minus slow over price) and its rate of change is a compact launch momentum feature."
+  },
+  {
+   "id": "dunford_priceaction-009",
+   "title": "Market bias from the 20 EMA",
+   "type": "rule",
+   "summary": "Directional bias is set by which side of the 20 EMA candles are closing on, together with the direction in which the 10 EMA is pulling away from the 20. When both point down only shorts are considered, and the reverse for longs.",
+   "rules": [
+    "Closes below EMA(20) and EMA(10) diverging below EMA(20): shorts only.",
+    "Closes above EMA(20) and EMA(10) diverging above EMA(20): longs only.",
+    "Trade only in the direction the EMAs point."
+   ],
+   "tags": [
+    "ema",
+    "bias",
+    "trend",
+    "filter"
+   ],
+   "related": [
+    "EMA spread as trend strength"
+   ],
+   "chapter": "Dynamic Support & Resistance",
+   "pages": "13, 15",
+   "launch_relevance": "Close-above-slow-EMA with fast EMA above slow is a simple long-only gate for launch entries."
+  },
+  {
+   "id": "dunford_priceaction-010",
+   "title": "Overextension from the EMAs",
+   "type": "rule",
+   "summary": "When price accelerates far from the EMAs, the chance of a snap back toward them is high. This has two consequences: do not open with-trend trades when price is stretched, since even a valid-looking signal there tends to fail; and, as an advanced tactic, a reversal signal at the stretched extreme can be traded back toward the EMAs. Unlike the dynamic support role, this applies in all market conditions.",
+   "rules": [
+    "No new with-trend entry when price is visibly far from the 10/20 EMAs; wait for the pullback.",
+    "A bullish rejection candle formed far above the EMAs is a poor long.",
+    "Advanced: at an extreme, an inside bar, indecision bar or opposing rejection candle can trigger a counter-move trade with the EMA area as the objective.",
+    "Applies in trends and ranges alike."
+   ],
+   "tags": [
+    "ema",
+    "overextension",
+    "mean-reversion",
+    "filter",
+    "risk"
+   ],
+   "related": [
+    "EMAs as dynamic support and resistance",
+    "Inside bar setup",
+    "Rejection candle (pin bar)"
+   ],
+   "chapter": "Dynamic Support & Resistance",
+   "pages": "12-15, 17, 20, 45, 49",
+   "launch_relevance": "Distance from the fast EMA (in ATR or percent) should penalise late entries on a vertical launch candle and can time partial exits."
+  },
+  {
+   "id": "dunford_priceaction-011",
+   "title": "Trend lines used sparingly",
+   "type": "rule",
+   "summary": "Trend lines are drawn only when one is major and obvious, typically on daily or weekly charts, and then serve to add weight to a signal that forms on them. A chart crowded with lines becomes unreadable and untradeable.",
+   "rules": [
+    "Plot only a clearly significant trend line; ignore minor ones.",
+    "Use it as a confluence factor for a candle signal, not as a signal itself."
+   ],
+   "tags": [
+    "trend-line",
+    "confluence",
+    "price-action"
+   ],
+   "related": [
+    "Hot spots (confluence zones)",
+    "Price squeeze pattern"
+   ],
+   "chapter": "Trend Lines",
+   "pages": "16",
+   "launch_relevance": "On launch charts a single obvious ascending support line can add confluence, but it should carry little weight alone."
+  },
+  {
+   "id": "dunford_priceaction-012",
+   "title": "Rejection candle (pin bar)",
+   "type": "setup",
+   "summary": "A rejection candle, also called a Pinocchio bar, hammer or shooting star, is one that pushed into an area, was turned back and closed leaving a long tail. A long lower tail is bullish, a long upper tail bearish. They are common, so location decides everything: they count only when the tail rejects a meaningful level, the EMAs in a trend, or a major trend line. The best ones appear in established trends rejecting the EMA zone, and several factors lining up raise the odds.",
+   "rules": [
+    "Bullish: long lower wick; bearish: long upper wick.",
+    "Valid only when rejecting strong support/resistance, the 10/20 EMA area in a trend, a range boundary, or a major trend line.",
+    "Take only signals aligned with the trend (lower-tail candles in uptrends, upper-tail in downtrends).",
+    "Ignore small-range rejection candles.",
+    "Reject signals formed when price is already extended away from the EMAs.",
+    "In ranges, use only those at the top or bottom of the range."
+   ],
+   "tags": [
+    "pin-bar",
+    "rejection-candle",
+    "candlestick",
+    "setup",
+    "support-resistance",
+    "ema"
+   ],
+   "related": [
+    "Rejection candle body rule",
+    "Two-bar reversal",
+    "Outside bar (engulfing)",
+    "Hot spots (confluence zones)"
+   ],
+   "chapter": "The Rejection Candle",
+   "pages": "17-20, 22",
+   "launch_relevance": "A long lower wick into a launch support level or EMA band, inside an uptrend, is a codable dip-buy trigger (wick-to-range ratio plus location)."
+  },
+  {
+   "id": "dunford_priceaction-013",
+   "title": "Rejection candle body rule",
+   "type": "rule",
+   "summary": "The body must not contradict the tail. The wick should be clearly longer than the body unless the candle closes in the direction of the rejection, in which case a thicker body is acceptable. A long lower tail with a strongly bearish body is not a bullish rejection; a long upper tail with a strongly bullish close is not a bearish one.",
+   "rules": [
+    "Bullish pin: long lower wick with a small bearish body, or any bullish body.",
+    "Bearish pin: long upper wick with a small bullish body, or any bearish body.",
+    "Disqualify if the body closes strongly against the direction of rejection.",
+    "Wick length must convincingly exceed body length when the close is against the rejection."
+   ],
+   "tags": [
+    "pin-bar",
+    "rejection-candle",
+    "candlestick",
+    "definition"
+   ],
+   "related": [
+    "Rejection candle (pin bar)"
+   ],
+   "chapter": "The Rejection Candle",
+   "pages": "21-22",
+   "launch_relevance": "Encode as: lower wick > body and close in the upper part of the range, to filter fake hammer candles on launch charts."
+  },
+  {
+   "id": "dunford_priceaction-014",
+   "title": "Two-bar reversal",
+   "type": "setup",
+   "summary": "The same rejection story told across two candles. The first bar drives into an area and closes there; the second opens and travels all the way back, closing near or beyond the first bar's open. Merged, the pair would form a rejection candle. Both bodies must be large with no long tails, and the pattern needs the same location and trend requirements.",
+   "rules": [
+    "Bar 1: large body into the level. Bar 2: large opposite body closing near or past bar 1's open.",
+    "No long wicks on either bar; small two-bar patterns are not signals.",
+    "Must reject a major level, EMA area or major trend line.",
+    "Trade with the trend; counter-trend versions fail.",
+    "Rejection candle, two-bar reversal and outside bar are the same event sliced differently in time; apply identical location, entry and stop rules to all three."
+   ],
+   "tags": [
+    "two-bar-reversal",
+    "candlestick",
+    "setup",
+    "reversal",
+    "price-action"
+   ],
+   "related": [
+    "Rejection candle (pin bar)",
+    "Outside bar (engulfing)"
+   ],
+   "chapter": "The 2 Bar Reversal / Comparing The 3 Rejection Setups",
+   "pages": "23-25, 29",
+   "launch_relevance": "Two consecutive large opposite candles at a launch support zone (dump then full recovery) signal rejection the same way a hammer does."
+  },
+  {
+   "id": "dunford_priceaction-015",
+   "title": "Outside bar (engulfing)",
+   "type": "setup",
+   "summary": "An outside bar's range exceeds the previous candle's on both sides. Typically it first continues the prior candle's direction, breaks that candle's extreme, then reverses hard, leaving a false break behind. A bullish version must close above the prior bar's open and a bearish version below it, without large tails. It qualifies as a signal only at marked areas.",
+   "rules": [
+    "Outside bar: high > prior high and low < prior low.",
+    "Bullish: close above the prior bar's open; bearish: close below the prior bar's open.",
+    "No large wicks protruding beyond the body.",
+    "Valid at major support/resistance, the EMAs, range tops/bottoms, swing highs/lows or significant trend lines, in the trend direction."
+   ],
+   "tags": [
+    "outside-bar",
+    "engulfing",
+    "candlestick",
+    "setup",
+    "false-break"
+   ],
+   "related": [
+    "Two-bar reversal",
+    "Rejection candle (pin bar)",
+    "False breakouts"
+   ],
+   "chapter": "The Outside Bar",
+   "pages": "26-28",
+   "launch_relevance": "A bullish engulfing candle that sweeps the prior low at a launch support level and closes strong is a stop-hunt-and-reverse entry signal."
+  },
+  {
+   "id": "dunford_priceaction-016",
+   "title": "Hot spots (confluence zones)",
+   "type": "concept",
+   "summary": "A hot spot is a chart area where two or more supporting factors coincide, making it a high-probability, low-risk place to act. The classic long case: in an uptrend price breaks resistance, becomes stretched, and then retraces to where the broken level (now potential support) meets the EMAs. The trader waits there for a bullish candle signal. Mirror logic applies to shorts in downtrends.",
+   "rules": [
+    "Require at least 2 aligned factors: horizontal level or swing point, EMA area, trend direction, optionally a trend line.",
+    "Long hot spot: uptrend + broken resistance retested as support + 10/20 EMAs in the same zone.",
+    "Short hot spot: downtrend + resistance/swing point coinciding with the EMAs.",
+    "Enter only after a qualifying candle signal prints inside the zone."
+   ],
+   "tags": [
+    "confluence",
+    "hot-spot",
+    "support-resistance",
+    "ema",
+    "breakout",
+    "retest"
+   ],
+   "related": [
+    "Range breakout and retest",
+    "Rejection candle (pin bar)",
+    "Marking significant support and resistance"
+   ],
+   "chapter": "The Hot Spots",
+   "pages": "29-31",
+   "launch_relevance": "Score launch entries higher when a breakout-retest level, the EMA band and uptrend structure coincide, then wait for a rejection candle."
+  },
+  {
+   "id": "dunford_priceaction-017",
+   "title": "Entry on break of signal high/low",
+   "type": "rule",
+   "summary": "The conservative entry is a stop order just beyond the signal's extreme in the trade direction. Being filled means momentum has already confirmed the signal. The cost is a worse price and, if paired with a full-setup stop, a wide risk distance.",
+   "rules": [
+    "Bullish setup: buy stop 1 pip above the setup high (plus spread).",
+    "Bearish setup: sell stop 1 pip below the setup low.",
+    "Use as the default 'safe' entry; mandatory when using a tightened retracement stop."
+   ],
+   "tags": [
+    "entry",
+    "breakout",
+    "orders",
+    "momentum",
+    "confirmation"
+   ],
+   "related": [
+    "Retracement entry at 50%",
+    "Stop beyond the setup extreme",
+    "Stop at a retracement level"
+   ],
+   "chapter": "Entry Methods",
+   "pages": "32-33",
+   "launch_relevance": "Buy-stop above the signal candle high is the launch-friendly entry because it only fills if momentum resumes."
+  },
+  {
+   "id": "dunford_priceaction-018",
+   "title": "Retracement entry at 50%",
+   "type": "rule",
+   "summary": "Price often retraces part of the signal candle before the move begins, so a limit order inside the signal's range gets a better price and a tighter stop distance. Candidate levels are the previous candle's high/low, the 50% point and the 61.8% Fibonacci level; the authors favour 50% because it is filled most consistently. The drawback is no momentum confirmation and the chance the trade leaves without a fill.",
+   "rules": [
+    "Place a limit order at 50% of the signal setup's range (alternatives: prior candle's extreme, 61.8%).",
+    "Pair with a stop beyond the setup's far extreme for the best reward:risk.",
+    "Accept that some trades will not retrace and will be missed.",
+    "Best of both: place the 50% limit and a break-of-extreme stop order together; cancel the unfilled one the moment the other triggers, and skip this if orders cannot be monitored."
+   ],
+   "tags": [
+    "entry",
+    "retracement",
+    "fibonacci",
+    "limit-order",
+    "risk-reward",
+    "oco",
+    "orders"
+   ],
+   "related": [
+    "Entry on break of signal high/low",
+    "Stop beyond the setup extreme"
+   ],
+   "chapter": "Entry Methods",
+   "pages": "33-34, 36",
+   "launch_relevance": "A limit at the midpoint of a launch rejection candle improves R but risks no fill on fast runners."
+  },
+  {
+   "id": "dunford_priceaction-019",
+   "title": "Mandatory stop loss",
+   "type": "risk",
+   "summary": "Every trade must carry a hard stop from the moment the order exists; the authors call this the one unbreakable rule. Mental stops and deferred stops are forbidden because an outage or similar event can cause more damage than anything else outside the trader's control. The stop belongs at a logical price whose breach proves the setup has failed, never at an arbitrary fixed distance.",
+   "rules": [
+    "Attach the stop in the order itself, or modify the order immediately after placement.",
+    "No mental stops.",
+    "Stop level = price at which the setup is invalidated, not a fixed pip count."
+   ],
+   "tags": [
+    "stop-loss",
+    "risk",
+    "discipline",
+    "orders"
+   ],
+   "related": [
+    "Stop beyond the setup extreme",
+    "Stop at a retracement level"
+   ],
+   "chapter": "Stop Loss Placement",
+   "pages": "35",
+   "launch_relevance": "Launch tokens can collapse in seconds; a pre-placed, structure-based exit is non-negotiable."
+  },
+  {
+   "id": "dunford_priceaction-020",
+   "title": "Stop beyond the setup extreme",
+   "type": "rule",
+   "summary": "The safest stop sits just past the far end of the signal: under the low of a bullish setup or over the high of a bearish one. If hit, the pattern has unambiguously failed. Combined with a retracement entry this gives a tight distance and strong reward:risk and is the authors' most-used pairing. Combined with a break entry it is the safest pairing of all but yields a wide stop that makes good reward:risk slow or hard to reach.",
+   "rules": [
+    "Bullish: stop 1 pip below the setup low. Bearish: stop 1 pip plus spread above the setup high.",
+    "Combo A (preferred): retracement entry + stop beyond setup extreme.",
+    "Combo B (safest): break-of-extreme entry + stop beyond the opposite extreme; expect a wide stop.",
+    "If Combo B's stop is too wide for the target, tighten using a retracement-level stop."
+   ],
+   "tags": [
+    "stop-loss",
+    "risk-reward",
+    "entry",
+    "pin-bar"
+   ],
+   "related": [
+    "Stop at a retracement level",
+    "Retracement entry at 50%",
+    "Entry on break of signal high/low"
+   ],
+   "chapter": "Stop Loss Placement",
+   "pages": "35-37, 40",
+   "launch_relevance": "On a launch signal candle with a huge range, the full-candle stop may be too wide; compute R first and switch stop method if needed."
+  },
+  {
+   "id": "dunford_priceaction-021",
+   "title": "Stop at a retracement level",
+   "type": "rule",
+   "summary": "When the full-setup stop is too wide, the stop can be pulled in to a retracement level inside the signal: the 50% point (preferred), the 61.8% level or the previous candle's extreme. This improves reward:risk but no longer covers the whole setup, so it must be paired with a momentum entry, which makes a deep retrace less likely, and is recommended only in trending markets.",
+   "rules": [
+    "Tightened stop options: 50% of signal range, 61.8%, or the prior candle's high/low.",
+    "Only use with a break-of-high/low entry.",
+    "Restrict to trending markets.",
+    "Tighter stop = higher stop-out risk and higher reward:risk; choose deliberately."
+   ],
+   "tags": [
+    "stop-loss",
+    "retracement",
+    "risk-reward",
+    "trend"
+   ],
+   "related": [
+    "Stop beyond the setup extreme",
+    "Inside bar 50% rule"
+   ],
+   "chapter": "Stop Loss Placement",
+   "pages": "38-40",
+   "launch_relevance": "With a momentum entry on a launch, a stop at the signal candle midpoint keeps risk small enough for 2-3R targets."
+  },
+  {
+   "id": "dunford_priceaction-022",
+   "title": "Consolidation: stand aside",
+   "type": "concept",
+   "summary": "Consolidation is a spell of indecision in which price churns without direction, on any timeframe and for any length of time. The authors attribute it to large participants swapping positions, producing noise. Their approach is not to trade inside it at all, since choppy conditions stop traders out, but to wait for the exit from it.",
+   "rules": [
+    "Do not trade while price is churning inside a consolidation.",
+    "Keep the market on watch for an obvious breakout.",
+    "If a chart is erratic with no clean levels or trend, move on; candle patterns alone are never a reason to enter."
+   ],
+   "tags": [
+    "consolidation",
+    "chop",
+    "filter",
+    "patience"
+   ],
+   "related": [
+    "Consolidation breakouts"
+   ],
+   "chapter": "Support & Resistance / Consolidation",
+   "pages": "9, 19, 41-42",
+   "launch_relevance": "Sitting out mid-range chop after a launch and alerting only on the boundary break avoids repeated stop-outs."
+  },
+  {
+   "id": "dunford_priceaction-023",
+   "title": "Consolidation breakouts",
+   "type": "setup",
+   "summary": "Breaks out of significant consolidations can be powerful and can start new trends. The working rule of thumb is that longer consolidations produce bigger breakouts, especially on higher timeframes. Patience for an obvious break is preferred over anticipating it.",
+   "rules": [
+    "Longer consolidation -> expect a more explosive breakout.",
+    "Wait for a clear break; do not pre-position on a guess.",
+    "Prioritise consolidations visible on daily/weekly charts."
+   ],
+   "tags": [
+    "breakout",
+    "consolidation",
+    "volatility",
+    "setup"
+   ],
+   "related": [
+    "Price squeeze pattern",
+    "Inside bar setup",
+    "False breakouts"
+   ],
+   "chapter": "Consolidation Breakouts",
+   "pages": "42",
+   "launch_relevance": "Duration of the base before a launch breakout can be a feature: longer, tighter bases imply stronger expansions."
+  },
+  {
+   "id": "dunford_priceaction-024",
+   "title": "Inside bar setup",
+   "type": "setup",
+   "summary": "An inside bar has both its high and low within the previous candle's range; a body inside but a wick outside does not qualify. It represents a day of consolidation and can precede strong breakouts. It works best as a continuation signal in a trend near the EMAs, can mark stalling at major levels, and occasionally serves as a reversal trigger when price is stretched from the EMAs. Only daily inside bars are traded.",
+   "rules": [
+    "Inside bar: high <= prior high and low >= prior low (entire range inside).",
+    "Standard trade: entry stop beyond the inside bar's high (long) or low (short) in the trend direction; stop on the opposite side of the inside bar.",
+    "The close direction, especially with a thick body and no tails, hints at breakout direction.",
+    "For a chain of inside bars use the first (largest) inside bar for entry and stop levels; longer chains break harder.",
+    "Be wary of breaks during the early Asian session; they are often false."
+   ],
+   "tags": [
+    "inside-bar",
+    "breakout",
+    "consolidation",
+    "setup",
+    "trend",
+    "candlestick"
+   ],
+   "related": [
+    "Inside bar 50% rule",
+    "Indecision bar (doji)",
+    "Consolidation breakouts",
+    "Overextension from the EMAs"
+   ],
+   "chapter": "The Inside Bar",
+   "pages": "43-47",
+   "launch_relevance": "Inside-candle compression after a launch impulse, broken in the trend direction, is a simple volatility-contraction breakout entry."
+  },
+  {
+   "id": "dunford_priceaction-025",
+   "title": "Inside bar 50% rule",
+   "type": "rule",
+   "summary": "Inside bars that do not retrace beyond the midpoint of their own range before breaking out perform best, particularly when the body fills most of the range. A dip exactly to the midpoint that then continues is even better. When the rule is respected the stop can be tightened to just beyond the midpoint, adding risk but improving reward. A breach of the midpoint lowers the odds without killing the setup.",
+   "rules": [
+    "Quality filter: before breakout, price stays on the breakout side of the inside bar's 50% level.",
+    "Optional tight stop: just under (long) or over (short) the 50% level when the rule held.",
+    "If price retraced past 50% first, use the full opposite-side stop or pass.",
+    "Best with a large body closing in the trend direction."
+   ],
+   "tags": [
+    "inside-bar",
+    "stop-loss",
+    "retracement",
+    "breakout",
+    "risk-reward"
+   ],
+   "related": [
+    "Inside bar setup",
+    "Stop at a retracement level",
+    "Indecision bar (doji)"
+   ],
+   "chapter": "The Inside Bar",
+   "pages": "46-47, 55",
+   "launch_relevance": "Shallow retracement (less than half the signal candle) before a breakout is a measurable strength filter for launch continuation entries."
+  },
+  {
+   "id": "dunford_priceaction-026",
+   "title": "Indecision bar (doji)",
+   "type": "setup",
+   "summary": "An indecision bar, also called a doji or spinning top, has a small body centred in its range with wicks on both ends and a close near the open. Unlike an inside bar it need not sit within the previous range. It is traded like an inside bar: breakout in the trend direction, near the EMAs or another marked area. The best examples barely retrace before triggering, which permits the midpoint stop.",
+   "rules": [
+    "Shape: small centred body, tails both sides, close near open.",
+    "Trade only when at the EMAs, support/resistance, a swing point or a strong trend line.",
+    "Entry: break of the bar's extreme in the trend direction.",
+    "Stop: opposite side of the bar, or the 50% level if price did not retrace past it before triggering.",
+    "If the full stop is too wide, wait for a following inside bar to offer a better entry and stop."
+   ],
+   "tags": [
+    "indecision-bar",
+    "doji",
+    "candlestick",
+    "breakout",
+    "setup"
+   ],
+   "related": [
+    "Inside bar setup",
+    "Inside bar 50% rule"
+   ],
+   "chapter": "The Indecision Bar",
+   "pages": "48-49",
+   "launch_relevance": "A doji at the EMA band in a launch uptrend, broken upward, is a low-risk continuation trigger with a midpoint stop."
+  },
+  {
+   "id": "dunford_priceaction-027",
+   "title": "Price squeeze pattern",
+   "type": "setup",
+   "summary": "A squeeze is an orderly consolidation formed by many candles: either a wedge/pennant between converging lines, or price compressed between a horizontal level and a trend line. Price is pressed into a point from which it must break one way or the other, and the direction cannot be assumed in advance.",
+   "rules": [
+    "Identify converging boundaries (two trend lines, or a level plus a trend line).",
+    "Do not enter early on an assumed direction.",
+    "Entry option 1: trade as price breaks the pattern. Entry option 2 (safer): wait for a candle to close outside the pattern.",
+    "Stop: far side of the breakout candle; or drop to the 4-hour chart and use the last swing low/high for a tighter stop.",
+    "A retracement entry into the breakout candle may be available."
+   ],
+   "tags": [
+    "squeeze",
+    "pennant",
+    "wedge",
+    "breakout",
+    "consolidation",
+    "trend-line"
+   ],
+   "related": [
+    "Breakout candle retrace entry",
+    "False breakouts",
+    "Consolidation breakouts"
+   ],
+   "chapter": "The Price Squeeze Pattern",
+   "pages": "50-52",
+   "launch_relevance": "Post-launch pennants and ascending triangles are common; requiring a candle close outside the pattern filters wick fakeouts."
+  },
+  {
+   "id": "dunford_priceaction-028",
+   "title": "Breakout candle retrace entry",
+   "type": "rule",
+   "summary": "After a candle closes outside a squeeze, the trader can wait for price to dip back into that candle's range, turn, and then enter as the breakout candle's extreme is exceeded. The low of the dip becomes the stop reference, giving a tighter stop. The 50% rule applies: a dip past the breakout candle's midpoint makes this entry inadvisable. If no acceptable entry appears, wait for a later inside bar or rejection candle in the new move.",
+   "rules": [
+    "Step 1: candle closes outside the pattern. Step 2: price retraces within that candle. Step 3: enter on break of the breakout candle's high (long) or low (short).",
+    "Stop: beyond the retracement low/high made before the trigger.",
+    "Skip if the retrace exceeds 50% of the breakout candle.",
+    "Never force the trade; another signal usually follows."
+   ],
+   "tags": [
+    "breakout",
+    "retracement",
+    "entry",
+    "stop-loss",
+    "squeeze"
+   ],
+   "related": [
+    "Price squeeze pattern",
+    "Inside bar 50% rule"
+   ],
+   "chapter": "The Price Squeeze Pattern",
+   "pages": "53",
+   "launch_relevance": "After a launch breakout candle, entering on the break of its high following a shallow dip gives a defined, tight stop under the dip low."
+  },
+  {
+   "id": "dunford_priceaction-029",
+   "title": "False breakouts",
+   "type": "concept",
+   "summary": "A false breakout is a move through a level that large participants do not back; they use it to enter the other way at better prices, trapping those who chased. It can occur at consolidation patterns, strong levels and range edges, and typically leaves a tail through the level plus a candle signal such as a rejection or indecision bar. A failed break is itself a trade signal because it reveals which way large money is positioned.",
+   "rules": [
+    "Avoidance: trade breaks in the trend direction and near the EMAs.",
+    "Do not buy into major resistance or sell into major support without strong reason.",
+    "For squeezes, wait for a candle close outside the pattern.",
+    "Trade the failure: when a break closes back inside and prints a rejection/indecision/inside bar, enter against the failed break using normal entry and stop rules.",
+    "Example: false break of support, then an inside bar respecting the 50% rule, traded on its upside break with the stop under its midpoint."
+   ],
+   "tags": [
+    "false-breakout",
+    "breakout",
+    "trap",
+    "rejection-candle",
+    "support-resistance"
+   ],
+   "related": [
+    "Outside bar (engulfing)",
+    "Price squeeze pattern",
+    "Range breakout and retest"
+   ],
+   "chapter": "False Breakouts",
+   "pages": "54-55",
+   "launch_relevance": "Wick-only breaks of the launch high that close back inside the range are a warning to exit longs and a common trap for breakout bots."
+  },
+  {
+   "id": "dunford_priceaction-030",
+   "title": "Risk-reward arithmetic",
+   "type": "metric",
+   "summary": "Profitability depends on the ratio of money risked to money targeted. Risking far more than the target means one loss wipes out many wins. At 1:1 a trader needs more winners than losers; at 1:2 the breakeven win rate falls to about one in three and at 1:3 to one in four, so being wrong on half the trades is still profitable. The authors set 1:2 as a floor and warn against greedy targets such as 1:10 that rarely fill.",
+   "rules": [
+    "Breakeven win rate = 1 / (1 + R), where R is reward per unit risk: 50% at 1:1, 33% at 1:2, 25% at 1:3.",
+    "Minimum planned reward:risk is 1:2; typical targets 1:2 to 1:4.",
+    "Avoid extreme targets (e.g. 1:10); most trades reverse first.",
+    "Example: 200 risk at 1:3 returns 600; risking 200 for a 50 target needs 4 wins per loss."
+   ],
+   "tags": [
+    "risk-reward",
+    "money-management",
+    "win-rate",
+    "target",
+    "expectancy"
+   ],
+   "related": [
+    "Split position with 1:1 scale-out",
+    "Lot size calculation",
+    "Patience and trade frequency"
+   ],
+   "chapter": "Money Management",
+   "pages": "56-57",
+   "launch_relevance": "Launch strategies with low hit rates only work if average winners are multiples of the fixed loss; track realised R per trade."
+  },
+  {
+   "id": "dunford_priceaction-031",
+   "title": "Split position with 1:1 scale-out",
+   "type": "rule",
+   "summary": "A conservative variant splits the intended risk across two identical orders with the same entry and stop. One takes profit at 1:1; the other keeps the original target. Once the first closes, its gain offsets the possible loss on the second, which becomes a free trade. Money is lost only if both are stopped before 1:1. The trade-off is lower total reward in exchange for less emotional strain.",
+   "rules": [
+    "Open two orders, each with half the planned risk, same entry and stop.",
+    "Order 1 target: 1R. Order 2 target: the full target (e.g. 3R).",
+    "After order 1 fills its target, worst case on the pair is breakeven.",
+    "Full-win result with a 3R target: 0.5R + 1.5R = 2R instead of 3R."
+   ],
+   "tags": [
+    "scale-out",
+    "money-management",
+    "risk-reward",
+    "free-trade",
+    "exit"
+   ],
+   "related": [
+    "Risk-reward arithmetic",
+    "Greed and fear"
+   ],
+   "chapter": "Money Management",
+   "pages": "58",
+   "launch_relevance": "Taking half off at 1R to de-risk the remainder is a standard way to hold a launch runner without stress."
+  },
+  {
+   "id": "dunford_priceaction-032",
+   "title": "Lot size calculation",
+   "type": "rule",
+   "summary": "Position size is derived from the money to be risked, the stop distance and the value of one point. For instruments quoted against the dollar the point value is 1 per lot, which simplifies the calculation to risk divided by stop distance in points.",
+   "rules": [
+    "Lot size = (money risked / stop distance in points) / point value.",
+    "For XXX/USD pairs and gold: lot size = money risked / stop distance in points; e.g. 200 / 400 points = 0.5 lots.",
+    "Use points, not pips, for the distance.",
+    "For other quote currencies look up the point value or use a position-size calculator."
+   ],
+   "tags": [
+    "position-sizing",
+    "money-management",
+    "stop-loss",
+    "risk"
+   ],
+   "related": [
+    "Risk per trade and total exposure limits",
+    "Risk-reward arithmetic"
+   ],
+   "chapter": "Calculating Lot Size",
+   "pages": "59",
+   "launch_relevance": "Token quantity = risk budget / (entry price - stop price); the same formula sizes launch positions."
+  },
+  {
+   "id": "dunford_priceaction-033",
+   "title": "Discipline over system",
+   "type": "psychology",
+   "summary": "Two equally skilled traders given the same rules can end with opposite results; the difference is whether they follow the rules. The authors blame the high failure rate among traders on emotional control, not on bad systems, and say that abandoning discipline turns trading into gambling. Typical losing behaviour includes improvising entries and exits, sizing by feel, mood swings with open profit and loss, screen-watching, revenge trades and never reviewing performance.",
+   "rules": [
+    "Follow entry, stop, exit and sizing rules identically on every trade.",
+    "Review performance regularly and plan improvements.",
+    "Warning signs: random stops/targets, risk chosen by feeling, losing sleep over open trades, constant screen-watching."
+   ],
+   "tags": [
+    "psychology",
+    "discipline",
+    "trading-plan",
+    "emotions"
+   ],
+   "related": [
+    "Counter-intuitive instincts",
+    "Written trading plan"
+   ],
+   "chapter": "Trading Psychology",
+   "pages": "60-61",
+   "launch_relevance": "Automating launch entries and exits removes the discretionary deviations that this chapter identifies as the main cause of failure."
+  },
+  {
+   "id": "dunford_priceaction-034",
+   "title": "Counter-intuitive instincts",
+   "type": "psychology",
+   "summary": "Natural instincts push traders toward the wrong action. A trade going negative triggers the urge to bail before the stop, often just before it turns; a winner pulling back triggers the urge to grab a small profit and forfeit the planned multiple; seeing several setups triggers the urge to take them all, which in correlated markets means one large combined loss. The remedy is to act on the plan, not the impulse.",
+   "rules": [
+    "Do not close a trade early because it is temporarily negative; let the stop decide.",
+    "Do not cut a winner short of its planned target on a pullback.",
+    "Among several correlated setups, take only the best one."
+   ],
+   "tags": [
+    "psychology",
+    "emotions",
+    "correlation",
+    "discipline",
+    "exit"
+   ],
+   "related": [
+    "Discipline over system",
+    "Greed and fear",
+    "Overtrading"
+   ],
+   "chapter": "Trading Psychology",
+   "pages": "61-62",
+   "launch_relevance": "Several simultaneous launches on one chain are highly correlated; cap concurrent positions and pick the strongest score."
+  },
+  {
+   "id": "dunford_priceaction-035",
+   "title": "Written trading plan",
+   "type": "rule",
+   "summary": "The solution offered for emotional interference is a plan fixed in advance and tailored to the trader's temperament, so that no decision is left to the moment. It specifies how to enter, where the stop goes, what reward:risk is targeted and how much is risked per trade and in total. Comfort matters: rules the trader can live with are less likely to be overridden. Breaking one's own rules is treated as the first sign of losing control.",
+   "rules": [
+    "Entry rule: choose one of retracement, break of high/low, or at market.",
+    "Stop rule: full-setup stop, day's high/low after breakout, or retracement level.",
+    "Target rule: fixed reward:risk between 1:2 (short holds) and 1:4 (longer holds).",
+    "Risk rule: fixed % per trade, maximum open trades, maximum total exposure.",
+    "Prove the plan on demo; if it cannot be followed there, do not trade real money."
+   ],
+   "tags": [
+    "trading-plan",
+    "discipline",
+    "psychology",
+    "money-management"
+   ],
+   "related": [
+    "Risk per trade and total exposure limits",
+    "Discipline over system"
+   ],
+   "chapter": "Trading Psychology",
+   "pages": "62-64, 68",
+   "launch_relevance": "A launch strategy should have every one of these parameters hard-coded before going live."
+  },
+  {
+   "id": "dunford_priceaction-036",
+   "title": "Risk per trade and total exposure limits",
+   "type": "risk",
+   "summary": "Risk tolerance is set as a percentage of capital per trade plus a cap on combined open risk. The per-trade figure should be an amount the trader is content to lose; the authors mention 1%, 2% or 3% depending on comfort. Open risks add up, so a ceiling on total exposure also limits the number of simultaneous positions and prevents the drawdown spikes that come from overtrading.",
+   "rules": [
+    "Per-trade risk: fixed 1-3% of capital (2% used in examples).",
+    "Total open risk cap: e.g. 4-5% of capital; a new trade that would exceed it is not allowed.",
+    "Total exposure = sum of per-trade risks (two trades at 2% = 4%).",
+    "Think worst case: assume the money at risk is already lost when the trade is placed."
+   ],
+   "tags": [
+    "risk",
+    "money-management",
+    "position-sizing",
+    "exposure",
+    "drawdown"
+   ],
+   "related": [
+    "Lot size calculation",
+    "Overtrading",
+    "Revenge trading"
+   ],
+   "chapter": "Trading Psychology",
+   "pages": "63, 66",
+   "launch_relevance": "Cap aggregate open risk across concurrent launch positions, since they tend to dump together."
+  },
+  {
+   "id": "dunford_priceaction-037",
+   "title": "Greed and fear",
+   "type": "psychology",
+   "summary": "Greed and fear are presented as mirror-image account killers. Greed makes traders chase a strong move without a signal, often buying the top, or stake far more than planned on a supposed big winner. Fear makes them skip valid signals after a loss or close positions prematurely. Losses are a normal business cost; the cure for both is strict adherence to the plan, rebuilt confidence through back-testing or demo, and setting the trade then stepping away.",
+   "rules": [
+    "Take every valid signal regardless of the previous result.",
+    "Do not exit early out of fear; let stop or target resolve the trade.",
+    "Keep targets at least 2x risk so losses are outpaced.",
+    "If confidence in the method is lacking, back-test or return to demo.",
+    "Greed side: no entry without a valid signal even in a runaway move (wait for the next candle), and never exceed planned risk on a 'sure thing'."
+   ],
+   "tags": [
+    "psychology",
+    "fear",
+    "discipline",
+    "exit",
+    "greed",
+    "fomo"
+   ],
+   "related": [
+    "Counter-intuitive instincts",
+    "Risk-reward arithmetic"
+   ],
+   "chapter": "Trading Psychology",
+   "pages": "64-65",
+   "launch_relevance": "FOMO-buying a vertical launch candle and skipping signals after a rug are the two emotional errors to automate away."
+  },
+  {
+   "id": "dunford_priceaction-038",
+   "title": "Overtrading",
+   "type": "psychology",
+   "summary": "Overtrading rests on the belief that more trades mean more winners. In practice it stacks risk, and a cluster of losers leaves a large hole. The authors show that high frequency is unnecessary: with 2% risk and a 1:3 target, a single winning trade per week adds about 6%, roughly 24% in a month.",
+   "rules": [
+    "Respect the total exposure cap regardless of how many setups appear.",
+    "Monthly return illustration: 2% risk x 3R x 4 weekly winners = 24%.",
+    "Prefer few, high-quality trades over many."
+   ],
+   "tags": [
+    "psychology",
+    "overtrading",
+    "money-management",
+    "exposure"
+   ],
+   "related": [
+    "Risk per trade and total exposure limits",
+    "Patience and trade frequency",
+    "Greed and fear"
+   ],
+   "chapter": "Trading Psychology",
+   "pages": "65-66",
+   "launch_relevance": "Launch flow is endless; a daily cap on entries and on open risk prevents death by many small losses."
+  },
+  {
+   "id": "dunford_priceaction-039",
+   "title": "Revenge trading",
+   "type": "psychology",
+   "summary": "After a loss, anger drives a trader to force another trade, usually at two or three times normal size, to win the money back. A second loss multiplies the damage and the cycle can end in a margin call. Accepting losses as routine, treating risked money as already spent, and imposing hard limits break the cycle.",
+   "rules": [
+    "Daily loss limit: after losing a set % of capital, stop trading until the next day.",
+    "Alternative rule: maximum one trade per day.",
+    "Never increase size after a loss.",
+    "Mentally write off the risked amount at entry."
+   ],
+   "tags": [
+    "psychology",
+    "revenge-trading",
+    "risk",
+    "discipline",
+    "daily-loss-limit"
+   ],
+   "related": [
+    "Risk per trade and total exposure limits",
+    "Overtrading"
+   ],
+   "chapter": "Trading Psychology",
+   "pages": "67",
+   "launch_relevance": "A hard daily loss circuit-breaker is essential for launch trading, where the next 'opportunity' appears within minutes of a loss."
+  },
+  {
+   "id": "dunford_priceaction-040",
+   "title": "Patience and trade frequency",
+   "type": "psychology",
+   "summary": "The closing message is that impatience is paid for in losses. Large, durable profits come from longer-term positions held for weeks, not from scalping small timeframes for excitement. The trader should wait for top-grade setups, remember that one good 1:3 trade per week is ample, and treat trading as a business rather than a shortcut to wealth.",
+   "rules": [
+    "Enter only top-quality setups with full confluence.",
+    "Target frequency: about one qualifying 1:3 trade per week.",
+    "If drawn to fast timeframes for the thrill, recognise it as an emotional warning sign.",
+    "Practise on demo until rules are followed consistently."
+   ],
+   "tags": [
+    "psychology",
+    "patience",
+    "discipline",
+    "timeframe"
+   ],
+   "related": [
+    "Higher-timeframe bias as a larger statistical sample",
+    "Overtrading"
+   ],
+   "chapter": "Trading Psychology",
+   "pages": "68-69",
+   "launch_relevance": "Launch trading is the opposite regime to the authors' advice, so selectivity (only the highest-scoring launches) is the transferable lesson."
+  }
+ ]
+}

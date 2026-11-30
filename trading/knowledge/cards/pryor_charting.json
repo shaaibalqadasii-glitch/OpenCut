@@ -1,0 +1,1440 @@
+{
+ "book": {
+  "id": "pryor_charting",
+  "title": "7 Charting Tools for Spread Betting",
+  "author": "Malcolm Pryor"
+ },
+ "cards": [
+  {
+   "id": "pryor_charting-001",
+   "title": "Structured approach and a small toolkit",
+   "type": "concept",
+   "summary": "Pryor argues that consistent winners plan trades, use methods with a long-run edge, and size bets small enough to survive short-term variance. Rather than sampling the huge universe of indicators by costly trial and error, he commits to seven tools with fixed parameters and learns them deeply. Each tool has a defined job: volatility, trend detection, levels, timing, selection or reversal spotting.",
+   "rules": [
+    "Define in advance which tool answers which question: volatility (ATR), trend (ADX, moving averages), levels (fractal support/resistance), timing (RSI/stochastics), selection (relative strength), reversal (momentum divergence).",
+    "Fix one parameter set per tool and keep it stable instead of re-optimising per instrument.",
+    "Keep bet size low enough that the edge can play out across a losing streak.",
+    "Tools designed on daily bars (trades of roughly 2-30 days) can be transplanted to 10-minute or weekly bars with the same logic."
+   ],
+   "tags": [
+    "trading-plan",
+    "edge",
+    "indicators",
+    "methodology"
+   ],
+   "related": [
+    "Bet size formula",
+    "Combining trend filters with visual inspection",
+    "Seven-tool checklist"
+   ],
+   "chapter": "Introduction",
+   "pages": "11-18",
+   "launch_relevance": "A launch-scoring model should map each feature to one explicit question (volatility, trend, level, timing) with fixed parameters rather than a grab-bag of indicators."
+  },
+  {
+   "id": "pryor_charting-002",
+   "title": "Fractal (three-bar swing point)",
+   "type": "definition",
+   "summary": "A fractal is a three-bar formation whose middle bar holds either the lowest low or the highest high of the three. A low fractal marks where sellers ran out of power and buyers took over; a high fractal marks where buyers failed. Pryor treats these swing points (called pivots elsewhere) as the building block for support, resistance, entries and stops throughout the book.",
+   "rules": [
+    "Low fractal: low[t-1] < low[t-2] and low[t-1] < low[t]; it is confirmed only when bar t completes.",
+    "High fractal: high[t-1] > high[t-2] and high[t-1] > high[t].",
+    "Expect a reaction if price returns to a fractal level; a clean break through it is information that the level failed.",
+    "A fractal can be anticipated intrabar on day three if that bar is holding a higher low (or lower high)."
+   ],
+   "tags": [
+    "fractal",
+    "swing-point",
+    "support-resistance",
+    "price-action"
+   ],
+   "related": [
+    "Fractal support and resistance zones",
+    "Fractal trailing stop",
+    "Momentum divergence setup"
+   ],
+   "chapter": "Introduction",
+   "pages": "19-20, 69-70",
+   "launch_relevance": "Swing lows/highs on 1m-15m candles after launch give objective levels for stops and breakout triggers when no longer history exists."
+  },
+  {
+   "id": "pryor_charting-003",
+   "title": "ATR as a volatility gauge",
+   "type": "metric",
+   "summary": "Average True Range measures how far price typically travels per bar, including overnight gaps, smoothed over a chosen number of periods. It rises when bars widen and falls when they contract, giving an objective reading that can be compared through time for one instrument. Dividing ATR by price normalises it so volatility can be compared across instruments. Its only real drawback is lag, which is minor if the lookback is kept short.",
+   "rules": [
+    "True range = max(high - low, |high - prior close|, |low - prior close|).",
+    "ATR = Wilder-style running average of true range; the averaging method (simple, exponential, Wilder) makes little practical difference.",
+    "Normalised volatility = ATR / price, used for cross-instrument comparison.",
+    "Rough proxy when ATR is unavailable: mean of (high - low) over the last N bars (ignores gaps, reads slightly low)."
+   ],
+   "tags": [
+    "atr",
+    "volatility",
+    "true-range",
+    "indicator"
+   ],
+   "related": [
+    "ATR multiple stop",
+    "Volatility-adjusted bet size"
+   ],
+   "chapter": "Tool 1 - ATR",
+   "pages": "22-26, 36, 137-138",
+   "launch_relevance": "ATR% (ATR/price) on short candles lets a scorer compare the violence of different token launches and scale stops and size accordingly."
+  },
+  {
+   "id": "pryor_charting-004",
+   "title": "ATR settings: 10-period daily default",
+   "type": "rule",
+   "summary": "Common lookbacks are 14 (Wilder's original), 20, 10 and 5. Pryor uses a 10-day ATR for everything, including day trades, where he takes a fraction of the daily figure instead of computing ATR on intraday bars. In a worked comparison the 5, 10 and 14 day values at entry were 17.0, 18.3 and 19.2, so stop and size barely changed with the setting. Shorter lookbacks simply swing more.",
+   "rules": [
+    "Default: ATR(10) on the daily chart.",
+    "For intraday trades use a percentage of the daily ATR(10) (e.g. 0.1-0.5) rather than a separate intraday ATR, though the latter is also valid.",
+    "Do not agonise over 5 vs 10 vs 14: resulting stops differed by about 2 points in 300 in the example.",
+    "Over six months ATR can more than double from low to high, so recompute it per trade."
+   ],
+   "tags": [
+    "atr",
+    "parameters",
+    "volatility"
+   ],
+   "related": [
+    "ATR as a volatility gauge",
+    "ATR multiple stop"
+   ],
+   "chapter": "Tool 1 - ATR",
+   "pages": "26, 30-35",
+   "launch_relevance": "New tokens lack 10 daily bars, so use a short-bar ATR (e.g. 10-14 bars of 5m) and accept that the exact lookback matters less than using one consistently."
+  },
+  {
+   "id": "pryor_charting-005",
+   "title": "ATR multiple stop",
+   "type": "rule",
+   "summary": "The initial stop is placed a multiple of ATR beyond a reference point on the latest bar: below it for longs, above it for shorts. The reference can be the close, the bar's extreme (low for longs, high for shorts), the typical price, or the entry price for day trades. The multiple grows with intended holding time because normal bar-to-bar noise averages one ATR.",
+   "rules": [
+    "Based on ATR(10) daily: trades up to an hour 0.1-0.2 ATR; up to a day 0.2-0.5; a few days 0.5-1.25; a few weeks 1.25-2.0; several months 2.0-3.5.",
+    "Multi-week trades need stops wider than ordinary daily fluctuation (about 1 ATR), so sub-1-ATR stops are reserved for short swing trades expecting one clean move.",
+    "Typical price = (high + low + close) / 3.",
+    "Round the stop distance to the instrument's tick size, rounding outward.",
+    "If trades keep getting stopped prematurely, review and increase the multiple."
+   ],
+   "tags": [
+    "atr",
+    "stop-loss",
+    "volatility",
+    "risk"
+   ],
+   "related": [
+    "Stop reality check against structure",
+    "Trailing stop discipline",
+    "ATR-based reward to risk",
+    "Other stop placement methods"
+   ],
+   "chapter": "Tool 1 - ATR",
+   "pages": "26-28",
+   "launch_relevance": "Volatility stops sized in ATR multiples by intended hold time (scalp vs multi-hour runner) translate directly to launch trading where fixed-percent stops get whipsawed."
+  },
+  {
+   "id": "pryor_charting-006",
+   "title": "Other stop placement methods",
+   "type": "concept",
+   "summary": "ATR is one of several stop families Pryor lists. The others anchor the stop to chart structure or to another indicator. In practice he blends them: an ATR distance checked against nearby structure.",
+   "rules": [
+    "Structure: below support for longs, above resistance for shorts.",
+    "Moving average: below the average for longs, above for shorts.",
+    "Channel: below the lowest low of the last X bars (longs) or above the highest high of the last X bars (shorts).",
+    "Specialist trailing systems such as Wilder's Parabolic."
+   ],
+   "tags": [
+    "stop-loss",
+    "support-resistance",
+    "moving-average",
+    "risk"
+   ],
+   "related": [
+    "ATR multiple stop",
+    "Fractal trailing stop"
+   ],
+   "chapter": "Tool 1 - ATR",
+   "pages": "26-27",
+   "launch_relevance": "A launch bot can choose the wider of a structure stop (last swing low) and an ATR stop, or use an N-bar low channel exit."
+  },
+  {
+   "id": "pryor_charting-007",
+   "title": "Tightening the ATR stop as profit grows",
+   "type": "rule",
+   "summary": "The ATR multiple need not stay fixed for the life of a trade. A wide multiple gives a new position room to develop; once a large open profit exists the multiple is cut so less is surrendered on a reversal while still leaving the trade open to more gains.",
+   "rules": [
+    "Example for a multi-month trade: start at 3.0 ATR from the close, reduce to about 1.25 ATR after a large gain.",
+    "Tighten on warning signals as well (ADX turning down, target reached, price reaching opposing support/resistance)."
+   ],
+   "tags": [
+    "atr",
+    "trailing-stop",
+    "exit",
+    "profit-protection"
+   ],
+   "related": [
+    "Trailing stop discipline",
+    "ADX turn-down warning",
+    "Give-back limit of 2R"
+   ],
+   "chapter": "Tool 1 - ATR",
+   "pages": "28",
+   "launch_relevance": "Start a launch position with a wide volatility stop and step down the ATR multiple after the first parabolic leg to protect gains."
+  },
+  {
+   "id": "pryor_charting-008",
+   "title": "ATR-based reward to risk",
+   "type": "rule",
+   "summary": "Both the expected move and the risk can be expressed in ATR units, which makes the reward-to-risk comparison independent of price level. Pryor notes that many successful systems aim for a target at least twice the amount risked.",
+   "rules": [
+    "Day trade template: target about 0.5 ATR for about 0.25 ATR risk.",
+    "Multi-week template: target about 2.5 ATR for about 1.25 ATR risk.",
+    "Minimum acceptable planned reward:risk is roughly 2:1."
+   ],
+   "tags": [
+    "atr",
+    "risk-reward",
+    "target"
+   ],
+   "related": [
+    "ATR multiple stop",
+    "Fixed 2R target with OCO orders"
+   ],
+   "chapter": "Tool 1 - ATR",
+   "pages": "28",
+   "launch_relevance": "Expressing a launch trade's target and stop in ATR units gives a comparable reward:risk number across tokens with wildly different prices."
+  },
+  {
+   "id": "pryor_charting-009",
+   "title": "Trailing stop discipline",
+   "type": "rule",
+   "summary": "After entry the trader chooses between leaving the initial stop in place and exiting by another rule (target, level, time), or trailing the stop. If trailing, the stop may only ever move in the trade's favour; each adjustment cuts risk and later locks in profit.",
+   "rules": [
+    "Never move a stop further from price than its previous position.",
+    "Long: stop only moves up. Short: stop only moves down.",
+    "Alternative non-trailing exits: fixed target, exit at support/resistance, time-based exit.",
+    "It is acceptable to hold the initial stop unchanged until a first target is hit, then begin trailing."
+   ],
+   "tags": [
+    "trailing-stop",
+    "stop-loss",
+    "exit",
+    "discipline"
+   ],
+   "related": [
+    "Fractal trailing stop",
+    "Tightening the ATR stop as profit grows",
+    "Staged stop management after a reversal entry"
+   ],
+   "chapter": "Tool 1 - ATR",
+   "pages": "29, 33",
+   "launch_relevance": "A ratchet-only stop is essential in launch trading where the temptation is to widen stops during the first sharp dip."
+  },
+  {
+   "id": "pryor_charting-010",
+   "title": "Bet size formula",
+   "type": "rule",
+   "summary": "Position size is a mechanical output of two inputs: the distance between entry and initial stop, and a preset fraction of speculative capital to lose if stopped. Pryor stresses that oversized risk per trade is a leading cause of blown accounts and cites the view that 3% or more per trade is reckless.",
+   "rules": [
+    "Size (per point) = (capital x risk fraction) / (entry - stop distance in points).",
+    "Example: 4,000 capital, 1% risk = 40; stop 10 points away gives 4 per point.",
+    "Example: 20,000 capital, 1% = 200; 18.5-point stop gives 11 per point (203.5 at risk).",
+    "Risk fraction is fixed beforehand; Pryor's examples use 1%, and 3%+ is labelled gunslinging.",
+    "When size must be rounded, round down so the loss does not materially exceed the preset amount."
+   ],
+   "tags": [
+    "position-sizing",
+    "risk",
+    "money-management",
+    "stop-loss"
+   ],
+   "related": [
+    "Volatility-adjusted bet size",
+    "ATR multiple stop"
+   ],
+   "chapter": "Tool 1 - ATR",
+   "pages": "29-30, 33-35",
+   "launch_relevance": "Size = risk budget / stop distance is the core sizing rule for launch entries; wide volatility stops automatically force small positions."
+  },
+  {
+   "id": "pryor_charting-011",
+   "title": "Volatility-adjusted bet size",
+   "type": "concept",
+   "summary": "Because the stop distance is tied to ATR and the money at risk is constant, size shrinks automatically when volatility expands and grows when it contracts. This keeps the loss per stopped trade steady across calm and wild regimes and across instruments.",
+   "rules": [
+    "Higher ATR -> wider stop -> smaller size, with money risk held constant.",
+    "Recalculate size from the ATR at the moment of entry, not a stale value.",
+    "If the minimum tradable size already exceeds the risk budget for that stop distance, the trade is too big for the account (gold example: 23.6 dollar stop at minimum stake used just under 1% of 25,000)."
+   ],
+   "tags": [
+    "position-sizing",
+    "atr",
+    "volatility",
+    "risk"
+   ],
+   "related": [
+    "Bet size formula",
+    "ATR as a volatility gauge"
+   ],
+   "chapter": "Tool 1 - ATR",
+   "pages": "32-35, 47",
+   "launch_relevance": "Launch tokens with extreme ATR% should receive proportionally smaller allocations so every stopped trade costs the same fraction of capital."
+  },
+  {
+   "id": "pryor_charting-012",
+   "title": "Stop reality check against structure",
+   "type": "rule",
+   "summary": "A calculated ATR stop should be sanity-checked against the chart. Ideally it sits beyond the structure that defines the trade idea, so that being stopped also means the idea was wrong. In the pullback short example each candidate ATR stop sat above the retracement high, so a stop-out would have signalled the pullback was not finished.",
+   "rules": [
+    "Long: the ATR stop should fall below the relevant swing low/support; short: above the relevant swing high.",
+    "If the fractal level is closer than 1 ATR, use the 1 ATR distance instead (stop = further of the two).",
+    "Leave a small buffer beyond the level rather than placing the stop exactly on it."
+   ],
+   "tags": [
+    "stop-loss",
+    "atr",
+    "support-resistance",
+    "fractal"
+   ],
+   "related": [
+    "ATR multiple stop",
+    "Fractal support and resistance zones"
+   ],
+   "chapter": "Tool 1 - ATR",
+   "pages": "35, 78, 115",
+   "launch_relevance": "For a launch entry, require the volatility stop to sit beyond the last swing low so normal wicks do not trigger it."
+  },
+  {
+   "id": "pryor_charting-013",
+   "title": "Pullback entry trigger: break of prior bar extreme",
+   "type": "setup",
+   "summary": "Pryor's standard way to join an established trend is to wait for a counter-trend pullback of a few bars and then enter when price resumes in the trend direction by taking out the previous bar's extreme. If the trigger is not hit, the pullback is assumed to be continuing and the trigger level is rolled to the newest bar.",
+   "rules": [
+    "Precondition: trend confirmed by ADX criteria and/or 4-9-18 moving-average order plus visual inspection.",
+    "Setup: 2-5 consecutive pullback bars (in a downtrend, successive higher highs; in an uptrend, successive lower lows). Two bars suffice for many traders, three is typical.",
+    "Short trigger: price trades below the low of the latest pullback bar. Long trigger: price trades above the high of the latest pullback bar.",
+    "If not triggered next bar, move the trigger to the new bar's extreme.",
+    "Stop about 1 ATR from entry, checked to be beyond the pullback extreme; initial target is the prior swing extreme or 2x risk."
+   ],
+   "tags": [
+    "pullback",
+    "entry",
+    "trend",
+    "setup",
+    "breakout"
+   ],
+   "related": [
+    "Trend definition by ADX",
+    "Moving average order and slope",
+    "Fixed 2R target with OCO orders",
+    "Oscillator pullback window"
+   ],
+   "chapter": "Tool 2 - Directional Movement",
+   "pages": "33, 47, 49-50, 127-128",
+   "launch_relevance": "After a launch's first impulse, buying the break of the prior candle high following a 2-4 candle dip is a clean, testable continuation entry."
+  },
+  {
+   "id": "pryor_charting-014",
+   "title": "Directional Movement: +DI, -DI and ADX",
+   "type": "definition",
+   "summary": "Wilder's Directional Movement system measures how much of each bar's range extends beyond the previous bar's range, upward (+DM) or downward (-DM). Averaged and divided by average true range, these become +DI and -DI on a 0-100 scale. ADX is derived from the normalised gap between the two DI lines and rises whenever one side dominates, whichever direction that is. It is therefore a trend-strength gauge, not a direction gauge.",
+   "rules": [
+    "+DI above -DI implies upward bias; -DI above +DI implies downward bias.",
+    "ADX rising = one side gaining dominance (trend strengthening), up or down.",
+    "Standard lookback is 14; others in use include 8, 10, 13 and 18; DI and ADX can use different lookbacks.",
+    "Do not look for shorts while +DI > -DI, nor longs while -DI > +DI.",
+    "In ranges the DI lines cross repeatedly and ADX often sits below both.",
+    "Alternative trend/no-trend tool: Chande's Aroon, built from bars since the latest high (Aroon Up) and latest low (Aroon Down) within a lookback."
+   ],
+   "tags": [
+    "adx",
+    "directional-movement",
+    "trend",
+    "indicator",
+    "trend-strength",
+    "aroon"
+   ],
+   "related": [
+    "Trend definition by ADX",
+    "ADX level versus rising ADX"
+   ],
+   "chapter": "Tool 2 - Directional Movement",
+   "pages": "37-41, 50, 138-139",
+   "launch_relevance": "ADX/DI on short candles can label whether a new token is in a directional run or chopping, gating momentum entries."
+  },
+  {
+   "id": "pryor_charting-015",
+   "title": "ADX strengths and lag",
+   "type": "concept",
+   "summary": "The tool gives an objective, widely available trend filter that can switch a trader between trend-following and counter-trend tactics on any timeframe. Its costs are a fairly intricate construction, some subjectivity in reading three interacting lines, and lag from the embedded averaging. After a spike and sharp reversal ADX can still claim a trend that has ended, and it can be late to register a trend that is already obvious by eye.",
+   "rules": [
+    "Use ADX as a regime filter: trend methods when it qualifies, range methods when it does not.",
+    "Distrust a high ADX reading produced by a single spike followed by a fast reversal.",
+    "Always cross-check with visual inspection and at least one other tool."
+   ],
+   "tags": [
+    "adx",
+    "lag",
+    "trend",
+    "regime-filter"
+   ],
+   "related": [
+    "Combining trend filters with visual inspection",
+    "Directional Movement: +DI, -DI and ADX"
+   ],
+   "chapter": "Tool 2 - Directional Movement",
+   "pages": "39-40, 45",
+   "launch_relevance": "Launch pumps are spike-and-reverse by nature, exactly the case where ADX keeps reading 'trend' after it is over, so pair it with price structure."
+  },
+  {
+   "id": "pryor_charting-016",
+   "title": "ADX level versus rising ADX",
+   "type": "concept",
+   "summary": "Traders read ADX two ways: by absolute level against a cut-off (30, 25 or 20) or by whether it is rising. Pryor wants both: a rising ADX above a threshold. The threshold is a trade-off. A low bar such as 15 catches trends early but admits many that never develop; a higher bar such as 25 yields fewer, later, more reliable candidates. A shorter ADX lookback clears any threshold sooner and so yields more candidates.",
+   "rules": [
+    "Screen: ADX above cut-off (20-30) as a first-pass filter across a large universe.",
+    "Falling ADX = loss of momentum, either a pullback pause or the trend ending.",
+    "Loosen the cut-off to about 20 when the broad market is trending strongly; tighten to about 30 in sideways markets or when near the maximum number of open positions.",
+    "More candidates from looser settings does not mean more profit."
+   ],
+   "tags": [
+    "adx",
+    "trend",
+    "screening",
+    "parameters"
+   ],
+   "related": [
+    "Trend definition by ADX",
+    "Early versus reliable signal trade-off"
+   ],
+   "chapter": "Tool 2 - Directional Movement",
+   "pages": "41-43",
+   "launch_relevance": "A launch screener can raise or lower its trend-strength threshold depending on overall market regime and how many positions are already open."
+  },
+  {
+   "id": "pryor_charting-017",
+   "title": "Trend definition by ADX",
+   "type": "rule",
+   "summary": "Pryor's working definition of a trend combines a fast and a standard ADX. All three conditions must hold, with the DI lines giving direction. This is the filter used in every later chapter and the case study to put an instrument 'on the radar'.",
+   "rules": [
+    "ADX(8) >= 25.",
+    "ADX(14) >= 20.",
+    "ADX(14) flat or rising.",
+    "Direction: uptrend if +DI > -DI, downtrend if -DI > +DI.",
+    "Sideways reference: ADX(8) dropping below 25 and both ADX lines lingering at low values (e.g. 10-12) with DI lines crisscrossing."
+   ],
+   "tags": [
+    "adx",
+    "trend",
+    "filter",
+    "rule"
+   ],
+   "related": [
+    "ADX level versus rising ADX",
+    "Moving average order and slope",
+    "Pullback entry trigger: break of prior bar extreme"
+   ],
+   "chapter": "Tool 2 - Directional Movement",
+   "pages": "43, 45-49",
+   "launch_relevance": "A dual-lookback ADX gate (fast >= 25, slow >= 20 and not falling) is directly codable as a trend-quality feature for tokens with enough bars."
+  },
+  {
+   "id": "pryor_charting-018",
+   "title": "ADX turn-down warning",
+   "type": "rule",
+   "summary": "When ADX has climbed above both DI lines during a trend and then hooks lower, the trend is often about to stall or retrace. It is not an entry signal; it is a prompt to reassess reward versus risk, bank part of the position or tighten the stop. The signal is worth heeding on the 14-period setting and is too frequent to be useful on the 8-period one.",
+   "rules": [
+    "Condition: ADX(14) > +DI and ADX(14) > -DI, then ADX(14) turns down.",
+    "Action: take partial profits and/or move the stop much closer; or exit at the next open.",
+    "Ignore the same pattern on ADX(8).",
+    "Example: gold long entered near 891, exited near 926 on this signal, about 1.5x the 23.6 risk."
+   ],
+   "tags": [
+    "adx",
+    "exit",
+    "warning",
+    "trend-exhaustion"
+   ],
+   "related": [
+    "Tightening the ATR stop as profit grows",
+    "Moving average crossover exit"
+   ],
+   "chapter": "Tool 2 - Directional Movement",
+   "pages": "43-44, 47",
+   "launch_relevance": "A trend-strength rollover from elevated levels is a usable exit/tighten trigger once a launch run starts losing thrust."
+  },
+  {
+   "id": "pryor_charting-019",
+   "title": "ADX turn-up from below both DI lines",
+   "type": "setup",
+   "summary": "Highlighted by Elder as the tool's best signal, this pattern tries to catch a trend at birth. ADX sinks beneath both DI lines and stays there, building a base; the longer the base, the stronger the eventual move. A rise of a set amount off that low signals a new trend, with direction taken from whichever DI line is on top.",
+   "rules": [
+    "Condition 1: ADX below both +DI and -DI for an extended period.",
+    "Condition 2: ADX rises at least 4 points from its lowest reading while below both DI lines.",
+    "Long if +DI > -DI at that moment; short if -DI > +DI.",
+    "Longer time spent below the DI lines = stronger base."
+   ],
+   "tags": [
+    "adx",
+    "setup",
+    "trend-birth",
+    "breakout"
+   ],
+   "related": [
+    "DI crossover with price confirmation",
+    "Directional Movement: +DI, -DI and ADX"
+   ],
+   "chapter": "Tool 2 - Directional Movement",
+   "pages": "44",
+   "launch_relevance": "After a post-launch consolidation, a trend-strength reading lifting off a depressed base can flag the start of a second leg."
+  },
+  {
+   "id": "pryor_charting-020",
+   "title": "DI crossover with price confirmation",
+   "type": "setup",
+   "summary": "Wilder's original entry uses a DI crossover only as a setup. The trade is triggered when price subsequently exceeds the extreme of the crossover bar, which filters out many of the crossovers that occur in choppy conditions.",
+   "rules": [
+    "Long setup: +DI crosses above -DI; trigger: price trades above the high of the crossover bar.",
+    "Short setup: -DI crosses above +DI; trigger: price trades below the low of the crossover bar.",
+    "No trigger, no trade."
+   ],
+   "tags": [
+    "adx",
+    "directional-movement",
+    "crossover",
+    "entry",
+    "setup"
+   ],
+   "related": [
+    "ADX turn-up from below both DI lines"
+   ],
+   "chapter": "Tool 2 - Directional Movement",
+   "pages": "44-45",
+   "launch_relevance": "Requiring price to exceed the signal bar's high before acting is a cheap confirmation step for any indicator-based launch signal."
+  },
+  {
+   "id": "pryor_charting-021",
+   "title": "Fixed 2R target with OCO orders",
+   "type": "rule",
+   "summary": "For a quick trade Pryor sets the stop one ATR from entry and a profit target at twice that distance, then automates both. Entry uses a stop order with a contingent protective stop; once filled, a one-cancels-other pair (protective stop plus limit target) manages the exit without screen time.",
+   "rules": [
+    "Stop distance = 1 ATR; target distance = 2 x stop distance.",
+    "Example short: entry 302.75, stop 315.25 (12.5 away), target 277.75.",
+    "Place entry as a stop order with an attached contingent stop-loss.",
+    "After fill, replace with an OCO: stop-loss order and limit take-profit; whichever fills cancels the other.",
+    "Prefer the quick 2R exit when the broader market already looks stretched."
+   ],
+   "tags": [
+    "risk-reward",
+    "target",
+    "stop-loss",
+    "orders",
+    "atr"
+   ],
+   "related": [
+    "ATR-based reward to risk",
+    "Pullback entry trigger: break of prior bar extreme"
+   ],
+   "chapter": "Tool 2 - Directional Movement",
+   "pages": "50, 63",
+   "launch_relevance": "Bracket exits at 1 ATR risk and 2 ATR reward can be automated for launch trades where reaction time is too short for manual management."
+  },
+  {
+   "id": "pryor_charting-022",
+   "title": "Simple versus exponential moving averages",
+   "type": "definition",
+   "summary": "A simple moving average weights every price in the window equally and drops the oldest as a new one arrives. An exponential average blends the prior average with the newest price using a smoothing factor, so recent prices count more and the line hugs price more closely. Averages can be computed on closes, highs, lows or typical price. Other variants (weighted, triangular, variable, VIDYA) exist, but most traders choose simple or exponential.",
+   "rules": [
+    "SMA(N) = sum of last N prices / N.",
+    "EMA today = prior EMA x (1 - k) + price x k, with k = 2 / (N + 1); for N = 9, k = 0.2 (prior 100, price 105 gives 101).",
+    "Typical price = (high + low + close) / 3.",
+    "Longer windows smooth more and lag more."
+   ],
+   "tags": [
+    "moving-average",
+    "ema",
+    "sma",
+    "indicator"
+   ],
+   "related": [
+    "Moving average settings: 4-9-18 EMA of typical price",
+    "Moving average order and slope"
+   ],
+   "chapter": "Tool 3 - Moving Averages",
+   "pages": "52-54, 139-140",
+   "launch_relevance": "EMAs on short candles are the natural smoothing choice for launch data because they react fastest to new prints."
+  },
+  {
+   "id": "pryor_charting-023",
+   "title": "Moving averages: strengths, weaknesses and timeframe relativity",
+   "type": "concept",
+   "summary": "Moving averages strip out short-term noise so the underlying direction is visible, and they are objective and universal. Crossover systems built on them make money in trends and bleed in ranges. They lag, so exit signals arrive late, and the best-performing lengths drift over time, making optimised back-tests fragile. Trend is also relative to horizon: one instrument can be up on the 200-day, flat on the 50-day and down on the 20-day simultaneously, a mix that can actually be a long opportunity.",
+   "rules": [
+    "Primary use in this method: trend identification by direction of the average (up, down, flat).",
+    "Expect whipsaw losses from crossover signals in sideways markets.",
+    "Counter parameter fragility by combining with another filter such as ADX.",
+    "Long-term up + medium flat + short-term down can be read as a pullback within an uptrend."
+   ],
+   "tags": [
+    "moving-average",
+    "trend",
+    "lag",
+    "timeframe",
+    "whipsaw"
+   ],
+   "related": [
+    "Moving average order and slope",
+    "Combining trend filters with visual inspection"
+   ],
+   "chapter": "Tool 3 - Moving Averages",
+   "pages": "54-56",
+   "launch_relevance": "On launch tokens only short-horizon averages exist, so treat MA trend reads as local and expect whipsaws once the initial run decays into chop."
+  },
+  {
+   "id": "pryor_charting-024",
+   "title": "Moving average settings: 4-9-18 EMA of typical price",
+   "type": "rule",
+   "summary": "For trades lasting days to weeks Pryor plots three exponential averages of 4, 9 and 18 periods on the daily typical price. The 4-9-18 trio is a long-established combination normally applied to closes. A 20-day simple average is kept only as the centre line of standard Bollinger bands, which the book mentions but does not teach.",
+   "rules": [
+    "EMA(4), EMA(9), EMA(18) of (high + low + close) / 3 on daily bars.",
+    "Fallback if typical price is unavailable: use closing prices.",
+    "Other published trios: 10-20-30, 14-30-50, and the investor's 20-50-200.",
+    "SMA(20) serves as the Bollinger band basis (standard setting)."
+   ],
+   "tags": [
+    "moving-average",
+    "ema",
+    "parameters",
+    "bollinger-bands"
+   ],
+   "related": [
+    "Moving average order and slope",
+    "Simple versus exponential moving averages"
+   ],
+   "chapter": "Tool 3 - Moving Averages",
+   "pages": "56-57, 64",
+   "launch_relevance": "A fast 4-9-18 EMA stack on 1m-5m candles gives an early trend-state feature within the first half hour of a launch."
+  },
+  {
+   "id": "pryor_charting-025",
+   "title": "Moving average order and slope",
+   "type": "rule",
+   "summary": "Trend state is read from the stacking order of three averages and from their slopes. A fully stacked, rising set is an uptrend; the mirror image is a downtrend; anything else is sideways. The order matters because the fastest average reacts first when a market leaves a range, followed by the middle one. During healthy pullbacks the slowest line keeps its slope while the faster lines flatten or dip, which is where low-risk entries appear.",
+   "rules": [
+    "Uptrend: EMA4 > EMA9 > EMA18. Downtrend: EMA4 < EMA9 < EMA18. Otherwise sideways.",
+    "Strong trend: all three slopes agree with the trend.",
+    "Pullback entry zone: slow average still sloping with the trend while the fast average turns against it and the middle flattens.",
+    "By the time the slow average turns, the fast will normally already have crossed the middle."
+   ],
+   "tags": [
+    "moving-average",
+    "trend",
+    "slope",
+    "pullback",
+    "rule"
+   ],
+   "related": [
+    "Moving average crossover exit",
+    "Trend definition by ADX",
+    "Pullback entry trigger: break of prior bar extreme"
+   ],
+   "chapter": "Tool 3 - Moving Averages",
+   "pages": "57-60",
+   "launch_relevance": "EMA stack order plus slope of the slowest EMA is a compact, codable trend-and-dip detector for launch momentum scoring."
+  },
+  {
+   "id": "pryor_charting-026",
+   "title": "Moving average crossover exit",
+   "type": "rule",
+   "summary": "Within the 4-9-18 framework the trend state ends when the fastest average crosses back through the middle one, which flips the configuration to sideways. That change is treated as the cue to close the position at the next open. In the gold example it came one day after the ADX turn-down warning.",
+   "rules": [
+    "Long exit: EMA4 crosses below EMA9. Short exit: EMA4 crosses above EMA9.",
+    "Execute at the next bar's open.",
+    "A fast average merely turning down, or the middle flattening, is not an exit; it may be a re-entry opportunity."
+   ],
+   "tags": [
+    "moving-average",
+    "crossover",
+    "exit",
+    "trend"
+   ],
+   "related": [
+    "Moving average order and slope",
+    "ADX turn-down warning"
+   ],
+   "chapter": "Tool 3 - Moving Averages",
+   "pages": "60-62",
+   "launch_relevance": "A fast/medium EMA cross against the position is a simple mechanical exit for a fading launch run."
+  },
+  {
+   "id": "pryor_charting-027",
+   "title": "Combining trend filters with visual inspection",
+   "type": "rule",
+   "summary": "ADX and the moving-average stack will not always agree, so the trader needs a policy. One option is strict on entry and quick on exit. Pryor's own policy adds the eye as a third vote: if the chart plainly trends, one of the two tools agreeing is enough. In the sterling range example, the averages alone flashed false up and down trends that the other two votes rejected.",
+   "rules": [
+    "Policy A: enter only when both ADX and MA stack show the trend; exit as soon as either drops out.",
+    "Policy B (Pryor): visual trend + at least one of the two tools in trend mode = candidate.",
+    "Only one of three votes in favour = no trade.",
+    "Cost of extra filters: some good trends are entered late or missed."
+   ],
+   "tags": [
+    "trend",
+    "filter",
+    "confirmation",
+    "adx",
+    "moving-average"
+   ],
+   "related": [
+    "Trend definition by ADX",
+    "Moving average order and slope",
+    "Early versus reliable signal trade-off"
+   ],
+   "chapter": "Tool 3 - Moving Averages",
+   "pages": "45, 60-64",
+   "launch_relevance": "A launch score can require 2-of-3 agreement among trend features (strength, EMA stack, higher-highs structure) before flagging momentum."
+  },
+  {
+   "id": "pryor_charting-028",
+   "title": "Early versus reliable signal trade-off",
+   "type": "concept",
+   "summary": "A recurring theme: any setting that reacts sooner also produces more false alarms. The averages flagged the gold uptrend five days before ADX and the Compass downtrend seven sessions earlier, but the same speed generated whipsaws in a range. The same applies to lower ADX thresholds and shorter oscillator lookbacks.",
+   "rules": [
+    "Faster parameter -> earlier entry, more signals, lower reliability.",
+    "Slower parameter -> later entry, fewer signals, higher reliability.",
+    "If trading pullbacks, late confirmation often costs nothing because no pullback entry occurred in the interim."
+   ],
+   "tags": [
+    "parameters",
+    "trade-off",
+    "false-signals",
+    "whipsaw"
+   ],
+   "related": [
+    "ADX level versus rising ADX",
+    "Trend-aligned oscillator use",
+    "Combining trend filters with visual inspection"
+   ],
+   "chapter": "Tool 3 - Moving Averages",
+   "pages": "42-43, 60-64, 88",
+   "launch_relevance": "Launch windows are short, so the signal-speed versus false-positive trade-off should be tuned explicitly and measured, not assumed."
+  },
+  {
+   "id": "pryor_charting-029",
+   "title": "Support and resistance basics",
+   "type": "concept",
+   "summary": "Support and resistance are price areas where earlier declines or advances halted. The working assumption is that a level which stopped price before may do so again, and that if it does not, the failure itself is a clear exit signal. Levels range from eyeballed rectangle boundaries to candlestick formations, trend lines, moving averages and Fibonacci retracements.",
+   "rules": [
+    "Trade near support with a stop just below; near resistance with a stop just above.",
+    "In a rectangle, sell the top and buy the bottom until price breaks out.",
+    "Fibonacci retracement levels watched: 38.2%, 50%, 61.8%.",
+    "Levels fail, sometimes violently, so use automated stops."
+   ],
+   "tags": [
+    "support-resistance",
+    "range",
+    "fibonacci",
+    "trend-line",
+    "levels"
+   ],
+   "related": [
+    "Fractal support and resistance zones",
+    "Strength of a level",
+    "Candlestick patterns as support and resistance",
+    "Polarity principle"
+   ],
+   "chapter": "Tool 4 - Support and Resistance",
+   "pages": "65-68",
+   "launch_relevance": "Early launch ranges form quickly; their top and bottom are the first tradable levels for breakout or fade logic."
+  },
+  {
+   "id": "pryor_charting-030",
+   "title": "Candlestick patterns as support and resistance",
+   "type": "definition",
+   "summary": "Pryor notes that certain one- to three-bar Japanese candlestick formations are treated as marking potential support or resistance. He flags that recent statistical testing has questioned the reliability of some of them, although many traders still apply them profitably. The book lists them without teaching them in depth.",
+   "rules": [
+    "Potential support: bullish engulfing, morning star, hammer, rising window (gap up).",
+    "Potential resistance: bearish engulfing, evening star, shooting star, falling window (gap down).",
+    "Treat as supporting evidence at a level, not as stand-alone proof."
+   ],
+   "tags": [
+    "candlestick",
+    "support-resistance",
+    "hammer",
+    "engulfing",
+    "pattern"
+   ],
+   "related": [
+    "Support and resistance basics",
+    "Gaps and island reversals"
+   ],
+   "chapter": "Tool 4 - Support and Resistance",
+   "pages": "66-67",
+   "launch_relevance": "Long-wick rejection candles at launch swing lows/highs can be an extra feature confirming a level, with modest weight."
+  },
+  {
+   "id": "pryor_charting-031",
+   "title": "Strength of a level",
+   "type": "rule",
+   "summary": "With no numeric settings, support and resistance are graded by common-sense yardsticks. Pryor adds obviousness: a level everyone can see tends to become self-fulfilling because many traders act on it.",
+   "rules": [
+    "More touches = stronger.",
+    "Longer time in force = stronger.",
+    "Higher volume at the turning points = stronger.",
+    "More obvious to the crowd = stronger.",
+    "Levels are zones, not single prices; price often pokes slightly through before reversing.",
+    "Recency matters: for a one-month trade focus on fractals from the last 3 months, note obvious ones up to about 18 months, ignore multi-year-old ones; on weekly index charts focus on the last year."
+   ],
+   "tags": [
+    "support-resistance",
+    "levels",
+    "volume",
+    "strength"
+   ],
+   "related": [
+    "Fractal support and resistance zones",
+    "Polarity principle"
+   ],
+   "chapter": "Tool 4 - Support and Resistance",
+   "pages": "68-71",
+   "launch_relevance": "Score launch levels by touch count and volume at the turn; in a new token only very recent levels exist, so obviousness (round numbers, launch high) dominates."
+  },
+  {
+   "id": "pryor_charting-032",
+   "title": "Polarity principle",
+   "type": "concept",
+   "summary": "A broken level tends to swap roles: former support acts as resistance on a retest and former resistance acts as support. The IMI case study shows a fractal low later capping a rally at roughly the same price, and the S&P example shows a heavily watched floor turning into an entry for shorts once it gave way.",
+   "rules": [
+    "After support breaks, look to sell rallies back into it; after resistance breaks, look to buy dips back to it.",
+    "A break of crowded support traps longs, adding fuel to the move."
+   ],
+   "tags": [
+    "support-resistance",
+    "polarity",
+    "breakout",
+    "retest"
+   ],
+   "related": [
+    "Breakdown through crowded support",
+    "Strength of a level"
+   ],
+   "chapter": "Tool 4 - Support and Resistance",
+   "pages": "69, 80, 132",
+   "launch_relevance": "After a token breaks its launch-range high, a retest holding that level as support is a lower-risk entry than the breakout candle itself."
+  },
+  {
+   "id": "pryor_charting-033",
+   "title": "Fractal support and resistance zones",
+   "type": "rule",
+   "summary": "Pryor's preferred way to locate levels is to mark fractals on the trading timeframe and at least one timeframe higher. A single fractal is notable; several clustered at a similar price are significant because one side failed there repeatedly. Weekly fractals outrank daily ones since they summarise a three-week contest.",
+   "rules": [
+    "Support zone: cluster of low fractals at similar prices; resistance zone: cluster of high fractals.",
+    "Check one timeframe up (daily trader also maps weekly fractals).",
+    "Weekly cluster plus several daily fractals in the same area = high-confidence zone.",
+    "Example cluster lows: 402.25, 389.75, 393.5, 399.75, 397.25 treated as one zone near 400."
+   ],
+   "tags": [
+    "fractal",
+    "support-resistance",
+    "multi-timeframe",
+    "levels"
+   ],
+   "related": [
+    "Fractal (three-bar swing point)",
+    "Strength of a level",
+    "Buying support in a range"
+   ],
+   "chapter": "Tool 4 - Support and Resistance",
+   "pages": "69-73",
+   "launch_relevance": "Clustering swing lows from 1m and 5m candles yields launch support zones that can be computed automatically."
+  },
+  {
+   "id": "pryor_charting-034",
+   "title": "Buying support in a range",
+   "type": "setup",
+   "summary": "In a market confirmed as sideways by eye, low ADX and crisscrossing averages, trades can be structured between fractal support and fractal resistance. The Antofagasta example contrasts two stop choices for the same entry and target: a tight stop under the nearer zone gives a huge ratio but a lower hit rate, while a stop under the deeper zone gives a modest ratio with a much better chance of surviving.",
+   "rules": [
+    "Sideways confirmation: ADX(14) below 20, MA stack flipping, visually range-bound.",
+    "Entry near 400, target near 500 resistance: stop 390 gives 10:1 at 20 per point for 200 risk; stop 350 gives 2:1 at 4 per point.",
+    "Only take range trades when reward:risk to the opposite boundary is favourable.",
+    "Trail the stop as price crosses the range and make it very tight near the far boundary.",
+    "Same logic inverted for selling resistance."
+   ],
+   "tags": [
+    "range",
+    "support-resistance",
+    "risk-reward",
+    "setup",
+    "position-sizing"
+   ],
+   "related": [
+    "Fractal support and resistance zones",
+    "Oscillator plus fractal entry in a range",
+    "Bet size formula"
+   ],
+   "chapter": "Tool 4 - Support and Resistance",
+   "pages": "71-74, 92",
+   "launch_relevance": "Once a launch settles into a range, buy-the-floor trades with stops under the swing-low cluster and targets at the range top are quantifiable in R terms."
+  },
+  {
+   "id": "pryor_charting-035",
+   "title": "Entering a trend against overhead resistance",
+   "type": "setup",
+   "summary": "The Hochschild example shows how to act on conflicting evidence. Trend tools and the eye agreed on an uptrend, yet a ladder of fractal resistance sat overhead. Pryor resolves it by anchoring to nearby support: if a fresh low fractal confirms a support zone, there is a clear place for a stop and the trade becomes a bet that the trend can chew through resistance. The trade later returned over ten times the risk.",
+   "rules": [
+    "Requirements: ADX and MA stack in uptrend mode, visual confirmation, and a newly forming higher-low fractal near two prior fractal lows.",
+    "Entry: late on the day the higher low is evident (about 144).",
+    "Stop: 1 ATR (13) below entry at 131, beneath both earlier fractals.",
+    "List every overhead fractal beforehand and confirm reward:risk works even if a major one holds.",
+    "Uncomfortable trades are sometimes the best ones."
+   ],
+   "tags": [
+    "trend",
+    "support-resistance",
+    "fractal",
+    "entry",
+    "risk-reward"
+   ],
+   "related": [
+    "Stop reality check against structure",
+    "Fractal support and resistance zones"
+   ],
+   "chapter": "Tool 4 - Support and Resistance",
+   "pages": "74-79",
+   "launch_relevance": "For launch tokens with prior wick highs overhead, anchor the stop to fresh higher-low support and check the R multiple to each overhead level."
+  },
+  {
+   "id": "pryor_charting-036",
+   "title": "Breakdown through crowded support",
+   "type": "setup",
+   "summary": "When a well-watched support zone coincides with trend tools still pointing down, the higher-probability play may be the break, not the bounce. In the S&P 500 example many were poised to buy a zone just above 800, but ADX and the averages remained bearish; shorting the break with a stop back above the zone worked because trapped buyers had to exit.",
+   "rules": [
+    "Context: ADX and MA stack in downtrend mode while price sits on a multi-fractal support zone.",
+    "Trigger: price falls below the zone (below 800).",
+    "Stop: above the broken zone (about 820).",
+    "Be willing to reverse a planned support-buy if the level gives way."
+   ],
+   "tags": [
+    "breakout",
+    "breakdown",
+    "support-resistance",
+    "trend",
+    "setup"
+   ],
+   "related": [
+    "Polarity principle",
+    "Fractal trailing stop"
+   ],
+   "chapter": "Tool 4 - Support and Resistance",
+   "pages": "79-81",
+   "launch_relevance": "The mirror image for launches is the breakout above a crowded resistance cluster in an uptrend, with the stop back inside the broken zone."
+  },
+  {
+   "id": "pryor_charting-037",
+   "title": "Fractal trailing stop",
+   "type": "rule",
+   "summary": "Once in a trending trade, each new fractal in the trend direction provides the next stop location. In the S&P short the stop was lowered to just above each successive lower high fractal. A margin is left beyond the fractal so marginal pokes do not trigger it.",
+   "rules": [
+    "Short: when a new high fractal forms below the previous one, move the stop to slightly above it.",
+    "Long: when a new low fractal forms above the previous one, move the stop to slightly below it.",
+    "Use a small buffer (e.g. 3 points in the IMI case) beyond the fractal extreme.",
+    "Never loosen the stop."
+   ],
+   "tags": [
+    "trailing-stop",
+    "fractal",
+    "stop-loss",
+    "exit",
+    "trend"
+   ],
+   "related": [
+    "Trailing stop discipline",
+    "Fractal (three-bar swing point)",
+    "Give-back limit of 2R"
+   ],
+   "chapter": "Tool 4 - Support and Resistance",
+   "pages": "81, 131-133",
+   "launch_relevance": "Trailing under each successive higher swing low is a structure-based exit well suited to stair-stepping launch uptrends."
+  },
+  {
+   "id": "pryor_charting-038",
+   "title": "RSI",
+   "type": "definition",
+   "summary": "The Relative Strength Index compares the size of up-closes with down-closes over a chosen window and maps the result to a 0-100 band. A window of only up-closes pushes it toward 100 and only down-closes toward 0. Wilder's version smooths with his running-average shortcut; simple and exponential variants give similar results and Pryor uses the simple one.",
+   "rules": [
+    "RSI = 100 - 100 / (1 + average up-close change / average down-close change) over N periods.",
+    "Overbought zone 70-100; oversold zone 0-30.",
+    "Standard N = 14; 9 and 5 are common; 21 at the slow end; Pryor uses 5 and occasionally 3 for entries into strong trends.",
+    "Wilder smoothing: new average = (previous average x 13 + latest value) / 14 for N = 14."
+   ],
+   "tags": [
+    "rsi",
+    "oscillator",
+    "overbought",
+    "oversold",
+    "indicator"
+   ],
+   "related": [
+    "Stochastics",
+    "Trend-aligned oscillator use"
+   ],
+   "chapter": "Tool 5 - Oscillators",
+   "pages": "83-85, 88",
+   "launch_relevance": "Short-lookback RSI on minute candles can flag dip windows inside a launch uptrend, never a reason to short a runner."
+  },
+  {
+   "id": "pryor_charting-039",
+   "title": "Stochastics",
+   "type": "definition",
+   "summary": "The stochastic oscillator locates the latest close within the high-low range of a lookback window, on a 0-100 scale. The slow version, which most packages use, smooths the raw reading to produce %K and then averages %K to give %D. A setting such as 12,3,3 means a 12-bar range, 3-bar smoothing for %K and 3-bar averaging for %D. Williams %R is a closely related alternative.",
+   "rules": [
+    "Raw %K = 100 x (close - lowest low of N) / (highest high of N - lowest low of N).",
+    "Slow %K = M-period average of raw %K; %D = P-period average of %K.",
+    "Popular settings: 21,3,3; 12,3,3; 9,3,3; 5,3,3 (Pryor uses 5,3,3).",
+    "Overbought above 80; oversold below 20.",
+    "Use either RSI or stochastics, not both; they largely duplicate each other."
+   ],
+   "tags": [
+    "stochastics",
+    "oscillator",
+    "overbought",
+    "oversold",
+    "indicator"
+   ],
+   "related": [
+    "RSI",
+    "Oscillator signal catalogue"
+   ],
+   "chapter": "Tool 5 - Oscillators",
+   "pages": "85-86, 88, 97",
+   "launch_relevance": "Close-location-in-range over the last N candles is a cheap feature for how extended a launch candle sequence is."
+  },
+  {
+   "id": "pryor_charting-040",
+   "title": "Trend-aligned oscillator use",
+   "type": "rule",
+   "summary": "Mechanically buying every oversold reading and shorting every overbought one is dangerous, because in a trend the oscillator can stay pinned at one extreme for a long time. Oscillators perform in ranges and when used with the prevailing trend, and poorly against it. Market type must be established first.",
+   "rules": [
+    "Uptrend: act only on oversold readings, to look for longs.",
+    "Downtrend: act only on overbought readings, to look for shorts.",
+    "Sideways: both sides allowed (long on oversold, short on overbought).",
+    "Never fade a trend purely because the oscillator is extreme.",
+    "Settings used: RSI(5) or slow stochastic 5,3,3; shorter lookbacks give more but less reliable signals; choose one oscillator and keep it."
+   ],
+   "tags": [
+    "rsi",
+    "stochastics",
+    "oscillator",
+    "trend",
+    "overbought",
+    "oversold"
+   ],
+   "related": [
+    "Oscillator pullback window",
+    "Trend definition by ADX"
+   ],
+   "chapter": "Tool 5 - Oscillators",
+   "pages": "86-89",
+   "launch_relevance": "Overbought readings during a launch run are normal and should not trigger exits or shorts by themselves; use oversold dips for entries instead."
+  },
+  {
+   "id": "pryor_charting-041",
+   "title": "Oscillator pullback window",
+   "type": "setup",
+   "summary": "Pryor's main use for oscillators is to mark a time window in which to join a longer trend. A pullback that pushes the oscillator to the with-trend extreme opens the window; the actual trigger then comes from price behaviour, not from the oscillator turning.",
+   "rules": [
+    "Uptrend + RSI(5) below 30 (or stochastic %K below 20) = window open for longs.",
+    "Downtrend + RSI(5) above 70 (or %K above 80) = window open for shorts.",
+    "Trigger choices: enter next open; wait for break of the prior bar's extreme in the trend direction; or wait for the next bar to post a lower high (shorts) / higher low (longs).",
+    "Stop: 1 ATR, placed beyond the nearest fractal.",
+    "Oscillator purists can miss strong trends whose pullbacks never reach the extreme zone (IMI case)."
+   ],
+   "tags": [
+    "rsi",
+    "stochastics",
+    "pullback",
+    "entry",
+    "setup",
+    "trend"
+   ],
+   "related": [
+    "Pullback entry trigger: break of prior bar extreme",
+    "Trend-aligned oscillator use"
+   ],
+   "chapter": "Tool 5 - Oscillators",
+   "pages": "89, 93-96, 126-130",
+   "launch_relevance": "A short-RSI dip below 30 inside a confirmed launch uptrend, followed by a break of the prior candle high, is a concrete buy-the-dip rule."
+  },
+  {
+   "id": "pryor_charting-042",
+   "title": "Oscillator plus fractal entry in a range",
+   "type": "setup",
+   "summary": "In a sideways market, an oscillator extreme that coincides with a fractal forming at the edge of the range pinpoints an entry. Not all such trades work; some are stopped quickly, and results depend heavily on the exit, with many range traders trailing aggressively as price crosses the range.",
+   "rules": [
+    "Short: RSI(5) overbought (above 70) while a high fractal forms near the range top; enter on day three as the bar holds a lower high; stop above the fractal.",
+    "Long: RSI(5) oversold (below 30) while a low fractal forms near the range bottom; enter as the third bar holds a higher low; stop below the fractal.",
+    "Begin trailing as soon as profit appears; stop very tight near the opposite boundary."
+   ],
+   "tags": [
+    "rsi",
+    "fractal",
+    "range",
+    "setup",
+    "support-resistance"
+   ],
+   "related": [
+    "Buying support in a range",
+    "Fractal (three-bar swing point)"
+   ],
+   "chapter": "Tool 5 - Oscillators",
+   "pages": "91-92",
+   "launch_relevance": "During post-launch consolidation, an oversold reading coinciding with a higher swing low at range support is a defined mean-reversion entry."
+  },
+  {
+   "id": "pryor_charting-043",
+   "title": "Oscillator signal catalogue",
+   "type": "concept",
+   "summary": "Beyond the pullback-window use, Pryor lists signals other traders take directly from the oscillator. He does not endorse them equally but records them: zone exits, line crossovers, trend lines and chart patterns drawn on the indicator, divergence, and line direction.",
+   "rules": [
+    "RSI buy: crosses up through 30; RSI sell: crosses down through 70.",
+    "Stochastic buy: rises back above 20 and/or %K crosses above %D; sell: falls back below 80 and/or %K crosses below %D; some require both together.",
+    "Both stochastic lines rising = bullish bias; both falling = bearish bias.",
+    "Divergence: price makes a higher high while the oscillator makes a lower high warns of fading upside momentum (and vice versa).",
+    "Trend-line or support/resistance breaks on the oscillator are treated as leading price; Wilder's failure swing is one named pattern."
+   ],
+   "tags": [
+    "rsi",
+    "stochastics",
+    "divergence",
+    "crossover",
+    "oscillator",
+    "signals"
+   ],
+   "related": [
+    "Momentum divergence setup",
+    "Trend-aligned oscillator use"
+   ],
+   "chapter": "Tool 5 - Oscillators",
+   "pages": "86-90",
+   "launch_relevance": "Bearish divergence (new price high, lower oscillator high) is a usable caution flag late in a launch run."
+  },
+  {
+   "id": "pryor_charting-044",
+   "title": "Gaps and island reversals",
+   "type": "definition",
+   "summary": "A gap is a bar whose whole range lies beyond the prior bar's range. Pryor reads a down gap as short-term bearish and expects price to struggle to climb back through it, and an up gap as a sign of strength that should not be refilled. An up gap followed shortly by a down gap after an advance leaves an island reversal, a bearish formation, though in the Carpetright example it had little effect.",
+   "rules": [
+    "Down gap: today's high below yesterday's low; up gap: today's low above yesterday's high.",
+    "A gap in the trend direction supports with-trend entries (BT short example).",
+    "After an up gap in a profitable long, the stop can be raised to the bottom of the gap (344 in the Balfour Beatty trade).",
+    "When bearish context exists against a long, shorten the horizon and take a quick profit (about 1.8R in the example)."
+   ],
+   "tags": [
+    "gap",
+    "island-reversal",
+    "price-action",
+    "trailing-stop"
+   ],
+   "related": [
+    "Candlestick patterns as support and resistance",
+    "Staged stop management after a reversal entry"
+   ],
+   "chapter": "Tool 5 - Oscillators",
+   "pages": "93-96, 120",
+   "launch_relevance": "Crypto trades continuously so true gaps are rare, but a large impulsive candle's base can be treated like a gap floor for stop placement."
+  },
+  {
+   "id": "pryor_charting-045",
+   "title": "Relative strength comparison",
+   "type": "metric",
+   "summary": "Relative strength here means the performance of one instrument against another over a set period, expressed as a percentage difference in the value of equal starting investments. It is unrelated to RSI. The premise is that out- or under-performance itself trends and tends to persist. An instrument can fall and still outperform if the benchmark falls more.",
+   "rules": [
+    "Relative performance = (end value of A - end value of B) / end value of B, from equal starting stakes; e.g. market +20%, sector +14% gives sector -5% relative.",
+    "Lookback: about 1 month for trades of days to weeks; about 3 months for longer holds.",
+    "Starting threshold: 10% out/under-performance versus the broad market; relax to 5-10% when too few candidates qualify.",
+    "Benchmarks for a stock: its sector and a broad all-share index."
+   ],
+   "tags": [
+    "relative-strength",
+    "performance",
+    "selection",
+    "metric"
+   ],
+   "related": [
+    "Top-down selection",
+    "Pairs trade on persisting relative strength"
+   ],
+   "chapter": "Tool 6 - Relative Strength",
+   "pages": "99-102",
+   "launch_relevance": "Rank a new token's return versus its chain/sector basket or BTC over the same window; persistent outperformance is a momentum feature."
+  },
+  {
+   "id": "pryor_charting-046",
+   "title": "Top-down selection",
+   "type": "rule",
+   "summary": "Pryor's principal use of relative strength is a funnel from market to sector to stock. First establish the direction of the overall market; then pick sectors diverging from it in that direction; then pick the stocks leading their sector the same way. It works best when the broad market is trending; in sideways markets many traders should simply wait.",
+   "rules": [
+    "Longs: market in uptrend -> sectors outperforming the index -> stocks outperforming (or at least not lagging) the sector.",
+    "Shorts: market in downtrend -> sectors underperforming the index by 10%+ over a month -> stocks underperforming the sector.",
+    "Examine the weakest (or strongest) member of the chosen sector first (Wincanton at -10% vs sector later halved).",
+    "Sideways market: optional long/short book from strong and weak sectors, or stand aside."
+   ],
+   "tags": [
+    "relative-strength",
+    "selection",
+    "screening",
+    "sector",
+    "trend"
+   ],
+   "related": [
+    "Relative strength comparison",
+    "Seven-tool checklist"
+   ],
+   "chapter": "Tool 6 - Relative Strength",
+   "pages": "102-109",
+   "launch_relevance": "Apply the funnel as market regime -> hot narrative/chain -> strongest new tokens within it, and prefer launches only when the broad market trend agrees."
+  },
+  {
+   "id": "pryor_charting-047",
+   "title": "Pairs trade on persisting relative strength",
+   "type": "setup",
+   "summary": "Conventional pairs trading bets that two normally correlated instruments will converge after their relative performance reaches an extreme. Pryor does the opposite within a sector: long the member outperforming the sector and short the one underperforming, betting the divergence continues. Market and sector exposure roughly cancel.",
+   "rules": [
+    "Mean-reversion version: wait for an extreme spread between correlated names, bet on reversion.",
+    "Pryor's version: long sector outperformer, short sector underperformer, equal exposure; profits if the leadership gap widens.",
+    "Relative-strength lines can also be analysed for breakouts, trend-line breaks and patterns as a lead on price."
+   ],
+   "tags": [
+    "relative-strength",
+    "pairs-trade",
+    "hedge",
+    "setup"
+   ],
+   "related": [
+    "Relative strength comparison",
+    "Top-down selection"
+   ],
+   "chapter": "Tool 6 - Relative Strength",
+   "pages": "103-104, 108",
+   "launch_relevance": "none"
+  },
+  {
+   "id": "pryor_charting-048",
+   "title": "Momentum and Rate of Change indicator",
+   "type": "definition",
+   "summary": "Momentum and Rate of Change both compare the latest close with the close a set number of bars earlier; the first subtracts, the second divides. Pryor uses the ratio form expressed as a percentage. Unlike RSI or stochastics it is unbanded, with no fixed ceiling or floor, which he believes makes it better suited to divergence analysis. It measures the speed of price change, and speed is assumed to change before direction does.",
+   "rules": [
+    "Indicator = 100 x close / close N bars ago (e.g. 101 vs 98 ten bars ago gives 103.1).",
+    "Rising indicator = price gaining faster than it was N bars ago.",
+    "Common N: 10, 12, 20. For divergence work use 25-30 (Pryor: 30 on a three-month daily chart)."
+   ],
+   "tags": [
+    "momentum",
+    "rate-of-change",
+    "roc",
+    "indicator",
+    "oscillator"
+   ],
+   "related": [
+    "Momentum divergence setup"
+   ],
+   "chapter": "Tool 7 - Momentum",
+   "pages": "110-114",
+   "launch_relevance": "N-bar rate of change is the most basic launch momentum feature; a slowing ROC while price still makes highs warns the run is tiring."
+  },
+  {
+   "id": "pryor_charting-049",
+   "title": "Momentum divergence setup",
+   "type": "setup",
+   "summary": "Divergence means price and the indicator disagree. For a bottom, price prints a new low while the momentum indicator's low is higher than its earlier low, showing the decline is decelerating. Pryor finds this works better for long reversals out of downtrends than for tops, and better on a stock whose sector also diverges or is already rising. Because it tries to buy before the downtrend is clearly over, it is only for traders with strict sizing and exits.",
+   "rules": [
+    "Setup: new price low (a fresh low fractal) while Momentum(30) stays above its prior low.",
+    "Entry: first close above the high of the third bar of the low fractal.",
+    "Stop: below the fractal low, or 1 ATR from entry if that is further away.",
+    "Minimum target: 2x initial risk; do not move the initial stop until it is reached.",
+    "Alternative triggers: buy near the fractal low; break of the divergence-day high; indicator exceeding its recent high; price exceeding the latest high fractal.",
+    "Example: entry 237.25, fractal low 218.75, ATR 24, stop 213.25, 2R level 285.25, 8 per point for 192 risk."
+   ],
+   "tags": [
+    "momentum",
+    "divergence",
+    "reversal",
+    "setup",
+    "entry",
+    "fractal"
+   ],
+   "related": [
+    "Momentum and Rate of Change indicator",
+    "Staged stop management after a reversal entry",
+    "Early-entry alternatives"
+   ],
+   "chapter": "Tool 7 - Momentum",
+   "pages": "112-117",
+   "launch_relevance": "Bullish divergence after a post-launch dump (new low on weaker downside ROC) can define a rebound entry with a stop under the swing low."
+  },
+  {
+   "id": "pryor_charting-050",
+   "title": "Staged stop management after a reversal entry",
+   "type": "rule",
+   "summary": "The Balfour Beatty trade illustrates a sequence of stop moves as evidence accumulates. The stop stays put until twice the risk is banked on paper; then it goes to breakeven, creating what Pryor calls a free trade. When price leaves a stagnant range the stop is raised to lock in the 2R level, and after a strength gap it is raised to the base of the gap. Taking the quick 2.3R after four days was equally defensible.",
+   "rules": [
+    "Stage 1: hold the initial stop until price reaches entry + 2R.",
+    "Stage 2: at 2R either exit or move the stop to breakeven.",
+    "Stage 3: on a breakout from the subsequent consolidation, move the stop to the 2R level (falling back into the range would show weakness).",
+    "Stage 4: after an up gap, move the stop to the bottom of the gap.",
+    "Consider a time exit if the trade stalls for weeks and ties up capital.",
+    "Outcome: 4.4R realised versus 5.9R at the absolute high; first 2.3R took 4 days, the rest over two months.",
+    "Other profit-protection choices once well in profit: latest fractal, extreme of the last 2-4 bars, or an ATR trail from the latest close."
+   ],
+   "tags": [
+    "trailing-stop",
+    "exit",
+    "breakeven",
+    "risk-reward",
+    "profit-protection"
+   ],
+   "related": [
+    "Trailing stop discipline",
+    "Gaps and island reversals"
+   ],
+   "chapter": "Tool 7 - Momentum",
+   "pages": "117-121, 131",
+   "launch_relevance": "A staged ratchet (hold to 2R, breakeven, lock 2R on next breakout) is a ready template for managing launch runners."
+  },
+  {
+   "id": "pryor_charting-051",
+   "title": "Early-entry alternatives",
+   "type": "concept",
+   "summary": "Divergence is one of several ways to get into a new trend early. Pryor lists others and repeats that joining an established trend is much easier than catching its start while controlling risk.",
+   "rules": [
+    "Moving-average techniques including crossovers.",
+    "Breakout rules such as buying a new 55-day high.",
+    "Point-and-figure signals on price or relative-strength charts.",
+    "Divergence using other oscillators, notably MACD."
+   ],
+   "tags": [
+    "breakout",
+    "macd",
+    "moving-average",
+    "trend-birth",
+    "divergence"
+   ],
+   "related": [
+    "Momentum divergence setup",
+    "ADX turn-up from below both DI lines"
+   ],
+   "chapter": "Tool 7 - Momentum",
+   "pages": "121-122",
+   "launch_relevance": "N-bar-high breakouts are the most transferable early-trend entry for launches, where 'new high since listing' is the analogue of a 55-day high."
+  },
+  {
+   "id": "pryor_charting-052",
+   "title": "Seven-tool checklist",
+   "type": "rule",
+   "summary": "The closing case study chains the tools into one routine for a short in IMI. Market, sector and stock are each checked with the same trend tests, relative strength narrows the candidates, a pullback supplies the entry, and ATR plus fractals supply stop and size. Visual inspection is the common-sense check at every step.",
+   "rules": [
+    "1. Market: visual trend, ADX criteria met with correct DI order, 4-9-18 stack aligned.",
+    "2. Sector: same trend tests plus 10%+ relative under/out-performance vs market over a month (12% in the example).",
+    "3. Stock: same trend tests, not stronger than its sector for shorts (15% under the market).",
+    "4. Entry: 2-3 bar pullback then break of the prior bar's extreme, or oscillator extreme, or a fresh opposing fractal giving a stop location.",
+    "5. Before entry answer automatically: where is the stop, how many ATR is that, how much is risked, what size results.",
+    "6. Decide the exit rule in advance: target, trailing method, or both."
+   ],
+   "tags": [
+    "checklist",
+    "trading-plan",
+    "trend",
+    "relative-strength",
+    "entry",
+    "position-sizing"
+   ],
+   "related": [
+    "Top-down selection",
+    "Trend definition by ADX",
+    "Pullback entry trigger: break of prior bar extreme",
+    "Bet size formula"
+   ],
+   "chapter": "Case Studies",
+   "pages": "123-131",
+   "launch_relevance": "The same staged checklist (market regime, narrative strength, token trend, dip trigger, stop/size, exit plan) can structure a launch-scoring pipeline."
+  },
+  {
+   "id": "pryor_charting-053",
+   "title": "Give-back limit of 2R",
+   "type": "rule",
+   "summary": "In the IMI short the open profit peaked at 5.5 times the initial risk. Pryor's personal rule caps how much open profit he will hand back, so he set a tight stop a few points beyond the latest fractal high and was taken out at 3.7R. A longer-term trader could justifiably have stayed, since both trend tools were still intact.",
+   "rules": [
+    "Do not surrender more than 2x initial risk from peak open profit.",
+    "Once well in profit, ensure the stop guarantees at least 2R.",
+    "Place the tight stop slightly beyond the most recent opposing fractal (3 points above in the example).",
+    "Example: short 376.25, stop 400.25 (1 ATR = 24), exit 288, result 3.7R."
+   ],
+   "tags": [
+    "exit",
+    "profit-protection",
+    "trailing-stop",
+    "r-multiple",
+    "risk-reward"
+   ],
+   "related": [
+    "Fractal trailing stop",
+    "Exit efficiency ratio"
+   ],
+   "chapter": "Case Studies",
+   "pages": "131-133",
+   "launch_relevance": "A max-giveback rule in R units is a simple guard against round-tripping a launch gain."
+  },
+  {
+   "id": "pryor_charting-054",
+   "title": "Exit efficiency ratio",
+   "type": "metric",
+   "summary": "To judge exit timing, compare the profit actually captured with the maximum that was available during the move, both in multiples of initial risk. In the case study 3.7R was kept out of a possible 6.8R, about 54%. Whether that is acceptable depends on style, and one trade proves nothing; the figure must be tracked across many trades.",
+   "rules": [
+    "Exit efficiency = realised R / maximum favourable R available.",
+    "Review a series of trades for whether exits are consistently too early or too late.",
+    "Remember the trade-off: holding for more raises the chance of giving back what is already won."
+   ],
+   "tags": [
+    "exit",
+    "metric",
+    "trade-review",
+    "r-multiple",
+    "journal"
+   ],
+   "related": [
+    "Give-back limit of 2R",
+    "Trade review and non-indicator factors"
+   ],
+   "chapter": "Case Studies",
+   "pages": "134",
+   "launch_relevance": "Tracking realised R versus maximum favourable excursion per launch trade shows whether exit rules are leaving too much or giving back too much."
+  },
+  {
+   "id": "pryor_charting-055",
+   "title": "Trade review and non-indicator factors",
+   "type": "psychology",
+   "summary": "Pryor ends by stressing that indicators only assist entries and exits. Results hinge at least as much on bet size, discipline and psychology, on having exit rules and following them, and on reviewing completed trades for lessons. Several examples also show that tools conflict and judgement is unavoidable.",
+   "rules": [
+    "Write exit rules before entering and check afterwards whether they were followed.",
+    "Periodically review entries (timing) and exits (too early, too late).",
+    "Expect conflicting signals; weigh evidence for and against rather than waiting for unanimity.",
+    "No single indicator solves trading; combine tools and keep risk small."
+   ],
+   "tags": [
+    "psychology",
+    "discipline",
+    "trade-review",
+    "journal",
+    "trading-plan"
+   ],
+   "related": [
+    "Exit efficiency ratio",
+    "Structured approach and a small toolkit"
+   ],
+   "chapter": "Case Studies",
+   "pages": "45, 95, 134-135",
+   "launch_relevance": "Launch trading rewards rule-following and post-trade review more than any single signal; log every trade's plan versus execution."
+  }
+ ]
+}

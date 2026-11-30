@@ -1,0 +1,1560 @@
+{
+ "book": {
+  "id": "fabozzi_short",
+  "title": "Short Selling: Strategies, Risks, and Rewards",
+  "author": "Frank J. Fabozzi (ed.)"
+ },
+ "cards": [
+  {
+   "id": "fabozzi_short-p2-001",
+   "title": "Generic short constraints, not borrow cost, sustain manias",
+   "type": "concept",
+   "summary": "During the 1999-2000 tech bubble, stock-loan frictions explained only a few extreme cases; on average internet stocks cost only about 1% a year more to short than other stocks, and the index could be shorted freely via futures or ETFs. The broader overpricing therefore came from pessimists' unwillingness to short: fear of fundamental and noise-trader risk, plus long-only mandates. A small minority of willing shorts was simply too small to pull prices back to rational values.",
+   "rules": [
+    "Do not infer 'fairly priced' from 'cheap to borrow': low borrow cost does not mean pessimists are actually expressing their view",
+    "Overpricing requires two ingredients together: a short constraint (mechanical or behavioral) AND either irrational buyers or disagreement",
+    "Treat widespread reluctance to short (risk limits, mandates) as an effective short constraint even when lending markets function"
+   ],
+   "tags": [
+    "short-selling",
+    "overvaluation",
+    "short-sale-constraints",
+    "bubble",
+    "limits-to-arbitrage"
+   ],
+   "related": [
+    "Miller divergence of opinion",
+    "Noise trader risk",
+    "Palm/3Com carve-out"
+   ],
+   "chapter": "Ch. 7 Short Sale Constraints and Overpricing",
+   "pages": "219-222",
+   "launch_relevance": "New tokens usually have no borrow or perp market at all at launch, so price reflects only optimists; treat the absence of a shorting venue as a structural overvaluation factor."
+  },
+  {
+   "id": "fabozzi_short-p2-002",
+   "title": "Miller's two overpricing amplifiers: short history and high visibility",
+   "type": "concept",
+   "summary": "Divergence of opinion, which drives overpricing when shorts are constrained, is greatest for assets with little operating history or intangible prospects, because optimists cannot be contradicted by facts. It is amplified by visibility: well-known, heavily publicised names attract more optimists into the buyer pool. Survey evidence showed people who used the internet expected higher returns from internet stocks and held more of them.",
+   "rules": [
+    "Overpricing risk score rises with: (a) short or no track record, (b) intangible or untestable prospects, (c) heavy publicity / consumer familiarity",
+    "Familiarity with a product is not evidence about the value of its security; discount bullishness sourced from users"
+   ],
+   "tags": [
+    "overvaluation",
+    "divergence-of-opinion",
+    "hype",
+    "ipo",
+    "short-sale-constraints"
+   ],
+   "related": [
+    "Winner's curse",
+    "Greater fool theory",
+    "New issue underperformance"
+   ],
+   "chapter": "Ch. 7 Short Sale Constraints and Overpricing",
+   "pages": "219-220",
+   "launch_relevance": "A freshly launched, heavily shilled token with no history is the textbook maximum-divergence case: the marginal buyer is the most optimistic, so score hype plus zero track record as an overpricing flag."
+  },
+  {
+   "id": "fabozzi_short-p2-003",
+   "title": "Greater-fool signature: overvalued-but-rising consensus with high volume",
+   "type": "psychology",
+   "summary": "The Harrison-Kreps resale-option model predicts that bubbles show three things at once: very high turnover, high dispersion of beliefs, and broad agreement that prices are too high in the long run yet will keep rising short term. All three appeared in 1999-2000: NASDAQ volume more than doubled from January 1999 into the peak period, disagreement measures peaked with prices in early 2000, and surveys showed roughly 70% calling the market overvalued while about 70% simultaneously expected further gains.",
+   "rules": [
+    "Bubble diagnostic = (turnover surging) AND (belief dispersion high) AND (majority says overvalued yet expects higher prices)",
+    "When buyers justify purchases by expected resale rather than value, classify the regime as greater-fool and shorten holding horizons"
+   ],
+   "tags": [
+    "bubble",
+    "psychology",
+    "volume",
+    "overvaluation",
+    "sentiment"
+   ],
+   "related": [
+    "Harrison-Kreps speculative premium",
+    "Divergence of opinion"
+   ],
+   "chapter": "Ch. 7 Short Sale Constraints and Overpricing",
+   "pages": "220-221",
+   "launch_relevance": "Extreme turnover relative to float combined with chat sentiment of 'it's a scam but it will pump' is the greater-fool signature; trade it only as momentum with a hard exit, never as value."
+  },
+  {
+   "id": "fabozzi_short-p2-004",
+   "title": "Issuance as a substitute for short selling",
+   "type": "concept",
+   "summary": "When an asset class is overpriced and shorting is risky, the safer way to sell overpriced paper to optimists is to create new supply: issue stock or launch a competing company. Both shorting and issuance raise the quantity available to optimists in response to high prices. The 1998-2000 issuance wave, and later evidence that underwriters privately thought new issues were overvalued, fit this reading.",
+   "rules": [
+    "A surge of new issuance / copycat listings in a hot sector is evidence insiders consider the sector overpriced",
+    "Rising supply is the mechanism that eventually ends constrained-short overpricing: track net new supply as a bearish factor"
+   ],
+   "tags": [
+    "overvaluation",
+    "issuance",
+    "supply",
+    "ipo",
+    "bubble"
+   ],
+   "related": [
+    "Lockup expiration",
+    "Float expansion",
+    "Short sale constraints"
+   ],
+   "chapter": "Ch. 7 Short Sale Constraints and Overpricing",
+   "pages": "221-222",
+   "launch_relevance": "A flood of copycat tokens and fork launches in a narrative is the crypto form of issuance arbitrage: it signals narrative overvaluation and dilutes demand for the original."
+  },
+  {
+   "id": "fabozzi_short-p2-005",
+   "title": "Passive investors gain little from shorting; active investors can",
+   "type": "concept",
+   "summary": "In CAPM equilibrium with homogeneous beliefs nobody holds a short position, and even with realistic borrowing/lending spreads a passive investor can reach every efficient point with long-only holdings plus cash or margin. A short position improves a long-only portfolio only if an asset exists with zero or negative expected return that is positively correlated with everything else, which is a disequilibrium (overpricing) condition. Finding such assets is by definition an active, information-based task.",
+   "rules": [
+    "Short only when you hold a specific informational edge about overpricing; otherwise index",
+    "A valid short candidate = expected return <= 0 AND positive correlation with the rest of the book (it then cuts variance and may add return)",
+    "Zero-beta CAPM: without risk-free borrowing, aggressive investors finance extra market exposure by shorting the zero-beta portfolio"
+   ],
+   "tags": [
+    "short-selling",
+    "portfolio-theory",
+    "capm",
+    "long-short",
+    "diversification"
+   ],
+   "related": [
+    "Zero-beta CAPM",
+    "Efficient frontier",
+    "Enhanced indexing"
+   ],
+   "chapter": "Ch. 8 How Short Selling Expands the Investment Opportunity Set",
+   "pages": "224-234",
+   "launch_relevance": "none"
+  },
+  {
+   "id": "fabozzi_short-p2-006",
+   "title": "Three long-short architectures: enhanced index, long-plus-short, integrated",
+   "type": "concept",
+   "summary": "Active investors can add shorts in three ways. Enhanced indexing keeps a passive long index and runs a separate active short-only sleeve, which both hedges the index and lets negative views be fully expressed (a long-only manager can underweight a 0.1%-weight stock by only 0.1%). Long-plus-short runs separately managed active long and short books. An integrated long-short portfolio optimises all positions jointly using every pairwise correlation, giving the best ex ante Sharpe but demanding the most forecasting skill and monitoring.",
+   "rules": [
+    "Pick the structure that matches where your forecasting skill is: short-side only -> enhanced index; both sides but separately -> long-plus-short; full covariance skill -> integrated",
+    "Shorts used as leverage for longs are riskier than long margin: an adverse move or recall can be far more costly",
+    "Short positions have unpredictable duration (recall, transitory mispricing) and need more active monitoring than longs"
+   ],
+   "tags": [
+    "long-short",
+    "portfolio-construction",
+    "short-selling",
+    "hedging",
+    "sharpe-ratio"
+   ],
+   "related": [
+    "Information ratio",
+    "Long-only underweight constraint",
+    "Recall risk"
+   ],
+   "chapter": "Ch. 8 How Short Selling Expands the Investment Opportunity Set",
+   "pages": "234-238, 246-247, 250-251",
+   "launch_relevance": "For a launch-trading book, a simple hedge sleeve (short majors or perps) against long launch exposure mirrors the enhanced-index structure; small caps are where the inability to express negative views costs most."
+  },
+  {
+   "id": "fabozzi_short-p2-007",
+   "title": "Margin and escrow arithmetic for short positions",
+   "type": "rule",
+   "summary": "Under Regulation T a short seller's sale proceeds stay in escrow with the broker and an additional 50% of the proceeds must be posted as margin, so shorts do not freely finance longs as textbook 'weights sum to one' optimisation assumes. With both sides at 50% margin, $1 of equity supports at most a 1.5 long / -0.5 short mix with zero net borrowing; escrowed proceeds plus short margin act as forced lending. Trying to lever further shrinks the proportion that can be short and pulls the portfolio off the optimal mix. Some hedge funds bypass this via broker financing, running $2 long and $1 short per $1 of capital.",
+   "rules": [
+    "Short margin = equity / short liability >= 50% initially; long margin = equity / assets >= 50%",
+    "Unadjusted weight = position / equity; adjusted weight = |position| / sum of |positions| (applied to total investable dollars, not equity)",
+    "Three-step optimisation: (1) find optimal risky long/short mix, (2) choose leverage/lending by risk aversion, (3) check margin feasibility and, if violated, take the nearest feasible portfolio",
+    "Retail shorts usually earn no interest on escrowed proceeds, and institutions earn a rebate below the risk-free rate, so realised Sharpe sits below the theoretical line"
+   ],
+   "tags": [
+    "margin",
+    "short-selling",
+    "leverage",
+    "position-sizing",
+    "long-short"
+   ],
+   "related": [
+    "Regulation T",
+    "Short rebate",
+    "Lintnerian short-sale definition"
+   ],
+   "chapter": "Ch. 8 How Short Selling Expands the Investment Opportunity Set",
+   "pages": "231-233, 239-246, 251",
+   "launch_relevance": "On perps the analogue is collateral locked against the short plus funding paid: size token shorts on collateral actually required and the carry, not on notional weights."
+  },
+  {
+   "id": "fabozzi_short-p2-008",
+   "title": "Estimation error can make a no-short constraint beneficial",
+   "type": "risk",
+   "summary": "Ex post efficient portfolios are full of shorts: about half the names in 15-stock tests, 89 of 90 minimum-variance portfolios, and 30% to 50% of holdings as the universe grows from 25 to 200 stocks, with some weights as extreme as 24%. But these may be artefacts of noisy mean and covariance estimates, since names with the highest estimated covariances get big negative weights. Jagannathan and Ma found that banning shorts bounds this error and can improve out-of-sample results, while Levy and Ritov found unconstrained Sharpe ratios more than double the constrained ones in 100-stock simulations when inputs are accurate.",
+   "rules": [
+    "Benefit of allowing shorts = specification gain minus estimation-error cost; the noisier your inputs, the more you should cap or forbid optimiser-driven shorts",
+    "Never trust extreme optimiser weights (long or short) derived from historical sample covariances; shrink or constrain them",
+    "The cost of a long-only constraint grows with the number of assets in the universe"
+   ],
+   "tags": [
+    "portfolio-optimization",
+    "estimation-error",
+    "risk",
+    "long-short",
+    "backtesting"
+   ],
+   "related": [
+    "Mean-variance optimization",
+    "Shrinkage estimators",
+    "Sharpe ratio"
+   ],
+   "chapter": "Ch. 8 How Short Selling Expands the Investment Opportunity Set",
+   "pages": "248-250",
+   "launch_relevance": "Launch tokens have almost no return history, so any correlation or volatility-based sizing is dominated by estimation error; use hard caps per position rather than optimiser outputs."
+  },
+  {
+   "id": "fabozzi_short-p2-009",
+   "title": "Short interest ratio (SIR) vs. relative short interest (RSI)",
+   "type": "metric",
+   "summary": "Two standard intensity measures exist. SIR (days to cover) divides aggregate short interest by average daily volume, usually over the prior four weeks; RSI divides short interest by total shares outstanding. US exchanges compiled the data once a month (as of the 15th) and released it days later, so it is stale by design. Most stocks carry very little short interest: the typical RSI in 1995-1999 was under 0.5%, and even the top quintile averaged only 3-4%.",
+   "rules": [
+    "SIR = shares short / average daily volume (approx. 4-week window) = days needed to cover",
+    "RSI = shares short / shares outstanding; for squeeze analysis prefer shares short / tradable float",
+    "Benchmarks from the studies: RSI >= 0.5% = 'targeted'; RSI ~2.5% = roughly the 95th percentile historically",
+    "Press tables listed only names with very large levels or changes, so published lists are an incomplete sample"
+   ],
+   "tags": [
+    "short-interest",
+    "metric",
+    "days-to-cover",
+    "short-selling",
+    "float"
+   ],
+   "related": [
+    "Days to cover",
+    "Float",
+    "Short squeeze"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales",
+   "pages": "252-254, 263",
+   "launch_relevance": "The token analogues are perp open interest divided by circulating float and by daily spot volume; compute both to judge how crowded and how hard-to-exit the short side is."
+  },
+  {
+   "id": "fabozzi_short-p2-010",
+   "title": "Four categories of short-sale constraint",
+   "type": "definition",
+   "summary": "Constraints on shorting come in four kinds: the direct fee for borrowing shares, the difficulty or impossibility of locating a borrow, the risk that the position cannot be kept open (recall or margin call), and legal or institutional prohibitions such as tick rules and mandates. The first three are the true 'costs' borne by a short seller. Additional burdens include posting 50% margin, leaving proceeds as collateral, and reimbursing dividends; the rebate can even turn negative on in-demand names.",
+   "rules": [
+    "Total short cost = loan fee + forgone interest on proceeds + dividends owed + expected cost of forced early cover",
+    "A short thesis must survive long enough to be realised: discount expected profit by the probability of recall or margin-forced exit",
+    "Negative rebate (short pays interest to lender) = loan fee exceeds cost of funds = extreme borrow demand"
+   ],
+   "tags": [
+    "short-selling",
+    "short-sale-constraints",
+    "borrow-cost",
+    "rebate",
+    "recall-risk"
+   ],
+   "related": [
+    "Rebate rate",
+    "Specials",
+    "Uptick rule"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales",
+   "pages": "254-255, 268",
+   "launch_relevance": "For tokens map these to: funding rate (fee), existence of a perp or lending market (locate), liquidation and auto-deleveraging risk (maintenance), and exchange restrictions."
+  },
+  {
+   "id": "fabozzi_short-p2-011",
+   "title": "Diamond-Verrecchia: unexpected short interest is bad news",
+   "type": "concept",
+   "summary": "Because shorting is costly, uninformed and liquidity sellers are screened out, so the pool of short sales is disproportionately informed. A larger-than-expected rise in short interest therefore reveals that more past selling than assumed came from informed bears, and prices should fall. The model does not need persistent overpricing; it relies on surprises, predicts left-skewed returns and wider spreads in heavily shorted names, and implies slower adjustment to bad news than to good.",
+   "rules": [
+    "Signal is the surprise in short interest, not the level: model expected short interest and trade the residual",
+    "Shorts opened for hedging or arbitrage carry little information; strip them out before reading the signal",
+    "Expect larger downside jumps and wider bid-ask spreads in names under heavy short pressure",
+    "A long quiet period in a short-constrained asset makes the next informed trade more likely to be bad news"
+   ],
+   "tags": [
+    "short-interest",
+    "information",
+    "short-selling",
+    "market-efficiency",
+    "skewness"
+   ],
+   "related": [
+    "Miller overpricing hypothesis",
+    "Informed trading",
+    "Bid-ask spread"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales",
+   "pages": "255-257, 271",
+   "launch_relevance": "A sudden unexplained jump in perp short open interest on a new token, not attributable to basis or airdrop hedging, should be read as informed bearish flow."
+  },
+  {
+   "id": "fabozzi_short-p2-012",
+   "title": "Technician's bullish view of short interest and why it fails",
+   "type": "concept",
+   "summary": "Traditional technical analysis treats high short interest as a buy signal on two grounds: shorts are latent demand that must be bought back (and may be forced to), and shorts supposedly pile in late during long declines, marking capitulation. The evidence rejects the second premise, since short interest rises after price gains rather than after declines, and long-run returns of heavily shorted stocks are sharply negative. The chapter concludes the bullish view is really a fear of recalls and squeezes dressed up as a signal.",
+   "rules": [
+    "Do not buy merely because short interest is high; the only valid reason to own such a name is a specific expected squeeze catalyst",
+    "Short sellers are contrarians: short interest rises after strong returns (they bet on mean reversion down), not after sell-offs",
+    "Late entrants to a crowded short are likeliest to be the least informed; avoid adding shorts after a long decline with already-high short interest"
+   ],
+   "tags": [
+    "short-interest",
+    "technical-analysis",
+    "short-squeeze",
+    "contrarian",
+    "sentiment"
+   ],
+   "related": [
+    "Short squeeze",
+    "Latent demand",
+    "Mean reversion"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales",
+   "pages": "256-260, 273-274",
+   "launch_relevance": "Heavy shorting of a new token is not by itself a long signal; go long against shorts only when float is tight and a concrete squeeze trigger exists."
+  },
+  {
+   "id": "fabozzi_short-p2-013",
+   "title": "Short squeeze and corner mechanics",
+   "type": "risk",
+   "summary": "A squeeze forces shorts to buy back at a loss, either because lenders recall shares with no replacement borrow or because rising prices trigger margin calls and fear-driven covering. Buyers, large holders, or the company itself can deliberately bid a heavily shorted name up to start the chain. In a corner, one party controls enough deliverable supply that shorts must cover with it at rising prices: the Hunt brothers held about half of deliverable silver in 1979 and drove price roughly tenfold to $50 before it collapsed back to $10 and bankrupted them. Martha Stewart Living rallied from about $9 to $13.39 in six weeks with over half the float short.",
+   "rules": [
+    "Squeeze risk rises with: shares short / float, concentration of float in few hands, and thin daily volume",
+    "Short interest above ~50% of tradable float = extreme squeeze risk regardless of fundamentals",
+    "Corners end badly for the cornerer too: the price collapses once forced buying is exhausted, so do not hold through the peak",
+    "Screen for declining short interest/float over three months before entering a short: fewer co-shorts means lower squeeze odds"
+   ],
+   "tags": [
+    "short-squeeze",
+    "risk",
+    "corner",
+    "float",
+    "manipulation"
+   ],
+   "related": [
+    "Recall risk",
+    "Margin call",
+    "Crowded short"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales; Ch. 10 Spotting Clues in Qs",
+   "pages": "257, 273-274, 287",
+   "launch_relevance": "Low-float tokens where insiders control most supply are natural corners: perp shorts can be liquidated in a cascade by a holder who controls spot, so never short when a few wallets hold the float."
+  },
+  {
+   "id": "fabozzi_short-p2-014",
+   "title": "Short-term predictive power of short interest is weak",
+   "type": "metric",
+   "summary": "Early studies found no reliable one-month prediction from levels or changes in short interest, partly because hedging and arbitrage shorts (convertible, merger, pairs, tax-driven shorting against the box) dilute the informative trades. The cleanest results come from large percentage jumps: increases of 100% or more in non-optioned stocks produced a significant but small drop of just under 0.5% over 5 to 9 days, and shorting the largest percentage risers earned over 1% excess in the following month, about double the return from sorting on levels or SIR. The biggest simple share increases actually outperformed.",
+   "rules": [
+    "Rank by percent change in short interest, not absolute change or level, for short-horizon signals",
+    "Require a large jump (e.g. >= 100% month over month) and no listed options for the cleanest signal",
+    "Expect only ~0.5% over a week or ~1% over a month: economically marginal after costs",
+    "About 1% of the move leaks between data collection and publication; published data arrives late"
+   ],
+   "tags": [
+    "short-interest",
+    "signal",
+    "event-study",
+    "short-selling",
+    "backtesting"
+   ],
+   "related": [
+    "Diamond-Verrecchia",
+    "Short spike",
+    "Options and short interest"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales",
+   "pages": "258-262, 266",
+   "launch_relevance": "Use percent change in short open interest rather than its raw level as the feature, and expect the edge to be small and partly front-run before data is visible."
+  },
+  {
+   "id": "fabozzi_short-p2-015",
+   "title": "Sustained high short interest predicts large long-run underperformance",
+   "type": "metric",
+   "summary": "When short interest relative to shares outstanding stays high, later returns are strongly negative over years rather than days. NYSE/AMEX stocks at or above the 95th percentile of RSI (about 2.5%) in 1976-1993 earned roughly -18% size-adjusted while at that level and a further -23% over the next two years, worse if heavily shorted for more than one month. On NASDAQ (1988-1994), names with RSI of 2.5% or more earned about -6.6% and -8.8% excess over one and two years, then another -7.3% and -11.2% after dropping below the threshold, and they delisted or liquidated more often than matched firms.",
+   "rules": [
+    "Accumulated, persistent RSI is a strong sell/avoid signal even if you cannot short",
+    "Higher RSI and longer persistence imply more negative subsequent returns",
+    "The correction is slow (months to two years), so size for holding time and recall risk",
+    "Signal weakened after 1994 as hedge funds both traded on and obscured it"
+   ],
+   "tags": [
+    "short-interest",
+    "overvaluation",
+    "long-horizon",
+    "short-selling",
+    "empirical"
+   ],
+   "related": [
+    "Miller overpricing hypothesis",
+    "Asquith-Meulbroek",
+    "Delisting risk"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales",
+   "pages": "263-265, 268, 273",
+   "launch_relevance": "Persistent heavy short positioning in a token that keeps trading is a signal to exit longs; smart shorts tend to be right over months even when painful over days."
+  },
+  {
+   "id": "fabozzi_short-p2-016",
+   "title": "Options relax short constraints and blur the short-interest signal",
+   "type": "concept",
+   "summary": "Buying puts or writing calls is a cheaper synthetic short, so bearish information can enter via option prices before it appears in short interest, and market makers hedging written puts turn that demand into actual short sales. Stocks with listed options have higher short interest, and when options are first listed the stock price tends to drop and short interest rises, with larger declines for high-beta, high-disagreement names. Yet for the hardest-to-borrow stocks puts are scarce, dear and illiquid: under 2% of names at the 95th RSI percentile had listed puts.",
+   "rules": [
+    "Short-interest announcements move non-optioned stocks but not optioned ones; down-weight the signal where derivatives exist",
+    "Puts priced richer than calls on a high-RSI name confirm binding short constraints",
+    "The opening of a derivative venue on a previously unshortable asset is a bearish event for that asset",
+    "Options have fixed expiry; a direct short has no expiry but carries recall risk"
+   ],
+   "tags": [
+    "options",
+    "short-sale-constraints",
+    "short-interest",
+    "overvaluation",
+    "derivatives"
+   ],
+   "related": [
+    "Put-call parity",
+    "Synthetic short",
+    "Danielson-Sorescu option listings"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales",
+   "pages": "261-265",
+   "launch_relevance": "The first perp or futures listing of a new token removes the short constraint and tends to deflate price, most for the most volatile, most disputed tokens; treat perp listing as a bearish catalyst."
+  },
+  {
+   "id": "fabozzi_short-p2-017",
+   "title": "What short sellers target and what they avoid",
+   "type": "setup",
+   "summary": "Short sellers systematically pick stocks with low cash-flow-to-price, earnings-to-price, book-to-market and value-to-market ratios, and those whose prices have recently run ahead of fundamentals, then profit as the ratios mean-revert over the following year. They refine the screen by skipping names that are costly to short (small, low institutional ownership, high dividends) and names whose rich multiples are justified by growth or whose weak fundamentals are already reflected. Float proxies such as market cap and turnover explain nearly 60% of the cross-sectional variation in short interest.",
+   "rules": [
+    "Candidate = low fundamentals-to-price AND recent price run-up AND liquid enough to borrow",
+    "Exclude: tiny floats, low lendable supply, high carry (dividends), and justified growth premiums",
+    "Targets of short spikes look normal on fundamentals beforehand but show earnings deterioration within the following year",
+    "Excess returns after a short spike are more negative the larger the pre-spike price run-up"
+   ],
+   "tags": [
+    "short-selling",
+    "overvaluation",
+    "valuation",
+    "mean-reversion",
+    "screening"
+   ],
+   "related": [
+    "Value ratios",
+    "Short spike",
+    "Borrow availability"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales",
+   "pages": "264, 266-267, 272",
+   "launch_relevance": "For tokens, the equivalent screen is fully diluted valuation far above usage or revenue after a sharp run-up, restricted to tokens liquid enough to short without squeeze exposure."
+  },
+  {
+   "id": "fabozzi_short-p2-018",
+   "title": "Two-dimensional overpricing test: constraint plus dispersion",
+   "type": "rule",
+   "summary": "Miller's theory needs both a binding short constraint and wide disagreement, so tests should condition on both. Using RSI as the constraint proxy and return variance plus turnover as disagreement proxies, constrained high-dispersion stocks in 1988-1999 had a raw one-year return near zero and an excess return near -20%, while neither variable alone produced significant underperformance. The effect was milder where options traded, and much of it could not be arbitraged because the shares were costly or impossible to borrow.",
+   "rules": [
+    "Overpricing flag = (shorting constrained) AND (high return volatility OR high turnover); require both",
+    "Expected one-year excess return for flagged names in the study: about -20%",
+    "Presence of a derivatives market reduces the effect",
+    "Low short interest does not prove low constraint: some names have little short interest precisely because shorting is too costly"
+   ],
+   "tags": [
+    "overvaluation",
+    "short-sale-constraints",
+    "divergence-of-opinion",
+    "volatility",
+    "turnover"
+   ],
+   "related": [
+    "Miller overpricing hypothesis",
+    "Boehme-Danielson-Sorescu",
+    "Turnover"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales",
+   "pages": "267, 271",
+   "launch_relevance": "Score a launch token as most overpriced when it is unshortable and simultaneously shows extreme volatility and turnover; either feature alone is a much weaker signal."
+  },
+  {
+   "id": "fabozzi_short-p2-019",
+   "title": "Short spikes: entry point with profits concentrated in long holds",
+   "type": "setup",
+   "summary": "Abnormally large jumps in short interest give a small negative announcement reaction and a cumulative excess return of about -5% until short interest normalises. Positions that normalise within four months earn only about -1%, all in the month of reversion; most of the profit comes from the third of cases that take more than nine months. Returns are larger without listed options, with RSI above 2.5%, and before 1994. The trade therefore pays mainly those who can keep a hard-to-hold short open.",
+   "rules": [
+    "Enter on a sustained short spike; plan for a holding period of 9+ months for the bulk of the edge",
+    "Favour spikes with RSI > 2.5%, no options, and a large prior price run-up",
+    "Budget for borrow recall and squeeze risk over the long hold; small quick profits are the norm otherwise"
+   ],
+   "tags": [
+    "short-interest",
+    "short-selling",
+    "setup",
+    "holding-period",
+    "empirical"
+   ],
+   "related": [
+    "Pownall-Simko",
+    "Recall risk",
+    "Limits to arbitrage"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales",
+   "pages": "267-268, 273",
+   "launch_relevance": "A sustained jump in short open interest after a parabolic launch run is a valid short entry, but funding and squeeze risk over a long hold usually eat the edge; size small."
+  },
+  {
+   "id": "fabozzi_short-p2-020",
+   "title": "Stock-loan market facts: specials, fees, recall",
+   "type": "metric",
+   "summary": "Data from a large lender in 2000-2001 show most stocks are cheap to borrow: the value-weighted loan fee was about 0.25%, fewer than 10% of stocks were 'specials' with fees above 1%, specials averaged 4.3%, and under 1% of all stocks had negative rebates. In the top short-interest decile the mean fee was about 1.8% with a third on special. Only about 2% of loans were recalled in a typical month, but recalls cluster when lenders get bad news and want to sell or reprice. Loan fees are sticky, so in-demand shares may be rationed before fees rise.",
+   "rules": [
+    "Special = loan fee > 1%; treat as a marker of binding short demand and likely overpricing",
+    "Low or negative rebate names have high market-to-book and low subsequent returns",
+    "Recall probability is low unconditionally but spikes exactly when the thesis starts to work; get in before the borrow becomes crowded",
+    "A cheap locked borrow that later becomes popular is the most likely to be recalled; know who your lender is"
+   ],
+   "tags": [
+    "borrow-cost",
+    "stock-lending",
+    "recall-risk",
+    "short-selling",
+    "specials"
+   ],
+   "related": [
+    "Rebate rate",
+    "D'Avolio",
+    "Noise trader risk"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales",
+   "pages": "268-270, 274",
+   "launch_relevance": "Deeply negative perp funding or a perp trading well below spot is the 'special' signal for a token: it confirms crowded short demand and typically precedes poor spot returns, but makes the short expensive."
+  },
+  {
+   "id": "fabozzi_short-p2-021",
+   "title": "Transparency of short sales: informative but manipulable",
+   "type": "concept",
+   "summary": "Where short sales are disclosed in real time (Australia, 1994-1996), prices fell about 0.2% within 15 minutes or 20 trades of a short sale, with smaller reactions to hedging-related shorts; US daily data also show shorts anticipate earnings surprises. But the reaction comes from others copying the perceived information, which invites 'ganging up' and manipulation and could make the marginal short a noise trader. Transparency also cannot fix persistent overpricing caused by the cost of shorting itself.",
+   "rules": [
+    "Visible short flow moves price immediately; assume fast followers will copy and front-run",
+    "Distinguish informed short flow from coordinated pile-ons before following it",
+    "Disclosure addresses temporary mispricing only; structural short constraints keep assets overpriced regardless"
+   ],
+   "tags": [
+    "transparency",
+    "short-selling",
+    "manipulation",
+    "market-microstructure",
+    "information"
+   ],
+   "related": [
+    "Diamond-Verrecchia",
+    "Bear raid",
+    "Noise traders"
+   ],
+   "chapter": "Ch. 9 The Information Content of Short Sales",
+   "pages": "271-272",
+   "launch_relevance": "On-chain and perp positions are fully transparent, so visible large shorts get copied or hunted; treat publicly visible whale shorts as both signal and squeeze target."
+  },
+  {
+   "id": "fabozzi_short-p2-022",
+   "title": "Buy stress, short comfort",
+   "type": "psychology",
+   "summary": "The Elm Ridge approach avoids competing for popular, easy-to-understand growth stories and instead shorts names where a comfortable consensus has lowered vigilance. Analysts are rewarded for avoiding blame rather than maximising expected return, so they herd into stories that are working, read each new fact as confirmation, and grow more confident as price rises. The short thesis is that the company is quietly mortgaging its future to keep the expected trajectory, so the gap between reported numbers and real business widens until it breaks.",
+   "rules": [
+    "Target crowded, beloved stories where holders have stopped checking the details",
+    "The evidence is rarely overwhelming; act on accumulating inconsistencies rather than waiting for proof",
+    "A rising price increases holders' confidence and lowers scrutiny: this is when hidden deterioration is most ignored",
+    "The payoff grows with the size of the reality gap, provided you survive and keep scaling in"
+   ],
+   "tags": [
+    "psychology",
+    "contrarian",
+    "short-selling",
+    "confirmation-bias",
+    "herding"
+   ],
+   "related": [
+    "Confirmation bias",
+    "Consensus crowding",
+    "Earnings quality"
+   ],
+   "chapter": "Ch. 10 Spotting Clues in Qs",
+   "pages": "278-280",
+   "launch_relevance": "The most comfortable, universally praised launches are where nobody audits tokenomics or on-chain flows; look there for unlock, insider-selling and fake-volume evidence the crowd ignores."
+  },
+  {
+   "id": "fabozzi_short-p2-023",
+   "title": "Earnings before bad stuff (EBBS)",
+   "type": "risk",
+   "summary": "Pro forma earnings let management keep the results of good decisions in the headline number while labelling the costs of bad ones as nonrecurring. Typical forms: booking sales to customers who cannot pay and writing off the receivable later; running plants full to spread fixed costs over unsold inventory, then writing the inventory down (and sometimes reselling it at a profit, counting the gain twice); and excluding closed ventures. The do-over incentive encourages reckless bets, and 2000-2002 'nonrecurring' charges totalled about $50 per S&P share, more than the prior 30 years combined.",
+   "rules": [
+    "Red flag: 'one-time' charges that recur; track charges as a percent of revenue over several years",
+    "Treat a nonrecurring write-off as a reversal of earlier overstated profit and restate history accordingly",
+    "Heavy reliance on pro forma metrics means consensus numbers do not describe the real business",
+    "Gross margin rising while inventory builds = fixed costs parked in the warehouse"
+   ],
+   "tags": [
+    "earnings-quality",
+    "red-flags",
+    "accounting",
+    "pro-forma",
+    "short-selling"
+   ],
+   "related": [
+    "Nonrecurring charges",
+    "Channel stuffing",
+    "Inventory capitalization"
+   ],
+   "chapter": "Ch. 10 Spotting Clues in Qs",
+   "pages": "281-282, 288",
+   "launch_relevance": "Token projects that quote 'adjusted' metrics (TVL including own token, revenue before incentives, volume before wash trades) are using EBBS; rebuild the numbers net of emissions and incentives."
+  },
+  {
+   "id": "fabozzi_short-p2-024",
+   "title": "Hidden debt and bought profits",
+   "type": "risk",
+   "summary": "Obligations can be moved off the balance sheet by guaranteeing third-party financing for customers, financing dealer inventory through a joint venture (often with buy-back promises), or selling assets to a JV while keeping a subordinated stake and booking a gain. Serial acquirers manufacture profit by shifting operating costs into the purchase price: low-salary employment contracts in exchange for a higher price, writing off the price as in-process R&D, housing R&D in a sub-20% affiliate with a buy-back option, or writing down acquired inventory and equipment to lower future costs.",
+   "rules": [
+    "Search filings for guarantees, special purpose entities, JV finance arms and buy-back commitments; add them back to debt",
+    "Gains on sales to affiliates included in recurring earnings (often as lower G&A) are not operating profit",
+    "For acquirers, watch unexplained goodwill changes within a year of a deal: they often hide costs or build reserves for later release",
+    "Sudden drops in SG&A or depreciation after an acquisition suggest costs capitalised into the deal"
+   ],
+   "tags": [
+    "earnings-quality",
+    "red-flags",
+    "off-balance-sheet",
+    "acquisitions",
+    "accounting"
+   ],
+   "related": [
+    "Special purpose entity",
+    "Goodwill",
+    "Serial acquirer"
+   ],
+   "chapter": "Ch. 10 Spotting Clues in Qs",
+   "pages": "282-283, 288",
+   "launch_relevance": "Look for off-book obligations in token projects: market-maker loan deals, OTC allocations with guaranteed buy-backs, and treasury-affiliated entities that recycle funds into reported demand."
+  },
+  {
+   "id": "fabozzi_short-p2-025",
+   "title": "Managing the business to make the number",
+   "type": "risk",
+   "summary": "When accounting levers run out, management alters operations to hit targets: shipping excess product to distributors at quarter end with price protection, easy terms and return rights; booking full revenue on sales with rebates before rebate costs arrive; or pulling forward cash through deeply discounted long-term licences. Unexpensed stock options add to this by rewarding volatility-seeking behaviour, since executives enjoy only the upside. All of these consume real cash and dilute outsiders, so they are economic damage, not just presentation.",
+   "rules": [
+    "Quarter-end shipment surges with lenient terms = borrowed future sales; expect a later shortfall or charge",
+    "Accelerated long-term deals at discounts raise cash now but reduce future revenue",
+    "Large option grants signal weak board oversight and incentives to take risky, stock-pumping actions",
+    "Every accounting trick has a cash cost; follow the cash to size the damage"
+   ],
+   "tags": [
+    "earnings-quality",
+    "channel-stuffing",
+    "red-flags",
+    "incentives",
+    "governance"
+   ],
+   "related": [
+    "Days sales outstanding",
+    "Stock options",
+    "Revenue recognition"
+   ],
+   "chapter": "Ch. 10 Spotting Clues in Qs",
+   "pages": "283-285",
+   "launch_relevance": "Teams that pull demand forward with unsustainable incentives (points, airdrop farming, paid volume) are stuffing the channel; expect activity to collapse when the incentive ends."
+  },
+  {
+   "id": "fabozzi_short-p2-026",
+   "title": "Accounting gimmickry is self-escalating",
+   "type": "concept",
+   "summary": "The authors do not short aggressive accounting in order to see it punished; they short it because it usually masks a deteriorating business and signals that investors have stopped doing diligence. Once reported and economic earnings diverge, ever larger doses are needed each period to hide the gap, like an addiction, until the company is forced to come clean. The longer the delay, the worse the eventual damage, so the short's payoff grows with time if the position can be held.",
+   "rules": [
+    "Ask about motive: is management masking a business problem? Aggressive accounting alone is not a thesis",
+    "Excluded 'pro forma' expenses predict lower future returns; treat exclusions as real costs",
+    "Compliance with the letter of accounting rules says nothing about economic truth",
+    "Plan to survive several quarters of continued success before the unwind"
+   ],
+   "tags": [
+    "earnings-quality",
+    "accounting",
+    "short-selling",
+    "red-flags",
+    "timing"
+   ],
+   "related": [
+    "Earnings management",
+    "EBBS",
+    "Catalyst timing"
+   ],
+   "chapter": "Ch. 10 Spotting Clues in Qs",
+   "pages": "280-281, 284-285",
+   "launch_relevance": "Projects that fake traction must fake more each period (more wash volume, more incentive spend); a rising cost of maintaining metrics is the tell that the unwind is approaching."
+  },
+  {
+   "id": "fabozzi_short-p2-027",
+   "title": "Eight quantitative screens for earnings manipulation",
+   "type": "setup",
+   "summary": "Using seasonally adjusted quarterly data, the authors rank companies on red flags that mark earnings running ahead of the business. The screens are only a starting list to investigate, not a short signal by themselves. They also add a positioning screen so that squeeze risk is falling when they enter.",
+   "rules": [
+    "1. Growing gap between net income and cash flow from operations",
+    "2. Receivables growing faster than revenue (rising days sales outstanding)",
+    "3. Inventory growing faster than sales (rising days sales of inventory)",
+    "4. Other current assets rising relative to revenue (cost capitalisation)",
+    "5. Depreciation falling relative to gross PP&E (stretched useful lives or write-offs)",
+    "6. Falling allowances: doubtful accounts/receivables, returns/revenue, obsolescence/inventory",
+    "7. Keyword search in filings: 'reversal', 'off-balance sheet', 'special purpose entity', 'related party', 'previously' or 'change' near 'recognized'",
+    "8. Shares short as a share of float declining over the last three months (lower squeeze risk)"
+   ],
+   "tags": [
+    "earnings-quality",
+    "red-flags",
+    "screening",
+    "accounting",
+    "short-selling"
+   ],
+   "related": [
+    "Cash flow vs net income",
+    "Days sales outstanding",
+    "Short interest"
+   ],
+   "chapter": "Ch. 10 Spotting Clues in Qs",
+   "pages": "285-287",
+   "launch_relevance": "Build the analogous token screen: reported volume vs on-chain settled value, holder growth vs unique active wallets, incentives paid vs fees earned, and falling short crowding before entry."
+  },
+  {
+   "id": "fabozzi_short-p2-028",
+   "title": "Second-pass filing checks and governance red flags",
+   "type": "rule",
+   "summary": "After a name passes the screens, the filings are read for confirming symptoms: gains netted against SG&A, charges that recur, unexplained goodwill movements, large option expense, and heavy insider selling. Further warnings include loans to or investments in customers, pay tied to EPS or stock-price triggers that accelerate option vesting, small non-independent boards, related-party dealings, and disputes with auditors.",
+   "rules": [
+    "Sudden SG&A drop: check cash flow statement and footnotes for one-time gains netted against it",
+    "Significant insider selling plus departures of key executives strengthens the short case",
+    "Compensation triggers on EPS, margins or share price raise the incentive to manipulate",
+    "Vendor financing or equity stakes in customers = revenue may be self-funded",
+    "Auditor disagreements or changes are a priority red flag"
+   ],
+   "tags": [
+    "red-flags",
+    "governance",
+    "insider-selling",
+    "earnings-quality",
+    "due-diligence"
+   ],
+   "related": [
+    "Related-party transactions",
+    "Insider selling",
+    "Vendor financing"
+   ],
+   "chapter": "Ch. 10 Spotting Clues in Qs",
+   "pages": "288",
+   "launch_relevance": "Direct checklist for launches: team or insider wallets selling, anonymous or non-independent team, related-party market makers, treasury funding of its own users, and auditor or audit-firm changes."
+  },
+  {
+   "id": "fabozzi_short-p2-029",
+   "title": "Diagnosis: know the bull case and what would make people care",
+   "type": "rule",
+   "summary": "A red flag only makes a short if it threatens the specific expectation holders are paying for. The process is to identify the bull thesis, rule out benign explanations for each symptom (a billing glitch, a late-paying customer), find the business cause (new competition, saturation, obsolete product, one-off boost), translate it into a forecast that differs from consensus, and then set upside and downside scenarios including the multiple in each. If the story rests on a distant product or approval, financial-statement analysis will not move the stock.",
+   "rules": [
+    "Write down consensus expectations first; the short works only if results will miss them",
+    "Seek innocent explanations for every anomaly before treating it as a flag",
+    "Many independent flags at once are far more telling than any single one, even if each has a plausible excuse",
+    "Estimate size of potential miss vs potential beat and the valuation multiple in best and worst cases before sizing"
+   ],
+   "tags": [
+    "due-diligence",
+    "short-selling",
+    "expectations",
+    "scenario-analysis",
+    "thesis"
+   ],
+   "related": [
+    "Expectations gap",
+    "Base rates",
+    "Variant perception"
+   ],
+   "chapter": "Ch. 10 Spotting Clues in Qs",
+   "pages": "289, 293",
+   "launch_relevance": "For a token, define what buyers are paying for (listing, airdrop, narrative) and short only if your evidence undermines that exact expectation; a cluster of independent warning signs outweighs each team excuse."
+  },
+  {
+   "id": "fabozzi_short-p2-030",
+   "title": "Sizing and surviving shorts: expect to be wrong first",
+   "type": "rule",
+   "summary": "Holders of a crowded story often cannot or will not change course and may deliberately squeeze known shorts, so most short positions move against you initially. Elm Ridge therefore runs a diversified book of up to 120 shorts sized by risk, with volatile high-payoff names smaller than stable ones, and keeps capacity to add after the next adverse quarter. When a position goes against them the choice is binary: exit if the fundamentals changed, or add if the move is an overreaction. No single position should be large enough to cause panic.",
+   "rules": [
+    "Size inversely to volatility and to potential loss; reserve room to add",
+    "On an adverse move: cover if the thesis changed, add only if the facts still support it",
+    "Never call tops; scale in over time",
+    "Diversify widely on the short side because errors and bad luck are frequent",
+    "Avoid raising conviction and bet size after a winning streak; avoid stubbornness after losses"
+   ],
+   "tags": [
+    "position-sizing",
+    "risk",
+    "short-selling",
+    "diversification",
+    "psychology"
+   ],
+   "related": [
+    "Scaling in",
+    "Short squeeze",
+    "Risk of ruin"
+   ],
+   "chapter": "Ch. 10 Spotting Clues in Qs",
+   "pages": "289-290, 297",
+   "launch_relevance": "Shorts on launch tokens should be many, small and volatility-scaled with dry powder for a second leg up, because blow-off moves before collapse are the norm."
+  },
+  {
+   "id": "fabozzi_short-p2-031",
+   "title": "Case: earnings up while cash flow falls (IT outsourcer)",
+   "type": "setup",
+   "summary": "A percentage-of-completion outsourcer reported EPS up 14% while operating cash flow fell 6%, with rising DSO, depreciation and amortisation falling to 4.6% of assets from 6.2-6.7% (worth $0.09 of a $0.69 EPS that beat by a penny), SG&A falling alongside growing intangibles, new signings ex-renewals down 35%, and deferred revenue slipping to 9.5% of sales from 10.8%. Ten years of free cash flow summed to 2% of enterprise value, commitments grew $5 billion in three years against under $3 billion of profit, and insiders were selling and leaving. The stock fell over 70% from entry after guidance was cut to a fifth, roughly five quarters later.",
+   "rules": [
+    "Percentage-of-completion revenue depends on cost estimates; cross-check against cash flow, which cannot be estimated",
+    "A beat of one penny achieved through a changed depreciation rate is a manufactured beat",
+    "Leading indicators to track: new bookings net of renewals, deferred revenue / revenue",
+    "Cumulative free cash flow as a share of enterprise value over 10 years shows whether the model ever paid",
+    "A bull who can explain each flag individually cannot explain why so many appear together"
+   ],
+   "tags": [
+    "earnings-quality",
+    "cash-flow",
+    "case-study",
+    "red-flags",
+    "short-selling"
+   ],
+   "related": [
+    "Percentage-of-completion accounting",
+    "Deferred revenue",
+    "Free cash flow"
+   ],
+   "chapter": "Ch. 10 Spotting Clues in Qs",
+   "pages": "291-293",
+   "launch_relevance": "Apply the same cross-check to protocols: compare headline growth with hard cash-like measures (fees actually paid by users, net inflows) and with leading indicators such as new organic users."
+  },
+  {
+   "id": "fabozzi_short-p2-032",
+   "title": "Case: cost cuts that are only accounting (book publisher)",
+   "type": "setup",
+   "summary": "A publisher tripled pro forma EPS while operating cash flow fell 35%; bad-debt expense dropped from 4.6% to 2.5% of revenue ($0.10 of a $0.31 EPS) and an earlier large write-off reduced amortisation ($0.07). Of $35 million of claimed cost savings, $33 million came from lower allowances, the end of goodwill amortisation and lower amortisation after the write-off. Expectations for one hit author were already in estimates, and capitalised costs flowed through investing cash flow rather than the income statement. The short was started small, added to for three quarters as the stock rose, and covered about 50% lower after a miss (-10%) and a pre-announced loss (-24% in a day).",
+   "rules": [
+    "Decompose announced cost cuts into real cash savings vs changes in estimates and reserves",
+    "Check whether operating costs are being capitalised and reported in investing cash flows",
+    "When a single product's success is fully in estimates, the surprise risk is one-sided to the downside",
+    "Start small, add as evidence accumulates even while price rises, cover in stages after the break"
+   ],
+   "tags": [
+    "earnings-quality",
+    "case-study",
+    "reserves",
+    "cash-flow",
+    "short-selling"
+   ],
+   "related": [
+    "Allowance for doubtful accounts",
+    "Cost capitalization",
+    "Expectations gap"
+   ],
+   "chapter": "Ch. 10 Spotting Clues in Qs",
+   "pages": "294-295",
+   "launch_relevance": "When a token's price already assumes one big catalyst (major listing, mainnet), the asymmetry is to the downside; verify claimed efficiency or growth is not just reclassification."
+  },
+  {
+   "id": "fabozzi_short-p2-033",
+   "title": "Case: failed short and the clean-quarter exit rule",
+   "type": "risk",
+   "summary": "A component maker screened badly (lower bad-debt allowance, other current assets jumping from 5.5% to 9.5% of revenue, sale of written-down inventory, about $0.11 of one-off EPS help) and had heavy insider selling, but 10% of shares were short and unit demand was exploding. The stock doubled in two months, then the company reported a quarter with no detectable manipulation and beat again; the authors stayed and covered only after the stock nearly tripled. Their lesson: when the symptoms disappear and the business delivers a clean beat, take the small loss immediately.",
+   "rules": [
+    "Exit a manipulation-based short when a reported period shows the red flags gone and results still beat",
+    "High short interest plus genuinely strong unit demand is a dangerous combination for shorts",
+    "Red flags are not sufficient: accelerating real demand can overwhelm accounting weakness",
+    "Do not wait 'one more quarter' once the thesis evidence has vanished"
+   ],
+   "tags": [
+    "risk",
+    "stop-loss",
+    "case-study",
+    "short-squeeze",
+    "short-selling"
+   ],
+   "related": [
+    "Thesis invalidation",
+    "Short squeeze",
+    "Supply-demand inflection"
+   ],
+   "chapter": "Ch. 10 Spotting Clues in Qs",
+   "pages": "296-297",
+   "launch_relevance": "If a token you shorted for suspicious metrics starts showing clean organic on-chain demand while shorts are crowded, cover at once rather than waiting for the next data point."
+  },
+  {
+   "id": "fabozzi_short-p2-034",
+   "title": "EVA spread: return on capital minus cost of capital",
+   "type": "metric",
+   "summary": "Economic profit (EVA) is after-tax operating profit less a charge for all capital employed, including equity. A firm creates wealth only when its return on capital exceeds its cost of capital; the difference is the EVA spread or residual return on capital. Accounting profit can be positive every year while the spread is negative, in which case the firm is destroying value and is a sell or short candidate to the extent the market has not priced it.",
+   "rules": [
+    "EVA = NOPAT - (Capital x COC); EVA spread (RROC) = ROC - COC = EVA / Capital",
+    "Two-period model: NPV = C x (ROC - COC) / (1 + COC); e.g. C=100, ROC 7.5%, COC 10% gives NPV = -2.27",
+    "Positive earnings with ROC < COC = wealth destroyer: short candidate if not already priced",
+    "Qualification: negative-NPV firms may find a price floor from cyclicality or takeover interest"
+   ],
+   "tags": [
+    "valuation",
+    "economic-profit",
+    "eva",
+    "overvaluation",
+    "short-selling"
+   ],
+   "related": [
+    "NPV",
+    "Cost of capital",
+    "Return on invested capital"
+   ],
+   "chapter": "Ch. 11 The Economic Profit Approach to Short Selling",
+   "pages": "298-306",
+   "launch_relevance": "Ask whether a protocol earns more than its true cost of capital once token emissions are counted as a cost; positive 'revenue' funded by larger emissions is a negative EVA spread."
+  },
+  {
+   "id": "fabozzi_short-p2-035",
+   "title": "WorldCom vs Microsoft: persistent negative spread precedes collapse",
+   "type": "concept",
+   "summary": "Microsoft in 1990-2000 averaged a 45.5% return on capital against a 14.2% cost, a spread of 25-42% a year, the profile of a real growth company. WorldCom reported positive after-tax returns every year, yet from 1993 to 2000 its return on capital (average 7.26%, as low as 2.2-3%) sat below its roughly 11.8% cost of capital, an average spread of -4.56%, because serial acquisitions ballooned capital faster than returns could be earned. Its 2002 bankruptcy and accounting fraud came after years of visible economic value destruction.",
+   "rules": [
+    "Flag firms whose ROC has been below COC for multiple consecutive years while capital grows through acquisitions",
+    "Fraud often arrives late in a long period of negative economic profit: the spread is an early warning",
+    "A stable cost of capital with volatile ROC means the spread is driven by operating returns; monitor ROC trend"
+   ],
+   "tags": [
+    "economic-profit",
+    "case-study",
+    "acquisitions",
+    "overvaluation",
+    "red-flags"
+   ],
+   "related": [
+    "Serial acquirer",
+    "EVA spread",
+    "Accounting fraud"
+   ],
+   "chapter": "Ch. 11 The Economic Profit Approach to Short Selling",
+   "pages": "307-310",
+   "launch_relevance": "Projects that keep raising and deploying capital (treasury spend, acquisitions, incentives) without earning a return on it are on the WorldCom path regardless of headline growth."
+  },
+  {
+   "id": "fabozzi_short-p2-036",
+   "title": "Value-to-capital ratio and the false value stock",
+   "type": "metric",
+   "summary": "Enterprise value divided by invested capital equals one plus NPV per unit of capital, so the ratio exceeds one only when the firm is expected to earn more than its cost of capital. A ratio below one is not automatically cheap: it usually reflects negative economic profit, and is a real bargain only if management changes course or is replaced. This links the market multiple to the EVA spread instead of treating price-to-book as a stand-alone signal.",
+   "rules": [
+    "V/C = 1 + NPV/C = 1 + (ROC - COC)/(1 + COC) in the two-period model",
+    "V/C < 1 with ROC < COC = value trap, not value, unless restructuring or new management is credible",
+    "V/C far above what the EVA spread supports = market-implied growth too high = short candidate"
+   ],
+   "tags": [
+    "valuation",
+    "value-trap",
+    "economic-profit",
+    "metric",
+    "overvaluation"
+   ],
+   "related": [
+    "Price-to-book",
+    "Tobin's Q",
+    "EVA spread"
+   ],
+   "chapter": "Ch. 11 The Economic Profit Approach to Short Selling",
+   "pages": "310-311, 318",
+   "launch_relevance": "Compare a token's market value with capital actually raised or held in treasury: a large premium needs evidence of returns above cost of capital, and a discount is not a bargain if value is being burned."
+  },
+  {
+   "id": "fabozzi_short-p2-037",
+   "title": "Growth-and-value matrix: overzealous growth is the prime short",
+   "type": "rule",
+   "summary": "The change in economic profit equals the change in invested capital times the EVA spread, so the same action can create or destroy value depending on the sign of the spread. Expanding capital with a positive spread is real growth (buy); expanding with a negative spread is growth for its own sake and the strongest sell or short profile; shrinking a negative-spread business recaptures value (buy); shrinking or underinvesting in a positive-spread mature business is a region to avoid.",
+   "rules": [
+    "dEP = dC x (ROC - COC); dNPV = dC x (ROC - COC) / COC",
+    "dC > 0 and spread > 0: buy; dC > 0 and spread < 0: sell/short (Quadrant III)",
+    "dC < 0 and spread < 0: buy (restructuring); dC < 0 and spread > 0: avoid/sell",
+    "Revenue or asset growth is not value growth; managers maximising size via acquisitions at the peak of the competitive cycle are short candidates"
+   ],
+   "tags": [
+    "economic-profit",
+    "growth",
+    "capital-allocation",
+    "short-selling",
+    "valuation"
+   ],
+   "related": [
+    "EVA spread",
+    "Invested capital growth",
+    "Empire building"
+   ],
+   "chapter": "Ch. 11 The Economic Profit Approach to Short Selling",
+   "pages": "311-317",
+   "launch_relevance": "Tokens whose teams keep expanding supply, incentives and scope while unit economics are negative sit in the overzealous-growth quadrant: growth in users or TVL bought at a loss is a short signal."
+  },
+  {
+   "id": "fabozzi_short-p2-038",
+   "title": "Reconcile your forecast with market-implied growth",
+   "type": "rule",
+   "summary": "Even a good company is a poor stock if the price already assumes more economic-profit growth than is warranted. Plotting excess return on capital against market value over replacement cost and fitting a curve separates names: those priced below what their spread deserves are buys, and those priced above it, where the market wrongly expects profits to rise to the curve, are sells or shorts. The full process therefore uses three inputs: the expected spread, the direction of capital formation, and the gap between warranted and implied expectations.",
+   "rules": [
+    "Cross-sectional test: regress valuation (EV / replacement capital) on EVA spread; short names well above the fitted line, buy those below",
+    "A trade needs a difference between your expected economic profit growth and what the price implies",
+    "Temper quantitative signals with qualitative checks: management change or takeover can cap downside for shorts"
+   ],
+   "tags": [
+    "valuation",
+    "expectations",
+    "overvaluation",
+    "long-short",
+    "screening"
+   ],
+   "related": [
+    "Market-implied expectations",
+    "Tobin's Q",
+    "Relative value"
+   ],
+   "chapter": "Ch. 11 The Economic Profit Approach to Short Selling",
+   "pages": "317-320",
+   "launch_relevance": "Back out what user or fee growth a token's fully diluted valuation implies, compare with peers' valuation-to-fundamentals line, and flag tokens far above the line as overvalued."
+  },
+  {
+   "id": "fabozzi_short-p2-039",
+   "title": "Market-neutral portfolio mechanics",
+   "type": "definition",
+   "summary": "A market-neutral book holds roughly equal dollars long and short with matching market sensitivity, so beta is about zero and return equals interest plus the long-short spread. In the standard example $10 million funds $9 million long and $9 million short with $1 million (10%) kept as a liquidity buffer for daily marks on shorts and dividend reimbursements. Short proceeds sit with lenders as collateral (often 105% of value) and earn a negotiated short rebate. If longs beat shorts by 6 points the result is the same in a +30% or a -15% market: 5.4% equity return plus 5% interest, or 10.4%.",
+   "rules": [
+    "Return = interest on (short proceeds + buffer) + (long return - short return) x invested fraction",
+    "Keep a cash buffer of about 10% of capital to meet marks to market on shorts",
+    "Match dollar exposure AND beta of the two sides; dollar neutrality alone is not market neutrality",
+    "Rebalance to keep long and short dollars equal: this automatically trims shorts as they rise"
+   ],
+   "tags": [
+    "market-neutral",
+    "long-short",
+    "hedging",
+    "margin",
+    "short-rebate"
+   ],
+   "related": [
+    "Prime broker",
+    "Short rebate",
+    "Beta neutrality"
+   ],
+   "chapter": "Ch. 12 Long-Short Equity Portfolios",
+   "pages": "322-327",
+   "launch_relevance": "A long launch-token book hedged with short perps on correlated majors or sector peers isolates selection skill; keep a collateral buffer for squeezes in the short leg."
+  },
+  {
+   "id": "fabozzi_short-p2-040",
+   "title": "Integrated optimisation beats long-plus-short",
+   "type": "concept",
+   "summary": "Bolting a short-only book onto a long-only book leaves each side tied to benchmark weights, so the improvement is only a diversification effect. Building one portfolio in which longs and shorts are chosen jointly removes benchmark weights from the problem: risk is controlled by offsetting exposures, sectors with no insight can be left out entirely, and capital can concentrate where views are strongest. Long-only managers can underweight a median stock by only its index weight (about 0.01% in the Russell 3000), so most negative views are wasted.",
+   "rules": [
+    "IR(long-plus-short) / IR(long-only) = sqrt(2 / (1 + rho)), where rho is the correlation of long-side and short-side alphas",
+    "In an integrated book a 1% active bet = 1% of capital long or short; benchmark weight is irrelevant",
+    "Hold no position where you have no view; do not carry deadweight for tracking-error reasons",
+    "Judge the book on long-short spread relative to its risk, not on each side versus a benchmark",
+    "Neutrality, leverage and shorting are not advantages per se; the gain comes from relaxing constraints on insights"
+   ],
+   "tags": [
+    "long-short",
+    "portfolio-construction",
+    "information-ratio",
+    "market-neutral",
+    "optimization"
+   ],
+   "related": [
+    "Information ratio",
+    "Benchmark constraint",
+    "Long-only underweight limit"
+   ],
+   "chapter": "Ch. 12 Long-Short Equity Portfolios",
+   "pages": "327-330",
+   "launch_relevance": "Treat long and short token ideas as one book: pair strong launches against weak ones in the same narrative so narrative beta cancels and only selection remains."
+  },
+  {
+   "id": "fabozzi_short-p2-041",
+   "title": "Equitising and alpha transport",
+   "type": "concept",
+   "summary": "A market-neutral spread can be combined with index futures of equal notional so the investor receives the market return plus the selection spread; the futures' gains in a rally help fund marks to market on the shorts, so the cash buffer can instead margin the futures (about 5% of face). Because the spread is independent of the asset class it came from, derivatives can carry it to any benchmark, separating the manager-skill decision from the asset-allocation decision. Varying the overlay size adds market timing and its risk.",
+   "rules": [
+    "Equitised return = benchmark return + long-short spread + cash return",
+    "Select managers where pricing is least efficient (e.g. small caps), then overlay the asset-class exposure you actually want",
+    "Changing overlay size is a market-timing bet; account for it as separate risk"
+   ],
+   "tags": [
+    "alpha-transport",
+    "long-short",
+    "derivatives",
+    "market-neutral",
+    "portable-alpha"
+   ],
+   "related": [
+    "Index futures overlay",
+    "Market-neutral portfolio",
+    "Asset allocation"
+   ],
+   "chapter": "Ch. 12 Long-Short Equity Portfolios",
+   "pages": "331-335",
+   "launch_relevance": "Selection skill in inefficient launch tokens can be kept while beta is set separately via BTC/ETH futures, instead of letting market direction dominate results."
+  },
+  {
+   "id": "fabozzi_short-p2-042",
+   "title": "Practical frictions and risk controls in long-short books",
+   "type": "risk",
+   "summary": "Long-short management adds operational risks that long-only lacks: shares may be unavailable to borrow, lenders can recall at any time and force a buy-in, tick rules can delay execution, and securing borrow costs about 25-30 basis points taken out of the rebate, more or even negative interest for hard-to-borrow names. The theoretically unlimited loss on a short is contained in practice by diversification across many small positions and by the discipline of rebalancing to equal long and short dollars, which covers shorts as they rise. Squeezes mainly hurt concentrated positions in illiquid stocks.",
+   "rules": [
+    "Budget ~0.25-0.30% a year as base cost of borrow; much more for hard-to-borrow names",
+    "Keep each short small and the short book diversified so a gap-up in one name is survivable",
+    "Avoid concentrated shorts in illiquid names where lendable supply can be bought up to force buy-ins",
+    "A fully levered long-short book trades about twice as much as unlevered long-only; leverage is optional (e.g. 50% long / 50% short)",
+    "Risk rises only with larger active bets or more leverage, both of which the manager chooses"
+   ],
+   "tags": [
+    "long-short",
+    "risk",
+    "recall-risk",
+    "short-squeeze",
+    "trading-costs"
+   ],
+   "related": [
+    "Buy-in",
+    "Prime broker",
+    "Liquidity buffer"
+   ],
+   "chapter": "Ch. 12 Long-Short Equity Portfolios",
+   "pages": "335-337",
+   "launch_relevance": "Short legs in illiquid new tokens face the crypto versions of buy-ins: funding spikes, auto-deleveraging and liquidation wicks; keep them small, diversified and rebalanced."
+  },
+  {
+   "id": "fabozzi_short-p2-043",
+   "title": "Quantitative breadth for finding shorts",
+   "type": "concept",
+   "summary": "Early short sellers relied on deep single-company work around fraud or bankruptcy, which covers few names and yields subjective ratings. Quantitative ranking of a wide universe produces numerical return and risk estimates for every security, so short candidates emerge as the lowest-ranked names and feed directly into an optimiser. Good models examine many return drivers simultaneously to isolate each one's separate effect, and combine breadth of coverage with depth of analysis because mispricing patterns shift over time.",
+   "rules": [
+    "Rank the whole universe on expected return; shorts = bottom of the ranking, longs = top",
+    "Estimate each factor's effect while controlling for the others (disentangle size, valuation, neglect, etc.)",
+    "More independent bets across a broad universe give more consistent results than a few concentrated ideas",
+    "Re-research continually: sources of mispricing such as herding and overreaction change through time"
+   ],
+   "tags": [
+    "quantitative",
+    "screening",
+    "long-short",
+    "factor-models",
+    "short-selling"
+   ],
+   "related": [
+    "Factor disentangling",
+    "Breadth and depth",
+    "Information ratio"
+   ],
+   "chapter": "Ch. 12 Long-Short Equity Portfolios",
+   "pages": "337-338",
+   "launch_relevance": "Score every new launch on the same multi-factor model (supply, holder concentration, liquidity, hype) and act on the extremes, rather than relying on a handful of deep-dive opinions."
+  },
+  {
+   "id": "fabozzi_short-p2-044",
+   "title": "Legal shortability is not practical shortability",
+   "type": "concept",
+   "summary": "A survey of 47 national markets through 2001 found short selling legal in 35 but commonly practised in only 28; in 12 it was banned throughout 1990-2001. Tax treatment (lending taxed as a sale in Chile and Turkey), transfer laws, unclear rules, a thin lending supply, lack of futures, eligibility lists limited to the largest stocks, and bans on foreigners all prevent shorting where it is nominally allowed. Malaysia, Hong Kong and Thailand loosened rules and then re-imposed them during the 1997 crisis.",
+   "rules": [
+    "Check actual practice (lendable supply, tax, eligible names, who is permitted), not just the rulebook",
+    "Assume short access can be withdrawn in a crisis exactly when hedges are needed",
+    "Within a market, often only the largest and most liquid names are shortable; small names remain unhedgeable"
+   ],
+   "tags": [
+    "short-sale-constraints",
+    "regulation",
+    "global-markets",
+    "liquidity",
+    "hedging"
+   ],
+   "related": [
+    "Securities lending",
+    "Uptick rule",
+    "Short-sale bans"
+   ],
+   "chapter": "Ch. 13 Short Sales in Global Perspective",
+   "pages": "342-350",
+   "launch_relevance": "A token may be 'shortable' on paper through a thin perp or lending pool yet have no usable depth; measure real borrow and perp liquidity, and expect venues to delist or restrict perps during stress."
+  },
+  {
+   "id": "fabozzi_short-p2-045",
+   "title": "Non-shortable assets: more volatile and an occasional hidden risk factor",
+   "type": "risk",
+   "summary": "About 93% of world equity capitalisation was in markets where shorting was practised, rising to about 96% when depositary receipts tradable in the US or UK are counted. Yet a cap-weighted index of non-shortable stocks had 24% annual volatility versus 19% for non-US shortable stocks and 16% for all shortable stocks. Hedges built from shortable securities explained 85-95% of world index moves on average, but tracking error reached about 20% of variance in episodes such as late 1993, mid 1996 and 1999, when the non-shortable component's implied weight exceeded 20%. Cross-listed names are the higher-quality ones, so they do not proxy for what remains unshortable.",
+   "rules": [
+    "Non-shortable segments carry a distinct factor that appears episodically; a hedge that omits them fails in exactly those episodes",
+    "Do not use the shortable, higher-quality subset as a proxy hedge for low-quality unshortable assets",
+    "Expect higher volatility and poorer price discovery where shorting is absent"
+   ],
+   "tags": [
+    "hedging",
+    "short-sale-constraints",
+    "tracking-error",
+    "volatility",
+    "risk"
+   ],
+   "related": [
+    "Depositary receipts",
+    "Basis risk",
+    "Price discovery"
+   ],
+   "chapter": "Ch. 13 Short Sales in Global Perspective",
+   "pages": "343, 350-358, 361-362",
+   "launch_relevance": "Shorting BTC/ETH or large-cap alts does not hedge a book of unshortable micro-cap launches: they share a low-quality factor that decouples in stress, so cap gross exposure instead of relying on proxy hedges."
+  },
+  {
+   "id": "fabozzi_short-p2-046",
+   "title": "Short-sale bans reduce efficiency and repel capital",
+   "type": "concept",
+   "summary": "Markets that prevent shorting show slower information diffusion and weaker price discovery, though slightly fewer extreme drops. In a panel of country-years with risk controls and fixed effects, allowing short sales was associated with lower capital outflows: among countries that changed regime the effect was about $5.2 billion a year against average outflows of about $10.5 billion, significant at the 10% level, while the inflow effect was not significant. Capital also migrated toward depositary-receipt markets where hedging is possible.",
+   "rules": [
+    "Prefer venues where two-sided trading and hedging exist; prices there are more informative",
+    "A one-sided (long-only) market trades at a structural premium that disappears when shorting arrives or capital leaves",
+    "Evidence on flows is suggestive, not conclusive: one test, weak significance"
+   ],
+   "tags": [
+    "market-efficiency",
+    "short-sale-constraints",
+    "regulation",
+    "capital-flows",
+    "price-discovery"
+   ],
+   "related": [
+    "Bear raids",
+    "Market crashes",
+    "ADR migration"
+   ],
+   "chapter": "Ch. 13 Short Sales in Global Perspective",
+   "pages": "343, 346, 358-362",
+   "launch_relevance": "Spot-only venues with no shorting give the least reliable launch prices; weight price signals from venues with active perps more heavily when scoring fair value."
+  },
+  {
+   "id": "fabozzi_short-p2-047",
+   "title": "Divergence of opinion as a risk proxy",
+   "type": "metric",
+   "summary": "Disagreement about value is greatest where hard information is scarce, so dispersion of forecasts tracks risk. Studies cited find analyst-forecast dispersion correlated about 0.35 with the size of the next earnings surprise, 0.47-0.60 with later revisions of the consensus, and about 0.55 with return variance; beta rises from roughly 0.77 to 1.14 from the lowest to the highest dispersion group. One researcher judged forecast dispersion a better single risk proxy than beta. This creates a confound: pure disagreement lowers future returns (by raising price) while the risk it accompanies should raise them.",
+   "rules": [
+    "Use forecast dispersion (std dev / mean forecast) as a forward volatility and surprise-risk predictor",
+    "High dispersion implies bigger earnings surprises in either direction and higher realised volatility",
+    "When testing an overpricing effect, control for risk, since the two push returns in opposite directions",
+    "Uncertainty ranking: high-grade bond < utility < typical industrial < development-stage firm with only an idea"
+   ],
+   "tags": [
+    "divergence-of-opinion",
+    "risk",
+    "volatility",
+    "dispersion",
+    "metric"
+   ],
+   "related": [
+    "Analyst forecast dispersion",
+    "Beta",
+    "Implied volatility"
+   ],
+   "chapter": "Ch. 14 Short Selling and Financial Puzzles",
+   "pages": "364-369",
+   "launch_relevance": "For tokens with no analysts, proxy disagreement with turnover, volatility and the spread of valuations across communities; pre-product tokens sit at the maximum-uncertainty end."
+  },
+  {
+   "id": "fabozzi_short-p2-048",
+   "title": "Winner's curse / uncertainty-induced bias",
+   "type": "psychology",
+   "summary": "Even if every investor's estimates are unbiased on average across all assets, each investor buys only the assets he rates highest, so his estimates are too high precisely for what he owns. With shorting restricted, price is set by the most optimistic holders, so realised returns fall short of expected returns, and the shortfall grows with disagreement and risk. Miller argues this effect is almost absent from textbooks, so prices are unlikely to have adjusted for it and it should persist.",
+   "rules": [
+    "Haircut your own return estimate for any asset you are eager to buy, more so the wider the range of opinion about it",
+    "Expected shortfall is proportional to dispersion of opinion: bias ~ p x d x sigma (optimist gap times dispersion-to-volatility ratio times volatility)",
+    "The effect needs no irrationality: selection plus restricted shorting is enough",
+    "Extra reasons to avoid high-disagreement names: higher risk and career risk from 'failing unconventionally'"
+   ],
+   "tags": [
+    "winners-curse",
+    "psychology",
+    "divergence-of-opinion",
+    "overvaluation",
+    "short-sale-constraints"
+   ],
+   "related": [
+    "Miller overpricing hypothesis",
+    "Adverse selection",
+    "Optimism bias"
+   ],
+   "chapter": "Ch. 14 Short Selling and Financial Puzzles",
+   "pages": "369-370, 372-374, 391-392",
+   "launch_relevance": "If you find yourself the most bullish bidder on a new token, assume you are the marginal optimist and discount your target accordingly; the more contested the token, the bigger the discount."
+  },
+  {
+   "id": "fabozzi_short-p2-049",
+   "title": "Idiosyncratic risk gets priced when investors concentrate",
+   "type": "concept",
+   "summary": "When investors disagree and cannot short, each concentrates in the names he likes, so his portfolio is not fully diversified and a stock's own variance limits how much he will hold. A high-variance stock must therefore be priced lower to find enough holders, giving a return premium for diversifiable risk that standard theory denies. S&P 500 data for 1963-1994 show average annual returns rising from about 12% for the lowest idiosyncratic-risk group to about 19% for the highest, though the effect overlaps heavily with small size. This partly offsets the price-raising effect of disagreement.",
+   "rules": [
+    "Optimal weight falls as a stock's own variance rises, for a given expected return: weight ~ expected excess return / variance",
+    "Net effect on return = idiosyncratic-risk premium (positive) minus divergence-of-opinion overpricing (negative); sign is empirical",
+    "Much of the measured idiosyncratic-volatility premium may be a size effect"
+   ],
+   "tags": [
+    "idiosyncratic-risk",
+    "position-sizing",
+    "volatility",
+    "divergence-of-opinion",
+    "portfolio-theory"
+   ],
+   "related": [
+    "Markowitz optimisation",
+    "Size effect",
+    "Concentration"
+   ],
+   "chapter": "Ch. 14 Short Selling and Financial Puzzles",
+   "pages": "370-372",
+   "launch_relevance": "Launch-token portfolios are inevitably concentrated, so size each position inversely to its variance; do not assume token-specific risk diversifies away."
+  },
+  {
+   "id": "fabozzi_short-p2-050",
+   "title": "Flat or inverted risk-return line; low-beta advantage",
+   "type": "concept",
+   "summary": "Because beta is proportional to a stock's own volatility and volatility tracks disagreement, the optimism shortfall grows with beta, flattening or even inverting the market's observed risk-return line while each individual still demands more return for more risk. Evidence cited: low-beta stocks beat high-beta ones in every decade since the 1930s, the beta-return link appears only in January (or April in the UK), minimum-variance portfolios outperformed the S&P from 1928 to 1992 while maximum-risk ones lagged, and the pattern held in France, Germany, the UK and Japan. Exceptions occur in manias: the 50 highest-beta S&P names went from an index of 100 in mid-1996 to 230 by early 2000.",
+   "rules": [
+    "beta_i = rho(i,m) x sigma_i / sigma_m, so beta scales with own volatility",
+    "Observed market line: E(R) = Rf + beta x (Rm - Rf - p x d x sigma_m / rho): same intercept, lower slope",
+    "A low-volatility, low-beta portfolio gives crash protection at little or no cost in long-run return",
+    "Compounding widens the gap: a flat monthly return-risk relation implies a negative multi-year one",
+    "Expect low-beta strategies to lag badly during growth and story-stock manias"
+   ],
+   "tags": [
+    "beta",
+    "low-volatility",
+    "risk",
+    "overvaluation",
+    "portfolio-construction"
+   ],
+   "related": [
+    "CAPM",
+    "Security market line",
+    "Low-volatility anomaly"
+   ],
+   "chapter": "Ch. 14 Short Selling and Financial Puzzles",
+   "pages": "373-381, 413",
+   "launch_relevance": "The highest-volatility, highest-beta launches are systematically the most overpaid for; outside mania phases, expected returns fall rather than rise with token volatility."
+  },
+  {
+   "id": "fabozzi_short-p2-051",
+   "title": "Why high-beta overpricing persists: leverage limits and benchmarks",
+   "type": "concept",
+   "summary": "Two structural forces keep risky stocks overbid. Investors who cannot or will not borrow reach for return by buying high-beta names instead of levering a safer portfolio, as Black noted in 1972. And managers judged against an index avoid low-beta portfolios because these lag in bull markets, while leverage or derivatives that could restore beta are usually prohibited. The mispricing may also survive because risk-takers who overpay still end up controlling more wealth after lucky outcomes, giving them more capital to keep bidding up risky assets.",
+   "rules": [
+    "Leverage-constrained buyers overpay for embedded leverage (high-beta, lottery-like assets)",
+    "Benchmark-relative managers will not arbitrage the low-beta anomaly; do not expect it to close quickly",
+    "Clients wanting downside protection should set low-beta or value benchmarks and accept lagging in manias",
+    "If a low-beta equity book costs less return than shifting to bonds, hold more equity at lower beta instead"
+   ],
+   "tags": [
+    "beta",
+    "leverage",
+    "incentives",
+    "limits-to-arbitrage",
+    "low-volatility"
+   ],
+   "related": [
+    "Black restricted borrowing",
+    "Benchmark risk",
+    "Career risk"
+   ],
+   "chapter": "Ch. 14 Short Selling and Financial Puzzles",
+   "pages": "382-385, 392-393",
+   "launch_relevance": "Small accounts unable to lever treat micro-cap launches as embedded leverage and overpay for them; this lottery demand is a durable source of launch overpricing."
+  },
+  {
+   "id": "fabozzi_short-p2-052",
+   "title": "Fallacy of composition in aggregating demand",
+   "type": "concept",
+   "summary": "Standard theory derives one investor's risk-return trade-off and assumes the market shows the same one. With differing beliefs and restricted shorting, individual demand curves stop or jump at zero holdings, so summing them yields a market relation unlike any individual's. The practical upshot is that market-wide data cannot be read as individual preferences: a flat market line does not mean investors ignore risk, and a high price does not mean the average investor is bullish, only that the holders are.",
+   "rules": [
+    "Price reflects the marginal holder, not the average opinion; pessimists sit at zero and are invisible in price",
+    "Do not infer consensus from price when shorting is hard",
+    "Aggregate relationships (risk vs return) can be flatter than every individual's own trade-off"
+   ],
+   "tags": [
+    "market-structure",
+    "divergence-of-opinion",
+    "short-sale-constraints",
+    "theory",
+    "demand"
+   ],
+   "related": [
+    "Marginal investor",
+    "Heterogeneous expectations",
+    "Miller overpricing hypothesis"
+   ],
+   "chapter": "Ch. 14 Short Selling and Financial Puzzles",
+   "pages": "372-373, 385-386, 391",
+   "launch_relevance": "A token's price tells you what its small set of holders believe, not what the market at large thinks; a high price with few holders is weak evidence of value."
+  },
+  {
+   "id": "fabozzi_short-p2-053",
+   "title": "Growth and story assets carry the most disagreement",
+   "type": "concept",
+   "summary": "Value from operations already in place is easy to agree on; value from investments not yet made, customers not yet won, products not yet designed, and competitors who may or may not enter is not. Growth stocks therefore have the widest true range of opinion, and optimists who dismiss saturation and new entry set the price, which helps explain why growth has underperformed value. Published analyst dispersion understates this, because sell-side analysts covering growth names use growth methods and drop coverage rather than publish negative views; forecast optimism rises strongly with dispersion (reported t-statistic of about -33).",
+   "rules": [
+    "The larger the share of value coming from future, not-yet-made investments, the larger the optimism premium in price",
+    "Check the two things optimists ignore: market saturation and entry of competitors; entry into expanding markets is the norm",
+    "Analyst coverage is a biased sample of opinion: missing bears do not mean no bears",
+    "Forward P/E quintiles, Oct 1987-Sep 2002: highest P/E about 2.5% a year vs lowest about 19.4%; forward P/E above 65 returned about -0.1%"
+   ],
+   "tags": [
+    "growth-stocks",
+    "overvaluation",
+    "divergence-of-opinion",
+    "analyst-bias",
+    "valuation"
+   ],
+   "related": [
+    "Value anomaly",
+    "Story stocks",
+    "Analyst self-selection"
+   ],
+   "chapter": "Ch. 14 Short Selling and Financial Puzzles",
+   "pages": "380, 386-391, 405",
+   "launch_relevance": "New tokens are almost pure claims on future, unbuilt value and are covered only by believers; the absence of published bearish analysis is selection, and competitor entry via forks is nearly certain."
+  },
+  {
+   "id": "fabozzi_short-p2-054",
+   "title": "Clientele effect and failure of value additivity",
+   "type": "concept",
+   "summary": "Different investor groups value the same assets differently, and each asset is priced by whichever group likes it most. In Miller's example growth investors pay $100 for Growth Drugs and $50 for Value Brands while value investors pay the reverse, so each trades at $100 alone, but a merged company is worth only $150 to either group, not $200. Pessimists do not short the piece they dislike because they expect it to drift up and they do not earn interest on the proceeds. Wholes that bundle unlike assets therefore trade below the sum of their parts, and arbitrage cannot enforce additivity when the parts cannot be shorted and short carry compounds over an open-ended horizon.",
+   "rules": [
+    "Price of a bundle = max over investor groups of that group's value for the whole; price of separated parts = sum of each part's max",
+    "Bundles of assets appealing to different clienteles trade at a discount; separation releases value",
+    "A view that something is overvalued is not shortable unless you expect a decline larger than the cost of carry",
+    "Sum-of-parts arbitrage fails where components are not separately tradable or shortable"
+   ],
+   "tags": [
+    "value-additivity",
+    "clientele",
+    "divergence-of-opinion",
+    "short-sale-constraints",
+    "valuation"
+   ],
+   "related": [
+    "Conglomerate discount",
+    "Marginal investor",
+    "Sum-of-the-parts"
+   ],
+   "chapter": "Ch. 14 Short Selling and Financial Puzzles",
+   "pages": "393-395, 410-412",
+   "launch_relevance": "A narrative token priced by its own fan clientele can trade far above what any diversified investor would pay; pure-play wrappers of a hot theme get the highest clientele premium."
+  },
+  {
+   "id": "fabozzi_short-p2-055",
+   "title": "Closed-end fund discounts",
+   "type": "concept",
+   "summary": "Closed-end funds usually trade below the market value of their holdings; one long chart for 1933-1982 shows only two periods of premiums, and bond funds were at a 12.3% discount in late 1979. Conventional explanations do not account for the size of the gap. Divergence-of-opinion theory does: a fund forces a buyer to hold a manager's selections, some of which he values less than the optimists who price those securities individually, so no one will pay the full sum.",
+   "rules": [
+    "A pre-packaged portfolio is worth less to each buyer than the sum of its separately priced parts; a discount to NAV is the default",
+    "A premium to NAV signals an unusually optimistic clientele for the wrapper itself and is the exception",
+    "Discounts have been tradable historically, but they are not automatically mispricings"
+   ],
+   "tags": [
+    "closed-end-funds",
+    "discount",
+    "value-additivity",
+    "divergence-of-opinion",
+    "anomaly"
+   ],
+   "related": [
+    "Net asset value",
+    "Clientele effect",
+    "Conglomerate discount"
+   ],
+   "chapter": "Ch. 14 Short Selling and Financial Puzzles",
+   "pages": "397-398",
+   "launch_relevance": "Index, basket or treasury-backed tokens should trade at or below the value of what they hold; a persistent premium to backing means wrapper hype and is a short or avoid signal."
+  },
+  {
+   "id": "fabozzi_short-p2-056",
+   "title": "Spin-offs and carve-outs monetise the most optimistic buyers",
+   "type": "setup",
+   "summary": "Spin-off announcements raised parent value by about 7% when the unit spun off was only about 6.6% of the firm, so the parent barely lost value from giving away assets. Carve-outs lifted parents about 2% on stakes of about 8% of value, implying the stake sold for roughly 25% more than it was worth inside the parent. Only 21 of 93 spin-offs were in the parent's own industry, and carved-out units clustered in fashionable sectors. Examples include LTV's 'redeployment' of subsidiaries, six gold-mine spin-offs when gold stocks traded at 31 to 113 times earnings, a solar subsidiary of a building-materials firm, and an interferon unit that funded itself by selling 25%.",
+   "rules": [
+    "Spin-off candidates: conglomerates holding a unit in a currently fashionable industry with a distinct enthusiast clientele",
+    "A partial listing of a hot unit lets the parent mark its remaining stake at the enthusiasts' price: treat such marks sceptically",
+    "A cluster of carve-outs in one sector signals that insiders think public buyers will pay more than the assets are worth",
+    "Long the parent before a separation can capture the clientele premium; the carved-out glamour piece is the overpriced leg"
+   ],
+   "tags": [
+    "spin-offs",
+    "carve-outs",
+    "overvaluation",
+    "clientele",
+    "issuance"
+   ],
+   "related": [
+    "Sum-of-the-parts",
+    "Issuance as substitute for shorting",
+    "Float"
+   ],
+   "chapter": "Ch. 14 Short Selling and Financial Puzzles",
+   "pages": "398-404, 406",
+   "launch_relevance": "Launching a token for a hot sub-product with a small float while the team keeps most supply is a carve-out: the thin float is priced by enthusiasts and the retained stake is marked at that price, overstating value."
+  },
+  {
+   "id": "fabozzi_short-p2-057",
+   "title": "Conglomerate P/E arbitrage: the growth illusion",
+   "type": "risk",
+   "summary": "A high-multiple acquirer buying low-multiple firms mechanically raises its earnings per share each year. Investors who apply the acquirer's high multiple to the combined earnings, without separating bought growth from organic growth, become the price-setting optimists, so serial deals create paper wealth as long as they continue; financing with convertibles and warrants hides dilution. When the deal flow stops or the method falls out of favour, the same structure becomes a discount and break-ups become profitable, as with the 1960s conglomerates.",
+   "rules": [
+    "Separate organic growth from acquired growth before applying a growth multiple",
+    "EPS growth produced by buying lower-P/E companies with high-P/E stock is not operating growth",
+    "Dilutive instruments (convertibles, warrants) that do not hit current EPS are a warning",
+    "The model needs ever more deals; a pause in acquisitions is the short catalyst"
+   ],
+   "tags": [
+    "acquisitions",
+    "earnings-quality",
+    "overvaluation",
+    "red-flags",
+    "growth"
+   ],
+   "related": [
+    "Serial acquirer",
+    "Buying profits",
+    "Overzealous growth"
+   ],
+   "chapter": "Ch. 14 Short Selling and Financial Puzzles",
+   "pages": "396",
+   "launch_relevance": "Ecosystem tokens that use an inflated token as currency to buy projects or TVL show the same illusion; growth stops when the token price can no longer fund deals."
+  },
+  {
+   "id": "fabozzi_short-p2-058",
+   "title": "Procedural rationality: small details get priced only in small entities",
+   "type": "concept",
+   "summary": "Investors gather information only when its value exceeds its cost, so a unit's turnaround chance, embedded options or liquidation value are analysed when it is a large share of a small firm and ignored inside a giant, where rules of thumb such as a multiple on current earnings prevail. This explains why large firms raise their share price by selling money-losing or development-stage units to small firms or management even for less than their present value, and it means managers can trade off short-term earnings optics against long-term value. Firms investing for the long run but priced on depressed current earnings can be bargains.",
+   "rules": [
+    "Impact of a $1M profit swing: +100% for a $1M firm, +1% for a $100M firm, +0.1% for a $1B firm; analysis effort follows materiality",
+    "Sellers of loss-making units tend to be large firms; buyers tend to be small firms, managers or spin-off shareholders",
+    "Loss-making units hold option value (can be closed) that current-earnings multiples ignore",
+    "The market prices immediate earnings impact more reliably than NPV: look for long-term value hidden by low current earnings"
+   ],
+   "tags": [
+    "bounded-rationality",
+    "valuation",
+    "information-costs",
+    "divestitures",
+    "mispricing"
+   ],
+   "related": [
+    "Herbert Simon",
+    "Value additivity",
+    "Spin-offs"
+   ],
+   "chapter": "Ch. 14 Short Selling and Financial Puzzles",
+   "pages": "404-412",
+   "launch_relevance": "Micro-cap tokens get detail-level scrutiny from only a handful of holders, while most buyers use crude heuristics (market cap, narrative); mispricing in both directions lives in details nobody finds worth checking."
+  }
+ ]
+}
